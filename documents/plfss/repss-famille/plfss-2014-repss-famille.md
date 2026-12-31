@@ -18,7 +18,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 49
+    tableau: p049-t155
+    cellule: ["dont APL location", "2002"]
+    imprime: "2566"
+    motif: "ventilation de 2002 douteuse : proche de celle de 2012, alors que les REPSS Famille des PLFSS 2009 et 2010 impriment 2 324 pour la même date ; le total APL (2 708) concorde"
+  - page: 49
+    tableau: p049-t155
+    cellule: ["dont APL accession", "2002"]
+    imprime: "142"
+    motif: "ventilation de 2002 douteuse : proche de celle de 2012, alors que les REPSS Famille des PLFSS 2009 et 2010 impriment 383 pour la même date ; le total APL (2 708) concorde"
 ---
 
 <!-- p. 1 -->

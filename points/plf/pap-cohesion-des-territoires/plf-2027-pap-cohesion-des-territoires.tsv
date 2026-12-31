@@ -333,6 +333,11 @@ p062-t254	2:3	16520517313
 p062-t254	2:4	0		
 p062-t254	2:5	16520517313		
 p062-t254	2:6	16520517313		
+p065-t541	*			edition:2027 exercice:2025 grandeur:beneficiaires publication:plf statut:realisation unite:allocataire
+p065-t541	0:1	824000	1000	prestation:allocation-de-logement-familiale
+p065-t541	1:1	2153000	1000	prestation:allocation-de-logement-sociale
+p065-t541	2:1	2668000	1000	prestation:aide-personnalisee-au-logement
+p065-t541	3:1	5644000	1000	prestation:aides-personnelles-au-logement
 p077-t206	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
 p077-t206	*:2			edition:2027 exercice:2024 statut:realisation
 p077-t206	*:3			edition:2027 exercice:2025 statut:realisation

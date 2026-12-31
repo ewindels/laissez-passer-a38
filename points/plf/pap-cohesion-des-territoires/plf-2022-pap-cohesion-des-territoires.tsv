@@ -367,6 +367,11 @@ p061-t286	3:3	13079400000
 p061-t286	3:4	0		
 p061-t286	3:5	13079400000		
 p061-t286	3:6	13079400000		
+p064-t516	*			edition:2022 exercice:2020 grandeur:beneficiaires mois:juin publication:plf statut:realisation unite:allocataire
+p064-t516	0:1	1137000	1000	prestation:allocation-de-logement-familiale
+p064-t516	1:1	2284000	1000	prestation:allocation-de-logement-sociale
+p064-t516	2:1	2888000	1000	prestation:aide-personnalisee-au-logement
+p064-t516	3:1	6309000	1000	prestation:aides-personnelles-au-logement
 p082-t255	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
 p082-t255	*:2			edition:2022 exercice:2019 statut:realisation
 p082-t255	*:3			edition:2022 exercice:2020 statut:realisation

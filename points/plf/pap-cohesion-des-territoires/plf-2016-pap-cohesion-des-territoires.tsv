@@ -238,6 +238,11 @@ p059-t224	3:2	15401985265
 p059-t224	3:3	15401985265		
 p059-t224	3:5	15401985265		
 p059-t224	3:6	15401985265		
+p062-t527	*			edition:2016 exercice:2014 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p062-t527	0:1	1320000	1000	prestation:allocation-de-logement-familiale
+p062-t527	1:1	2416000	1000	prestation:allocation-de-logement-sociale
+p062-t527	2:1	2803000	1000	prestation:aide-personnalisee-au-logement
+p062-t527	3:1	6539000	1000	prestation:aides-personnelles-au-logement
 p076-t443	*			point-de-vue:citoyen programme:p135 publication:plf
 p076-t443	*:2			edition:2016 exercice:2013 statut:realisation
 p076-t443	*:3			edition:2016 exercice:2014 statut:realisation

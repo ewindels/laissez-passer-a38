@@ -379,6 +379,11 @@ p061-t232	3:3	12038850337
 p061-t232	3:4	0		
 p061-t232	3:5	12038850337		
 p061-t232	3:6	12038850337		
+p064-t545	*			edition:2020 exercice:2018 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p064-t545	0:1	1230000	1000	prestation:allocation-de-logement-familiale
+p064-t545	1:1	2427000	1000	prestation:allocation-de-logement-sociale
+p064-t545	2:1	2949000	1000	prestation:aide-personnalisee-au-logement
+p064-t545	3:1	6606000	1000	prestation:aides-personnelles-au-logement
 p081-t615	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
 p081-t615	*:2			edition:2020 exercice:2017 statut:realisation
 p081-t615	*:3			edition:2020 exercice:2018 statut:realisation

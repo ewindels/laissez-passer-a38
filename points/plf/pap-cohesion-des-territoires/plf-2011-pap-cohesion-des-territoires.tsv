@@ -283,6 +283,11 @@ p060-t236	1:2	8354585
 p060-t236	1:3	8354585		
 p060-t236	2:2	5285354585		
 p060-t236	2:3	5285354585		
+p064-t373	*			edition:2011 exercice:2009 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p064-t373	0:1	1356000	1000	prestation:allocation-de-logement-familiale
+p064-t373	1:1	2364000	1000	prestation:allocation-de-logement-sociale
+p064-t373	2:1	2619000	1000	prestation:aide-personnalisee-au-logement
+p064-t373	3:1	6338000	1000	prestation:aides-personnelles-au-logement
 p069-t221	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p069-t221	*:3			grandeur:ae titre:hors-t2
 p069-t221	*:4			grandeur:ae

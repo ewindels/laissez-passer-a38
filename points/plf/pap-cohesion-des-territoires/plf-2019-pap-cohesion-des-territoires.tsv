@@ -311,6 +311,11 @@ p055-t224	3:2	13110051717
 p055-t224	3:3	13110051717		
 p055-t224	3:5	13110051717		
 p055-t224	3:6	13110051717		
+p058-t491	*			edition:2019 exercice:2017 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p058-t491	0:1	1260000	1000	prestation:allocation-de-logement-familiale
+p058-t491	1:1	2387000	1000	prestation:allocation-de-logement-sociale
+p058-t491	2:1	2870000	1000	prestation:aide-personnalisee-au-logement
+p058-t491	3:1	6517000	1000	prestation:aides-personnelles-au-logement
 p076-t613	*			point-de-vue:citoyen programme:p135 publication:plf
 p076-t613	*:2			edition:2019 exercice:2016 statut:realisation
 p076-t613	*:3			edition:2019 exercice:2017 statut:realisation

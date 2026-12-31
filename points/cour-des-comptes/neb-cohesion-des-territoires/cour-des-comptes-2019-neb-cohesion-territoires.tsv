@@ -35,7 +35,7 @@ p118-t502	4:1	487000000	1000000
 p118-t502	4:2	440000000	1000000	
 p118-t502	4:3	468000000	1000000	
 p118-t502	4:4	468000000	1000000	
-p144-t223	*			grandeur:beneficiaires statut:realisation unite:allocataire
+p144-t223	*			grandeur:beneficiaires mois:decembre statut:realisation unite:allocataire
 p144-t223	*:1			exercice:2009
 p144-t223	*:2			exercice:2010
 p144-t223	*:3			exercice:2011
