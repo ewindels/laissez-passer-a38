@@ -1,2 +1,7 @@
 lieu	position	valeur	facteur	tags
-p029	le chèque énergie ([1,10 Md€])	1100000000	1000000000	budget:budget-general dispositif:cheque-energie etape:execution exercice:2021 grandeur:cp mission:ecologie-developpement-et-mobilite-durables poste:intervention programme:p174 unite:euro
+*	*			exercice:2021
+p029	le chèque énergie ([1,10 Md€])	1100000000	1000000000	budget:budget-general dispositif:cheque-energie etape:execution grandeur:cp mission:ecologie-developpement-et-mobilite-durables poste:intervention programme:p174 unite:euro
+p052	[536 596] véhicules (dont	536596		grandeur:redevables impot:malus-automobile statut:realisation unite:vehicule
+p052	dont près de [430 000] voitures neuves	430000		grandeur:redevables impot:malus-automobile produit:voitures-particulieres-neuves statut:realisation unite:vehicule
+p052	pour une recette de [536,7 M€]	536700000	1000000	budget:budget-general etape:execution grandeur:recette impot:malus-automobile unite:euro
+p052	soit [26,2 %] des immatriculations de voitures neuves	26.2		indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales statut:realisation unite:pourcentage

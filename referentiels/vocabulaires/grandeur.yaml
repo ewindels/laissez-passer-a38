@@ -472,6 +472,8 @@ valeurs:
     nom: "Usagers impliqués dans un accident mortel"
   circulation-routiere:
     nom: "Circulation routière"
+  immatriculations:
+    nom: Immatriculations de véhicules
   parc-de-vehicules:
     nom: "Parc de véhicules"
   vehicules-legers-pour-1000-habitants:

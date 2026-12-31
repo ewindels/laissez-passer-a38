@@ -45,6 +45,10 @@ regles:
     impot: accise-sur-l-electricite
   reciproque: true
   pourquoi: la ligne 1503 est l'accise sur l'électricité
+- motif: '1726'
+  implique:
+    impot: malus-automobile
+  pourquoi: la ligne 1726 est la taxe additionnelle à la taxe sur les certificats d'immatriculation
 - motif: '1601'
   implique:
     impot: taxe-sur-la-valeur-ajoutee

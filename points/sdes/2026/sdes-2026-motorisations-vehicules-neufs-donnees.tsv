@@ -1,0 +1,589 @@
+lieu	position	valeur	facteur	tags
+p001-t003	*			statut:realisation
+p001-t003	*:6			grandeur:immatriculations produit:voitures-particulieres-neuves unite:vehicule
+p001-t003	*:71			indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales unite:pourcentage
+p001-t003	12:*			exercice:2011 mois:janvier
+p001-t003	13:*			exercice:2011 mois:fevrier
+p001-t003	14:*			exercice:2011 mois:mars
+p001-t003	15:*			exercice:2011 mois:avril
+p001-t003	16:*			exercice:2011 mois:mai
+p001-t003	17:*			exercice:2011 mois:juin
+p001-t003	18:*			exercice:2011 mois:juillet
+p001-t003	19:*			exercice:2011 mois:aout
+p001-t003	20:*			exercice:2011 mois:septembre
+p001-t003	21:*			exercice:2011 mois:octobre
+p001-t003	22:*			exercice:2011 mois:novembre
+p001-t003	23:*			exercice:2011 mois:decembre
+p001-t003	24:*			exercice:2012 mois:janvier
+p001-t003	25:*			exercice:2012 mois:fevrier
+p001-t003	26:*			exercice:2012 mois:mars
+p001-t003	27:*			exercice:2012 mois:avril
+p001-t003	28:*			exercice:2012 mois:mai
+p001-t003	29:*			exercice:2012 mois:juin
+p001-t003	30:*			exercice:2012 mois:juillet
+p001-t003	31:*			exercice:2012 mois:aout
+p001-t003	32:*			exercice:2012 mois:septembre
+p001-t003	33:*			exercice:2012 mois:octobre
+p001-t003	34:*			exercice:2012 mois:novembre
+p001-t003	35:*			exercice:2012 mois:decembre
+p001-t003	36:*			exercice:2013 mois:janvier
+p001-t003	37:*			exercice:2013 mois:fevrier
+p001-t003	38:*			exercice:2013 mois:mars
+p001-t003	39:*			exercice:2013 mois:avril
+p001-t003	40:*			exercice:2013 mois:mai
+p001-t003	41:*			exercice:2013 mois:juin
+p001-t003	42:*			exercice:2013 mois:juillet
+p001-t003	43:*			exercice:2013 mois:aout
+p001-t003	44:*			exercice:2013 mois:septembre
+p001-t003	45:*			exercice:2013 mois:octobre
+p001-t003	46:*			exercice:2013 mois:novembre
+p001-t003	47:*			exercice:2013 mois:decembre
+p001-t003	48:*			exercice:2014 mois:janvier
+p001-t003	49:*			exercice:2014 mois:fevrier
+p001-t003	50:*			exercice:2014 mois:mars
+p001-t003	51:*			exercice:2014 mois:avril
+p001-t003	52:*			exercice:2014 mois:mai
+p001-t003	53:*			exercice:2014 mois:juin
+p001-t003	54:*			exercice:2014 mois:juillet
+p001-t003	55:*			exercice:2014 mois:aout
+p001-t003	56:*			exercice:2014 mois:septembre
+p001-t003	57:*			exercice:2014 mois:octobre
+p001-t003	58:*			exercice:2014 mois:novembre
+p001-t003	59:*			exercice:2014 mois:decembre
+p001-t003	60:*			exercice:2015 mois:janvier
+p001-t003	61:*			exercice:2015 mois:fevrier
+p001-t003	62:*			exercice:2015 mois:mars
+p001-t003	63:*			exercice:2015 mois:avril
+p001-t003	64:*			exercice:2015 mois:mai
+p001-t003	65:*			exercice:2015 mois:juin
+p001-t003	66:*			exercice:2015 mois:juillet
+p001-t003	67:*			exercice:2015 mois:aout
+p001-t003	68:*			exercice:2015 mois:septembre
+p001-t003	69:*			exercice:2015 mois:octobre
+p001-t003	70:*			exercice:2015 mois:novembre
+p001-t003	71:*			exercice:2015 mois:decembre
+p001-t003	72:*			exercice:2016 mois:janvier
+p001-t003	73:*			exercice:2016 mois:fevrier
+p001-t003	74:*			exercice:2016 mois:mars
+p001-t003	75:*			exercice:2016 mois:avril
+p001-t003	76:*			exercice:2016 mois:mai
+p001-t003	77:*			exercice:2016 mois:juin
+p001-t003	78:*			exercice:2016 mois:juillet
+p001-t003	79:*			exercice:2016 mois:aout
+p001-t003	80:*			exercice:2016 mois:septembre
+p001-t003	81:*			exercice:2016 mois:octobre
+p001-t003	82:*			exercice:2016 mois:novembre
+p001-t003	83:*			exercice:2016 mois:decembre
+p001-t003	84:*			exercice:2017 mois:janvier
+p001-t003	85:*			exercice:2017 mois:fevrier
+p001-t003	86:*			exercice:2017 mois:mars
+p001-t003	87:*			exercice:2017 mois:avril
+p001-t003	88:*			exercice:2017 mois:mai
+p001-t003	89:*			exercice:2017 mois:juin
+p001-t003	90:*			exercice:2017 mois:juillet
+p001-t003	91:*			exercice:2017 mois:aout
+p001-t003	92:*			exercice:2017 mois:septembre
+p001-t003	93:*			exercice:2017 mois:octobre
+p001-t003	94:*			exercice:2017 mois:novembre
+p001-t003	95:*			exercice:2017 mois:decembre
+p001-t003	96:*			exercice:2018 mois:janvier
+p001-t003	97:*			exercice:2018 mois:fevrier
+p001-t003	98:*			exercice:2018 mois:mars
+p001-t003	99:*			exercice:2018 mois:avril
+p001-t003	100:*			exercice:2018 mois:mai
+p001-t003	101:*			exercice:2018 mois:juin
+p001-t003	102:*			exercice:2018 mois:juillet
+p001-t003	103:*			exercice:2018 mois:aout
+p001-t003	104:*			exercice:2018 mois:septembre
+p001-t003	105:*			exercice:2018 mois:octobre
+p001-t003	106:*			exercice:2018 mois:novembre
+p001-t003	107:*			exercice:2018 mois:decembre
+p001-t003	108:*			exercice:2019 mois:janvier
+p001-t003	109:*			exercice:2019 mois:fevrier
+p001-t003	110:*			exercice:2019 mois:mars
+p001-t003	111:*			exercice:2019 mois:avril
+p001-t003	112:*			exercice:2019 mois:mai
+p001-t003	113:*			exercice:2019 mois:juin
+p001-t003	114:*			exercice:2019 mois:juillet
+p001-t003	115:*			exercice:2019 mois:aout
+p001-t003	116:*			exercice:2019 mois:septembre
+p001-t003	117:*			exercice:2019 mois:octobre
+p001-t003	118:*			exercice:2019 mois:novembre
+p001-t003	119:*			exercice:2019 mois:decembre
+p001-t003	120:*			exercice:2020 mois:janvier
+p001-t003	121:*			exercice:2020 mois:fevrier
+p001-t003	122:*			exercice:2020 mois:mars
+p001-t003	123:*			exercice:2020 mois:avril
+p001-t003	124:*			exercice:2020 mois:mai
+p001-t003	125:*			exercice:2020 mois:juin
+p001-t003	126:*			exercice:2020 mois:juillet
+p001-t003	127:*			exercice:2020 mois:aout
+p001-t003	128:*			exercice:2020 mois:septembre
+p001-t003	129:*			exercice:2020 mois:octobre
+p001-t003	130:*			exercice:2020 mois:novembre
+p001-t003	131:*			exercice:2020 mois:decembre
+p001-t003	132:*			exercice:2021 mois:janvier
+p001-t003	133:*			exercice:2021 mois:fevrier
+p001-t003	134:*			exercice:2021 mois:mars
+p001-t003	135:*			exercice:2021 mois:avril
+p001-t003	136:*			exercice:2021 mois:mai
+p001-t003	137:*			exercice:2021 mois:juin
+p001-t003	138:*			exercice:2021 mois:juillet
+p001-t003	139:*			exercice:2021 mois:aout
+p001-t003	140:*			exercice:2021 mois:septembre
+p001-t003	141:*			exercice:2021 mois:octobre
+p001-t003	142:*			exercice:2021 mois:novembre
+p001-t003	143:*			exercice:2021 mois:decembre
+p001-t003	144:*			exercice:2022 mois:janvier
+p001-t003	145:*			exercice:2022 mois:fevrier
+p001-t003	146:*			exercice:2022 mois:mars
+p001-t003	147:*			exercice:2022 mois:avril
+p001-t003	148:*			exercice:2022 mois:mai
+p001-t003	149:*			exercice:2022 mois:juin
+p001-t003	150:*			exercice:2022 mois:juillet
+p001-t003	151:*			exercice:2022 mois:aout
+p001-t003	152:*			exercice:2022 mois:septembre
+p001-t003	153:*			exercice:2022 mois:octobre
+p001-t003	154:*			exercice:2022 mois:novembre
+p001-t003	155:*			exercice:2022 mois:decembre
+p001-t003	156:*			exercice:2023 mois:janvier
+p001-t003	157:*			exercice:2023 mois:fevrier
+p001-t003	158:*			exercice:2023 mois:mars
+p001-t003	159:*			exercice:2023 mois:avril
+p001-t003	160:*			exercice:2023 mois:mai
+p001-t003	161:*			exercice:2023 mois:juin
+p001-t003	162:*			exercice:2023 mois:juillet
+p001-t003	163:*			exercice:2023 mois:aout
+p001-t003	164:*			exercice:2023 mois:septembre
+p001-t003	165:*			exercice:2023 mois:octobre
+p001-t003	166:*			exercice:2023 mois:novembre
+p001-t003	167:*			exercice:2023 mois:decembre
+p001-t003	168:*			exercice:2024 mois:janvier
+p001-t003	169:*			exercice:2024 mois:fevrier
+p001-t003	170:*			exercice:2024 mois:mars
+p001-t003	171:*			exercice:2024 mois:avril
+p001-t003	172:*			exercice:2024 mois:mai
+p001-t003	173:*			exercice:2024 mois:juin
+p001-t003	174:*			exercice:2024 mois:juillet
+p001-t003	175:*			exercice:2024 mois:aout
+p001-t003	176:*			exercice:2024 mois:septembre
+p001-t003	177:*			exercice:2024 mois:octobre
+p001-t003	178:*			exercice:2024 mois:novembre
+p001-t003	179:*			exercice:2024 mois:decembre
+p001-t003	180:*			exercice:2025 mois:janvier
+p001-t003	181:*			exercice:2025 mois:fevrier
+p001-t003	182:*			exercice:2025 mois:mars
+p001-t003	183:*			exercice:2025 mois:avril
+p001-t003	184:*			exercice:2025 mois:mai
+p001-t003	185:*			exercice:2025 mois:juin
+p001-t003	186:*			exercice:2025 mois:juillet
+p001-t003	187:*			exercice:2025 mois:aout
+p001-t003	188:*			exercice:2025 mois:septembre
+p001-t003	189:*			exercice:2025 mois:octobre
+p001-t003	190:*			exercice:2025 mois:novembre
+p001-t003	191:*			exercice:2025 mois:decembre
+p001-t003	192:*			exercice:2026 mois:janvier
+p001-t003	193:*			exercice:2026 mois:fevrier
+p001-t003	194:*			exercice:2026 mois:mars
+p001-t003	195:*			exercice:2026 mois:avril
+p001-t003	196:*			exercice:2026 mois:mai
+p001-t003	197:*			exercice:2026 mois:juin
+p001-t003	198:*			exercice:2026 mois:juillet
+p001-t003	199:*			exercice:2026 mois:aout
+p001-t003	200:*			exercice:2026 mois:septembre
+p001-t003	201:*			exercice:2026 mois:octobre
+p001-t003	202:*			exercice:2026 mois:novembre
+p001-t003	0:71	9.8		exercice:2010 mois:janvier territoire:france-metropolitaine
+p001-t003	1:71	9.6		exercice:2010 mois:fevrier territoire:france-metropolitaine
+p001-t003	2:71	9.6		exercice:2010 mois:mars territoire:france-metropolitaine
+p001-t003	3:71	10.6		exercice:2010 mois:avril territoire:france-metropolitaine
+p001-t003	4:71	10		exercice:2010 mois:mai territoire:france-metropolitaine
+p001-t003	5:71	10.3		exercice:2010 mois:juin territoire:france-metropolitaine
+p001-t003	6:71	10		exercice:2010 mois:juillet territoire:france-metropolitaine
+p001-t003	7:71	10.7		exercice:2010 mois:aout territoire:france-metropolitaine
+p001-t003	8:71	9.7		exercice:2010 mois:septembre territoire:france-metropolitaine
+p001-t003	9:71	9.5		exercice:2010 mois:octobre territoire:france-metropolitaine
+p001-t003	10:71	8.3		exercice:2010 mois:novembre territoire:france-metropolitaine
+p001-t003	11:71	8.4		exercice:2010 mois:decembre territoire:france-metropolitaine
+p001-t003	12:6	188950		
+p001-t003	12:71	10.5		
+p001-t003	13:6	207449		
+p001-t003	13:71	9.8		
+p001-t003	14:6	260590		
+p001-t003	14:71	9.9		
+p001-t003	15:6	171265		
+p001-t003	15:71	13		
+p001-t003	16:6	197333		
+p001-t003	16:71	12.2		
+p001-t003	17:6	205875		
+p001-t003	17:71	11.4		
+p001-t003	18:6	159717		
+p001-t003	18:71	12.1		
+p001-t003	19:6	108640		
+p001-t003	19:71	11.8		
+p001-t003	20:6	170794		
+p001-t003	20:71	10.4		
+p001-t003	21:6	180114		
+p001-t003	21:71	10.2		
+p001-t003	22:6	183442		
+p001-t003	22:71	11.2		
+p001-t003	23:6	193337		
+p001-t003	23:71	12.5		
+p001-t003	24:6	150779		
+p001-t003	24:71	16.5		
+p001-t003	25:6	165984		
+p001-t003	25:71	16.1		
+p001-t003	26:6	200971		
+p001-t003	26:71	16.1		
+p001-t003	27:6	167257		
+p001-t003	27:71	17.4		
+p001-t003	28:6	164518		
+p001-t003	28:71	16.5		
+p001-t003	29:6	205269		
+p001-t003	29:71	15.7		
+p001-t003	30:6	148538		
+p001-t003	30:71	16.4		
+p001-t003	31:6	96494		
+p001-t003	31:71	14.7		
+p001-t003	32:6	139775		
+p001-t003	32:71	14		
+p001-t003	33:6	166762		
+p001-t003	33:71	15		
+p001-t003	34:6	148725		
+p001-t003	34:71	16.1		
+p001-t003	35:6	165600		
+p001-t003	35:71	22		
+p001-t003	36:6	128797		
+p001-t003	36:71	16.7		
+p001-t003	37:6	146476		
+p001-t003	37:71	17.8		
+p001-t003	38:6	168787		
+p001-t003	38:71	17.3		
+p001-t003	39:6	159080		
+p001-t003	39:71	18.3		
+p001-t003	40:6	148109		
+p001-t003	40:71	18.3		
+p001-t003	41:6	188577		
+p001-t003	41:71	17		
+p001-t003	42:6	150483		
+p001-t003	42:71	17.8		
+p001-t003	43:6	86351		
+p001-t003	43:71	17		
+p001-t003	44:6	145227		
+p001-t003	44:71	15.5		
+p001-t003	45:6	171236		
+p001-t003	45:71	15		
+p001-t003	46:6	142838		
+p001-t003	46:71	15.4		
+p001-t003	47:6	180717		
+p001-t003	47:71	18.5		
+p001-t003	48:6	129200		
+p001-t003	48:71	16.7		
+p001-t003	49:6	144924		
+p001-t003	49:71	18.1		
+p001-t003	50:6	183298		
+p001-t003	50:71	17.6		
+p001-t003	51:6	169001		
+p001-t003	51:71	17.8		
+p001-t003	52:6	149069		
+p001-t003	52:71	18.3		
+p001-t003	53:6	193896		
+p001-t003	53:71	17		
+p001-t003	54:6	144329		
+p001-t003	54:71	19.2		
+p001-t003	55:6	84805		
+p001-t003	55:71	17.7		
+p001-t003	56:6	154815		
+p001-t003	56:71	15		
+p001-t003	57:6	165199		
+p001-t003	57:71	16.4		
+p001-t003	58:6	139015		
+p001-t003	58:71	16.6		
+p001-t003	59:6	169628		
+p001-t003	59:71	17.9		
+p001-t003	60:6	137490		
+p001-t003	60:71	16.7		
+p001-t003	61:6	151467		
+p001-t003	61:71	14.5		
+p001-t003	62:6	200778		
+p001-t003	62:71	13.9		
+p001-t003	63:6	173381		
+p001-t003	63:71	15		
+p001-t003	64:6	144264		
+p001-t003	64:71	14.2		
+p001-t003	65:6	223841		
+p001-t003	65:71	14.1		
+p001-t003	66:6	147484		
+p001-t003	66:71	14.9		
+p001-t003	67:6	93170		
+p001-t003	67:71	14		
+p001-t003	68:6	168974		
+p001-t003	68:71	11.8		
+p001-t003	69:6	167221		
+p001-t003	69:71	11.6		
+p001-t003	70:6	156283		
+p001-t003	70:71	11.1		
+p001-t003	71:6	191584		
+p001-t003	71:71	11.6		
+p001-t003	72:6	143530		
+p001-t003	72:71	11.3		
+p001-t003	73:6	171698		
+p001-t003	73:71	10.4		
+p001-t003	74:6	216209		
+p001-t003	74:71	10.2		
+p001-t003	75:6	186430		
+p001-t003	75:71	11.2		
+p001-t003	76:6	176950		
+p001-t003	76:71	12		
+p001-t003	77:6	224915		
+p001-t003	77:71	11.4		
+p001-t003	78:6	134266		
+p001-t003	78:71	13		
+p001-t003	79:6	100195		
+p001-t003	79:71	12.6		
+p001-t003	80:6	173016		
+p001-t003	80:71	11.6		
+p001-t003	81:6	160873		
+p001-t003	81:71	11.3		
+p001-t003	82:6	169528		
+p001-t003	82:71	11.9		
+p001-t003	83:6	202559		
+p001-t003	83:71	13.5		
+p001-t003	84:6	157944		
+p001-t003	84:71	14.5		
+p001-t003	85:6	166396		
+p001-t003	85:71	16		
+p001-t003	86:6	231314		
+p001-t003	86:71	16.5		
+p001-t003	87:6	174823		
+p001-t003	87:71	17.2		
+p001-t003	88:6	193199		
+p001-t003	88:71	17.2		
+p001-t003	89:6	229006		
+p001-t003	89:71	17.7		
+p001-t003	90:6	149280		
+p001-t003	90:71	18.5		
+p001-t003	91:6	109672		
+p001-t003	91:71	17.7		
+p001-t003	92:6	175070		
+p001-t003	92:71	17.4		
+p001-t003	93:6	183088		
+p001-t003	93:71	17.4		
+p001-t003	94:6	187112		
+p001-t003	94:71	19.6		
+p001-t003	95:6	200766		
+p001-t003	95:71	21.8		
+p001-t003	96:6	161958		
+p001-t003	96:71	21		
+p001-t003	97:6	173379		
+p001-t003	97:71	24.2		
+p001-t003	98:6	236534		
+p001-t003	98:71	24		
+p001-t003	99:6	191924		
+p001-t003	99:71	24.9		
+p001-t003	100:6	194245		
+p001-t003	100:71	26.1		
+p001-t003	101:6	252173		
+p001-t003	101:71	27.6		
+p001-t003	102:6	177210		
+p001-t003	102:71	31.4		
+p001-t003	103:6	155557		
+p001-t003	103:71	34.5		
+p001-t003	104:6	152377		
+p001-t003	104:71	27.7		
+p001-t003	105:6	178900		
+p001-t003	105:71	27.8		
+p001-t003	106:6	177014		
+p001-t003	106:71	28.7		
+p001-t003	107:6	172310		
+p001-t003	107:71	31		
+p001-t003	108:6	160582		
+p001-t003	108:71	35.5		
+p001-t003	109:6	177946		
+p001-t003	109:71	34.9		
+p001-t003	110:6	230449		
+p001-t003	110:71	35.6		
+p001-t003	111:6	191268		
+p001-t003	111:71	34.2		
+p001-t003	112:6	194717		
+p001-t003	112:71	34.7		
+p001-t003	113:6	228444		
+p001-t003	113:71	36		
+p001-t003	114:6	172920		
+p001-t003	114:71	34.3		
+p001-t003	115:6	133040		
+p001-t003	115:71	34.2		
+p001-t003	116:6	176724		
+p001-t003	116:71	32.8		
+p001-t003	117:6	194291		
+p001-t003	117:71	32.8		
+p001-t003	118:6	178645		
+p001-t003	118:71	33.9		
+p001-t003	119:6	219251		
+p001-t003	119:71	38.3		
+p001-t003	120:6	137985		
+p001-t003	120:71	28		
+p001-t003	121:6	171541		
+p001-t003	121:71	34.9		
+p001-t003	122:6	63579		
+p001-t003	122:71	29.7		
+p001-t003	123:6	21162		
+p001-t003	123:71	27.9		
+p001-t003	124:6	98593		
+p001-t003	124:71	33.6		
+p001-t003	125:6	237717		
+p001-t003	125:71	31.3		
+p001-t003	126:6	182683		
+p001-t003	126:71	30		
+p001-t003	127:6	107872		
+p001-t003	127:71	27.5		
+p001-t003	128:6	172616		
+p001-t003	128:71	27.2		
+p001-t003	129:6	175657		
+p001-t003	129:71	27.4		
+p001-t003	130:6	130435		
+p001-t003	130:71	25.9		
+p001-t003	131:6	193690		
+p001-t003	131:71	25.8		
+p001-t003	132:6	130237		
+p001-t003	132:71	29.5		
+p001-t003	133:6	136314		
+p001-t003	133:71	29.9		
+p001-t003	134:6	188015		
+p001-t003	134:71	29.7		
+p001-t003	135:6	144575		
+p001-t003	135:71	30.8		
+p001-t003	136:6	144176		
+p001-t003	136:71	28.5		
+p001-t003	137:6	202455		
+p001-t003	137:71	26.9		
+p001-t003	138:6	119533		
+p001-t003	138:71	31		
+p001-t003	139:6	91018		
+p001-t003	139:71	25.2		
+p001-t003	140:6	137439		
+p001-t003	140:71	24.1		
+p001-t003	141:6	123825		
+p001-t003	141:71	24.6		
+p001-t003	142:6	126395		
+p001-t003	142:71	23.8		
+p001-t003	143:6	164693		
+p001-t003	143:71	26.2		
+p001-t003	144:6	106609		
+p001-t003	144:71	32.7		
+p001-t003	145:6	119068		
+p001-t003	145:71	33.8		
+p001-t003	146:6	151561		
+p001-t003	146:71	33.3		
+p001-t003	147:6	112035		
+p001-t003	147:71	34.4		
+p001-t003	148:6	129772		
+p001-t003	148:71	35		
+p001-t003	149:6	174296		
+p001-t003	149:71	31.1		
+p001-t003	150:6	110916		
+p001-t003	150:71	33.8		
+p001-t003	151:6	95194		
+p001-t003	151:71	30.7		
+p001-t003	152:6	145113		
+p001-t003	152:71	28.8		
+p001-t003	153:6	129881		
+p001-t003	153:71	30.8		
+p001-t003	154:6	138446		
+p001-t003	154:71	30.4		
+p001-t003	155:6	164059		
+p001-t003	155:71	34.4		
+p001-t003	156:6	116222		
+p001-t003	156:71	38.8		
+p001-t003	157:6	129928		
+p001-t003	157:71	40.1		
+p001-t003	158:6	186668		
+p001-t003	158:71	39.9		
+p001-t003	159:6	134556		
+p001-t003	159:71	42.1		
+p001-t003	160:6	147059		
+p001-t003	160:71	40		
+p001-t003	161:6	191589		
+p001-t003	161:71	36.2		
+p001-t003	162:6	131618		
+p001-t003	162:71	38		
+p001-t003	163:6	115818		
+p001-t003	163:71	34.5		
+p001-t003	164:6	160356		
+p001-t003	164:71	34.2		
+p001-t003	165:6	156883		
+p001-t003	165:71	35.5		
+p001-t003	166:6	158136		
+p001-t003	166:71	35.2		
+p001-t003	167:6	188513		
+p001-t003	167:71	38.2		
+p001-t003	168:6	126062		
+p001-t003	168:71	46		
+p001-t003	169:6	145808		
+p001-t003	169:71	47.2		
+p001-t003	170:6	183568		
+p001-t003	170:71	45.8		
+p001-t003	171:6	149067		
+p001-t003	171:71	46.3		
+p001-t003	172:6	142470		
+p001-t003	172:71	45.7		
+p001-t003	173:6	182880		
+p001-t003	173:71	45.9		
+p001-t003	174:6	129425		
+p001-t003	174:71	46.3		
+p001-t003	175:6	87022		
+p001-t003	175:71	44.1		
+p001-t003	176:6	142286		
+p001-t003	176:71	40.6		
+p001-t003	177:6	139774		
+p001-t003	177:71	42.3		
+p001-t003	178:6	137434		
+p001-t003	178:71	41		
+p001-t003	179:6	189371		
+p001-t003	179:71	38.8		
+p001-t003	180:6	118355		
+p001-t003	180:71	39.4		
+p001-t003	181:6	144886		
+p001-t003	181:71	40		
+p001-t003	182:6	156577		
+p001-t003	182:71	41.7		
+p001-t003	183:6	140552		
+p001-t003	183:71	41.7		
+p001-t003	184:6	124369		
+p001-t003	184:71	46.6		
+p001-t003	185:6	169578		
+p001-t003	185:71	45.3		
+p001-t003	186:6	117404		
+p001-t003	186:71	47		
+p001-t003	187:6	89085		
+p001-t003	187:71	44.3		
+p001-t003	188:6	143924		
+p001-t003	188:71	42.1		
+p001-t003	189:6	143956		
+p001-t003	189:71	41.2		
+p001-t003	190:6	136784		
+p001-t003	190:71	40.2		
+p001-t003	191:6	179204		
+p001-t003	191:71	42.1		
+p001-t003	192:6	110609		
+p001-t003	192:71	41.6		
+p001-t003	193:6	123492		
+p001-t003	193:71	46		
+p001-t003	194:6	176715		
+p001-t003	194:71	44.3		
+p001-t003	195:6	139617		
+p001-t003	195:71	45.9		
+p001-t003	196:6	128745		
+p001-t003	196:71	45.6		
+p001-t003	197:6	188482		
+p001-t003	197:71	44.4		
+p001-t003	198:6	127789		
+p001-t003	198:71	40.8		
+p001-t003	199:6	95771		
+p001-t003	199:71	38.6		
+p001-t003	200:6	159806		
+p001-t003	200:71	35.5		
+p001-t003	201:6	153736		
+p001-t003	201:71	35.3		
+p001-t003	202:6	153548		
+p001-t003	202:71	31.7		

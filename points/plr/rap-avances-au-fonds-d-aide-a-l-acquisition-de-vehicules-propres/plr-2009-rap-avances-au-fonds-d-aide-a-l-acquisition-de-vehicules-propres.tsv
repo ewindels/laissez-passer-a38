@@ -1,4 +1,7 @@
 lieu	position	valeur	facteur	tags
+p009-t226	*			budget:comptes-speciaux exercice:2009 grandeur:recette impot:malus-automobile ligne-recette:01 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p009-t226	0:1	317000000		etape:lfi
+p009-t226	0:2	199528505		etape:execution
 p011-t226	*			budget:comptes-speciaux etape:execution mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
 p011-t226	*:1			exercice:2008 grandeur:ae maquette:2009
 p011-t226	*:2			exercice:2009 grandeur:ae

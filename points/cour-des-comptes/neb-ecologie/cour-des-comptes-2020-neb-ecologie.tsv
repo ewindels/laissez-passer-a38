@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p057	*			exercice:2020
+p057	[469 260] véhicules ont fait	469260		grandeur:redevables impot:malus-automobile statut:realisation unite:vehicule
+p057	malus ([28,8 %] des immatriculations)	28.8		indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales statut:realisation unite:pourcentage
+p057	pour une recette de [569 M€]	569000000	1000000	budget:budget-general etape:execution grandeur:recette impot:malus-automobile unite:euro

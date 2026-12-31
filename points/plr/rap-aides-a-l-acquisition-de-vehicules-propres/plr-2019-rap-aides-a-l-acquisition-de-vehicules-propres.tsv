@@ -1,4 +1,11 @@
 lieu	position	valeur	facteur	tags
+p011	*			exercice:2019 statut:realisation
+p011	En 2019, [755 600] véhicules neufs	755600		grandeur:redevables impot:malus-automobile produit:voitures-particulieres-neuves unite:vehicule
+p011	soit [33,7%]	33.7		indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales unite:pourcentage
+p011	sur un total de [2 240 302] voitures	2240302		grandeur:immatriculations produit:voitures-particulieres-neuves unite:vehicule
+p011-t252	*			budget:comptes-speciaux exercice:2019 grandeur:recette impot:malus-automobile ligne-recette:01 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p011-t252	0:1	610000000		etape:lfi
+p011-t252	0:2	493104984		etape:execution
 p012-t325	*			budget:comptes-speciaux exercice:2019 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p012-t325	*:1			grandeur:ae
 p012-t325	*:2			grandeur:cp
