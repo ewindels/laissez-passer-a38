@@ -1,0 +1,55 @@
+cle: competence
+sens: "la compétence scolaire qu'évalue le test"
+absent: "toutes les compétences évaluées"
+# Les noms sont ceux de l'édition 2026 des évaluations nationales Repères (DEPP) ; l'alias donne le nom d'avant 2026.
+valeurs:
+  lire-a-voix-haute-des-mots:
+    nom: "Lire à voix haute des mots"
+  lire-a-voix-haute-un-texte:
+    nom: "Lire à voix haute un texte"
+  comprendre-des-phrases-lues:
+    nom: "Comprendre des phrases lues"
+    alias: ["Comprendre des phrases lues seul(e)"]
+  comprendre-un-texte-lu:
+    nom: "Comprendre un texte lu"
+    alias: ["Comprendre un texte lu seul(e)"]
+  ecrire-des-syllabes-dictees:
+    nom: "Écrire des syllabes dictées"
+  ecrire-des-mots-dictes:
+    nom: "Écrire des mots dictés"
+  comprendre-des-mots-entendus:
+    nom: "Comprendre des mots entendus"
+    alias: ["Comprendre des mots à l'oral"]
+  comprendre-des-phrases-entendues:
+    nom: "Comprendre des phrases entendues"
+    alias: ["Comprendre des phrases à l'oral"]
+  comprendre-un-texte-entendu:
+    nom: "Comprendre un texte entendu"
+    alias: ["Comprendre des textes à l'oral"]
+  manipuler-des-syllabes:
+    nom: "Manipuler des syllabes"
+  manipuler-des-phonemes:
+    nom: "Manipuler des phonèmes"
+  connaitre-le-nom-des-lettres:
+    nom: "Connaître le nom des lettres"
+  connaitre-le-son-des-lettres:
+    nom: "Connaître le son des lettres"
+  denombrer-des-collections:
+    nom: "Dénombrer des collections"
+    alias: ["Quantifier des collections"]
+  lire-des-nombres-entiers:
+    nom: "Lire des nombres entiers"
+  ecrire-des-nombres-entiers:
+    nom: "Écrire des nombres entiers"
+  comparer-des-nombres:
+    nom: "Comparer des nombres"
+  placer-un-nombre-sur-une-ligne-graduee:
+    nom: "Placer un nombre sur une ligne graduée"
+  memoriser-des-faits-numeriques:
+    nom: "Mémoriser des faits numériques"
+  memoriser-des-procedures:
+    nom: "Mémoriser des procédures"
+  resoudre-des-problemes:
+    nom: "Résoudre des problèmes"
+  calculer-mentalement:
+    nom: "Calculer mentalement"

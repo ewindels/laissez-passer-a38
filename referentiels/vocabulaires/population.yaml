@@ -85,3 +85,27 @@ valeurs:
     nom: "Établissements publics de coopération intercommunale (EPCI)"
   communes-et-epci:
     nom: "Communes et EPCI"
+  eleves-en-debut-de-cp:
+    nom: "Élèves en début de CP"
+  eleves-en-debut-de-ce1:
+    nom: "Élèves en début de CE1"
+  eleves-en-debut-de-cp-du-public-hors-education-prioritaire:
+    nom: "Élèves en début de CP du public hors éducation prioritaire"
+  eleves-en-debut-de-ce1-du-public-hors-education-prioritaire:
+    nom: "Élèves en début de CE1 du public hors éducation prioritaire"
+  classes-de-cp-en-rep-plus:
+    nom: "Classes de CP en REP+"
+  classes-de-cp-en-rep:
+    nom: "Classes de CP en REP"
+  classes-de-cp-et-ce1:
+    nom: "Classes de CP et CE1"
+  classes-de-cp-et-ce1-en-rep:
+    nom: "Classes de CP et CE1 en REP"
+  classes-de-cp-et-ce1-en-rep-plus:
+    nom: "Classes de CP et CE1 en REP+"
+  grandes-sections:
+    nom: "Grandes sections"
+  grandes-sections-en-rep:
+    nom: "Grandes sections en REP"
+  grandes-sections-en-rep-plus:
+    nom: "Grandes sections en REP+"

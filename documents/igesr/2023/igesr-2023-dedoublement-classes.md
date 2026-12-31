@@ -427,7 +427,7 @@ Le lexique est évalué dans le cadre des évaluations nationales à 
 | --- | --- | --- | --- | --- | --- |
 | Lexique | Comprendre des mots à l’oral (CE1) | 2018 | 50,6 % | 60,4 % | 81,3 % |
 | + |  | 2022 | 48,6 % | 59,8 % | 80,6 % |
-|  |  | Écart 2018‐2022 | ‐ 2 | ‐ 0,6 | ‐ 0,7 |
+|  |  | Écart 2018‐2022 | - 2 | - 0,6 | - 0,7 |
 | › Compréhension | Comprendre des phrases à l’oral (CE1) | 2018 | 55,6 % | 63,6 % | 80,1 % |
 | + |  | 2022 | 61 % | 70,4 % | 85,5 % |
 | + |  | Écart 2018‐2022 | \+5,4 | \+6,8 | \+5,4 |

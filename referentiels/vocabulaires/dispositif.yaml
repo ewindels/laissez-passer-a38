@@ -858,3 +858,14 @@ valeurs:
     # l'ensemble des amendes, y compris hors circulation
   amendes-de-stationnement:
     nom: "Amendes de stationnement"
+  education-prioritaire:
+    nom: "Éducation prioritaire"
+    # REP et REP+ réunis
+  dedoublement-des-classes-en-education-prioritaire:
+    nom: "Dédoublement des classes en éducation prioritaire"
+    # CP et CE1 depuis 2017, grande section depuis 2020 ; `population` dit le niveau et le réseau
+  plafonnement-a-24-eleves-hors-education-prioritaire:
+    nom: "Plafonnement à 24 élèves hors éducation prioritaire"
+    # grande section, CP et CE1
+  dedoublement-et-plafonnement-des-classes:
+    nom: "Dédoublement et plafonnement des classes"
