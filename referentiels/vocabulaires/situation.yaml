@@ -113,3 +113,9 @@ valeurs:
     nom: Attribution automatique, sans demande
   attribution-sur-demande:
     nom: Attribution sur demande
+  apres-un-licenciement:
+    nom: Après un licenciement
+  apres-une-fin-de-contrat-a-duree-limitee:
+    nom: Après une fin de contrat à durée limitée
+  apres-une-autre-fin-de-contrat:
+    nom: Après une autre fin de contrat (ni licenciement, ni durée limitée, ni rupture conventionnelle)

@@ -1,0 +1,62 @@
+lieu	position	valeur	facteur	tags
+p002-t003	*			dispositif:rupture-conventionnelle-individuelle edition:2024 grandeur:ruptures-homologuees publication:rapport statut:realisation
+p002-t003	*:1			territoire:france-metropolitaine unite:nombre
+p002-t003	*:2			calcul:evolution territoire:france-metropolitaine
+p002-t003	*:3			unite:nombre
+p002-t003	*:4			calcul:evolution
+p002-t003	1:*			exercice:2009
+p002-t003	2:*			exercice:2010
+p002-t003	3:*			exercice:2011
+p002-t003	4:*			exercice:2012
+p002-t003	5:*			exercice:2013
+p002-t003	6:*			exercice:2014
+p002-t003	7:*			exercice:2015
+p002-t003	8:*			exercice:2016
+p002-t003	9:*			exercice:2017
+p002-t003	10:*			exercice:2018
+p002-t003	11:*			exercice:2019
+p002-t003	12:*			exercice:2020
+p002-t003	13:*			exercice:2021
+p002-t003	14:*			exercice:2022
+p002-t003	15:*			exercice:2023
+p002-t003	16:*			exercice:2024
+p002-t003	0:1	31671		exercice:2008
+p002-t003	1:1	190789		
+p002-t003	1:2	502.4		
+p002-t003	2:1	246080		
+p002-t003	2:2	29		
+p002-t003	3:1	287338		
+p002-t003	3:2	16.8		
+p002-t003	4:1	319897		
+p002-t003	4:2	11.3		
+p002-t003	5:1	316697		
+p002-t003	5:2	-1		
+p002-t003	6:1	335852		
+p002-t003	6:2	6		
+p002-t003	7:1	360193		
+p002-t003	7:2	7.2		
+p002-t003	8:1	390404		
+p002-t003	8:2	8.4		
+p002-t003	9:1	420641		
+p002-t003	9:2	7.7		
+p002-t003	10:1	437384		
+p002-t003	10:2	4		
+p002-t003	11:1	443396		
+p002-t003	11:2	1.4		
+p002-t003	12:1	427367		
+p002-t003	12:2	-3.6		
+p002-t003	13:1	452222		
+p002-t003	13:2	5.8		
+p002-t003	13:3	467277		
+p002-t003	14:1	501149		
+p002-t003	14:2	10.8		
+p002-t003	14:3	518412		
+p002-t003	14:4	10.9		
+p002-t003	15:1	526376		
+p002-t003	15:2	5		
+p002-t003	15:3	544038		
+p002-t003	15:4	4.9		
+p002-t003	16:1	520929		
+p002-t003	16:2	-1		
+p002-t003	16:3	538433		
+p002-t003	16:4	-1		

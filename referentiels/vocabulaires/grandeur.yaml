@@ -587,3 +587,14 @@ valeurs:
   recettes-supplementaires-en-cas-de-suppression:
     nom: Recettes supplémentaires en cas de suppression
     # ce que rapporterait la fin de l'avantage, estimé par la source
+  ruptures-homologuees:
+    nom: Ruptures homologuées
+    # à la date de l'homologation, d'après les demandes saisies par l'administration (DGT-Dares)
+  ruptures-de-contrat:
+    nom: Ruptures de contrat
+    # à la date de la fin du contrat, d'après les mouvements de main-d'œuvre (Dares)
+  contrats-concernes:
+    nom: Contrats concernés
+  ouvertures-de-droit:
+    nom: Ouvertures de droit
+    # les droits ouverts dans l'année ; `beneficiaires` compte les allocataires indemnisés

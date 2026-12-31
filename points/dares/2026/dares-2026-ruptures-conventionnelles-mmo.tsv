@@ -1,0 +1,21 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			dispositif:rupture-conventionnelle-individuelle edition:2026 grandeur:ruptures-de-contrat publication:rapport statut:realisation territoire:france-metropolitaine unite:nombre
+p001-t001	0:2	0		exercice:2007
+p001-t001	1:2	40363		exercice:2008
+p001-t001	2:2	192277		exercice:2009
+p001-t001	3:2	249665		exercice:2010
+p001-t001	4:2	283598		exercice:2011
+p001-t001	5:2	284234		exercice:2012
+p001-t001	6:2	304308		exercice:2013
+p001-t001	7:2	310478		exercice:2014
+p001-t001	8:2	315205		exercice:2015
+p001-t001	9:2	323336		exercice:2016
+p001-t001	10:2	395151		exercice:2017
+p001-t001	11:2	432938		exercice:2018
+p001-t001	12:2	439464		exercice:2019
+p001-t001	13:2	428296		exercice:2020
+p001-t001	14:2	467503		exercice:2021
+p001-t001	15:2	503465		exercice:2022
+p001-t001	16:2	514854		exercice:2023
+p001-t001	17:2	514768		exercice:2024
+p001-t001	18:2	518619		exercice:2025

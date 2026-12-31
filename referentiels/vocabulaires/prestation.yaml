@@ -67,3 +67,6 @@ valeurs:
     nom: "Allocation de logement familiale (ALF)"
   allocation-de-logement-sociale:
     nom: "Allocation de logement sociale (ALS)"
+  allocations-d-assurance-chomage:
+    nom: Allocations d'assurance chômage
+    # ARE, AREF, ASP, ATI et aides comme l'ARCE

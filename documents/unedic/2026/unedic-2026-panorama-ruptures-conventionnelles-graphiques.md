@@ -54,9 +54,8 @@ errata: []
 
 # graphique-2-depenses-par-motif
 
-Graphique 2 - Dépenses d’allocations et aides par motif de fin de contrat
-
 <!-- tableau id=p002-t003 feuille=graphique-2-depenses-par-motif plage=A3:E20 -->
+- **Titre** : Graphique 2 - Dépenses d’allocations et aides par motif de fin de contrat
 - **Unité** : En Md€
 
 | Année | Fin de contrat à durée limitée | Licenciement | Rupture conventionnelle | Autre fin de contrat |
