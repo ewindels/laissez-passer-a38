@@ -390,3 +390,51 @@ valeurs:
     nom: "Départements à très forte densité"
   paris-et-petite-couronne:
     nom: "Paris et petite couronne"
+  agglomeration-parisienne:
+    nom: "Agglomération parisienne"
+    # Paris compris
+  agglomeration-de-lille:
+    nom: "Agglomération de Lille"
+  agglomeration-de-lyon:
+    nom: "Agglomération de Lyon"
+  agglomeration-de-bordeaux:
+    nom: "Agglomération de Bordeaux"
+  agglomeration-de-montpellier:
+    nom: "Agglomération de Montpellier"
+  agglomeration-de-grenoble:
+    nom: "Agglomération de Grenoble"
+  agglomeration-de-bayonne:
+    nom: "Agglomération de Bayonne"
+    # l'unité urbaine ; l'encadrement du Pays basque ne couvre pas exactement ces communes
+  villes-ou-les-loyers-sont-encadres:
+    nom: "Villes où les loyers sont encadrés"
+    # l'ensemble de celles que la source analyse
+  paris-zone-olap-1:
+    nom: "Paris, zone 1 de l'Olap"
+    # regroupement de quartiers qui sert à fixer les loyers de référence
+  paris-zone-olap-2:
+    nom: "Paris, zone 2 de l'Olap"
+  paris-zone-olap-3:
+    nom: "Paris, zone 3 de l'Olap"
+  paris-zone-olap-4:
+    nom: "Paris, zone 4 de l'Olap"
+  paris-zone-olap-5:
+    nom: "Paris, zone 5 de l'Olap"
+  paris-zone-olap-6:
+    nom: "Paris, zone 6 de l'Olap"
+  paris-zone-olap-7:
+    nom: "Paris, zone 7 de l'Olap"
+  paris-zone-olap-8:
+    nom: "Paris, zone 8 de l'Olap"
+  paris-zone-olap-9:
+    nom: "Paris, zone 9 de l'Olap"
+  paris-zone-olap-10:
+    nom: "Paris, zone 10 de l'Olap"
+  paris-zone-olap-11:
+    nom: "Paris, zone 11 de l'Olap"
+  paris-zone-olap-12:
+    nom: "Paris, zone 12 de l'Olap"
+  paris-zone-olap-13:
+    nom: "Paris, zone 13 de l'Olap"
+  paris-zone-olap-14:
+    nom: "Paris, zone 14 de l'Olap"

@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p002	*			calcul:part dispositif:encadrement-des-loyers exercice:2015 grandeur:emmenagements mois:aout-a-decembre statut:realisation statut-d-occupation:locataire-du-parc-prive territoire:paris
+p002	[73 %] des emménagements se sont conclus	73		situation:loyer-entre-les-loyers-de-reference-minore-et-majore
+p002	contre [26 %] au-dessus du plafond	26		situation:loyer-superieur-au-loyer-de-reference-majore
+p002	et [1 %] en dessous du plancher	1		situation:loyer-inferieur-au-loyer-de-reference-minore
