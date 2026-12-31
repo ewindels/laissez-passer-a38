@@ -17,6 +17,47 @@ p058-t107	3:1	220000000	1000000000
 p058-t107	3:2	1290000000	1000000000	
 p058-t107	3:3	1390000000	1000000000	
 p058-t107	3:4	1360000000	1000000000	exercice:2010
+p059-t093	*:1			exercice:2008
+p059-t093	*:2			exercice:2009
+p059-t093	*:3			dispositif:heures-supplementaires exercice:2010 grandeur:duree unite:heure
+p059-t093	0:*			taille-d-entreprise:0-a-9-salaries
+p059-t093	1:*			taille-d-entreprise:10-a-19-salaries
+p059-t093	2:*			taille-d-entreprise:20-a-49-salaries
+p059-t093	3:*			taille-d-entreprise:50-a-99-salaries
+p059-t093	4:*			taille-d-entreprise:100-a-249-salaries
+p059-t093	5:*			taille-d-entreprise:250-a-499-salaries
+p059-t093	6:*			taille-d-entreprise:500-a-1999-salaries
+p059-t093	7:*			taille-d-entreprise:2000-salaries-ou-plus
+p059-t093	9:*			dispositif:exoneration-heures-supplementaires-tepa grandeur:beneficiaires unite:salarie
+p059-t093	0:1	180137393		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	0:2	181321415		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	0:3	185009068		
+p059-t093	1:1	123446741		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	1:2	118435921		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	1:3	121103020		
+p059-t093	2:1	141064040		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	2:2	128894844		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	2:3	134499216		
+p059-t093	3:1	60949632		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	3:2	56020756		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	3:3	58061544		
+p059-t093	4:1	69643220		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	4:2	60435891		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	4:3	65498337		
+p059-t093	5:1	34689385		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	5:2	31158469		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	5:3	32330171		
+p059-t093	6:1	45292522		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	6:2	39768274		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	6:3	39559809		
+p059-t093	7:1	72523611		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	7:2	61473226		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	7:3	67963755		
+p059-t093	8:1	727746544		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	8:2	677508794		dispositif:heures-supplementaires grandeur:duree unite:heure
+p059-t093	8:3	704024920		
+p059-t093	9:1	6035000	1000000	
+p059-t093	9:2	5160000	1000000	
 p073-t206	*:2			exercice:2008
 p073-t206	*:3			exercice:2009
 p073-t206	0:*			dispositif:heures-supplementaires grandeur:duree unite:heure

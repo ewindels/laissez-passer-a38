@@ -1,5 +1,7 @@
 lieu	position	valeur	facteur	tags
-p004-t233	*			dispositif:heures-supplementaires exercice:2023 statut:realisation
+*	*			exercice:2023 statut:realisation
+p001	En 2023, [8,8] millions de salariés effectuent	8800000	1000000	dispositif:heures-supplementaires grandeur:effectifs unite:salarie
+p004-t233	*			dispositif:heures-supplementaires
 p004-t233	*:1			grandeur:taux-de-recours unite:pourcentage
 p004-t233	*:2			calcul:moyenne grandeur:duree unite:heure
 p004-t233	*:3			calcul:moyenne grandeur:montant unite:euro
@@ -78,3 +80,4 @@ p004-t233	21:3	1511
 p004-t233	22:1	50		
 p004-t233	22:2	64		
 p004-t233	22:3	1181		
+p005	[1,6] million de personnes, alors	1600000	1000000	dispositif:heures-complementaires grandeur:effectifs unite:salarie

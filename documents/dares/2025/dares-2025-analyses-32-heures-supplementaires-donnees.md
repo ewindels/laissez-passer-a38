@@ -77,59 +77,60 @@ Pour tout renseignement concernant nos statistiques, vous pouvez nous contacter 
 
 # Graphique 1
 
-Graphique 1 | Évolution du nombre moyen d'heures supplémentaires rémunérées par salarié à temps complet depuis 2013
+<!-- tableau id=p002-t004 feuille="Graphique 1" plage=A3:E47 -->
+- **Titre** : Graphique 1 | Évolution du nombre moyen d'heures supplémentaires rémunérées par salarié à temps complet depuis 2013
 
-Trimestre
+| Trimestre | Nombre moyen d’heures supplémentaires par salarié à temps complet (indice base 100 = T1 2013, données CVS) |
+| --- | --- |
+| T1 2013 | 100,0 |
+| T2 2013 | 102,2 |
+| T3 2013 | 103,2 |
+| T4 2013 | 102,1 |
+| T1 2014 | 102,0 |
+| T2 2014 | 101,3 |
+| T3 2014 | 102,1 |
+| T4 2014 | 101,6 |
+| T1 2015 | 101,9 |
+| T2 2015 | 103,1 |
+| T3 2015 | 104,6 |
+| T4 2015 | 105,4 |
+| T1 2016 | 102,4 |
+| T2 2016 | 99,7 |
+| T3 2016 | 102,6 |
+| T4 2016 | 99,5 |
+| T1 2017 | 103,0 |
+| T2 2017 | 102,6 |
+| T3 2017 | 101,8 |
+| T4 2017 | 102,3 |
+| T1 2018 | 99,9 |
+| T2 2018 | 100,7 |
+| T3 2018 | 103,5 |
+| T4 2018 | 109,9 |
+| T1 2019 | 111,3 |
+| T2 2019 | 114,1 |
+| T3 2019 | 112,3 |
+| T4 2019 | 113,7 |
+| T1 2020 | 112,5 |
+| T2 2020 | 86,8 |
+| T3 2020 | 108,8 |
+| T4 2020 | 106,0 |
+| T1 2021 | 107,4 |
+| T2 2021 | 109,3 |
+| T3 2021 | 114,7 |
+| T4 2021 | 116,3 |
+| T1 2022 | 118,4 |
+| T2 2022 | 119,9 |
+| T3 2022 | 117,6 |
+| T4 2022 | 117,7 |
+| T1 2023 | 120,3 |
+| T2 2023 | 120,5 |
+| T3 2023 | 118,0 |
+| T4 2023 | 119,7 |
 
-<!-- tableau id=p002-t004 feuille="Graphique 1" plage=A4:E47 -->
-- **Titre** : Nombre moyen d’heures supplémentaires par salarié à temps complet (indice base 100 = T1 2013, données CVS)
-
-|  |  |  |
-| --- | --- | --- |
-| T1 2013 | 100,0 |  |
-| T2 2013 | 102,2 |  |
-| T3 2013 | 103,2 |  |
-| T4 2013 | 102,1 |  |
-| T1 2014 | 102,0 |  |
-| T2 2014 | 101,3 |  |
-| T3 2014 | 102,1 |  |
-| T4 2014 | 101,6 |  |
-| T1 2015 | 101,9 |  |
-| T2 2015 | 103,1 |  |
-| T3 2015 | 104,6 |  |
-| T4 2015 | 105,4 |  |
-| T1 2016 | 102,4 |  |
-| T2 2016 | 99,7 |  |
-| T3 2016 | 102,6 |  |
-| T4 2016 | 99,5 |  |
-| T1 2017 | 103,0 |  |
-| T2 2017 | 102,6 | Note : l’indicateur dont l’évolution est présentée dans ce graphique rapporte le nombre total d’heures supplémentaires rémunérées au nombre total de salariés susceptibles d’en faire (salariés à temps complet aux heures), qu’ils en effectuent ou non. |
-| T3 2017 | 101,8 | Lecture : le nombre moyen d'heures supplémentaires rémunérées par salarié à temps complet aux heures augmente de 19,7 % entre le 1er trimestre 2013 et le 4e trimestre 2023. |
-| T4 2017 | 102,3 | Champ : France, hors Mayotte ; salariés à temps complet dont le temps de travail est décompté en heures du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d'intérim. |
-| T1 2018 | 99,9 | Sources : déclaration sociale nominative (DSN) à partir de 2019, enquête Acemo trimestrielle de 2013 à 2018, traitement Dares (données CVS). |
-| T2 2018 | 100,7 |  |
-| T3 2018 | 103,5 |  |
-| T4 2018 | 109,9 |  |
-| T1 2019 | 111,3 |  |
-| T2 2019 | 114,1 |  |
-| T3 2019 | 112,3 |  |
-| T4 2019 | 113,7 |  |
-| T1 2020 | 112,5 |  |
-| T2 2020 | 86,8 |  |
-| T3 2020 | 108,8 |  |
-| T4 2020 | 106,0 |  |
-| T1 2021 | 107,4 |  |
-| T2 2021 | 109,3 |  |
-| T3 2021 | 114,7 |  |
-| T4 2021 | 116,3 |  |
-| T1 2022 | 118,4 |  |
-| T2 2022 | 119,9 |  |
-| T3 2022 | 117,6 |  |
-| T4 2022 | 117,7 |  |
-| T1 2023 | 120,3 |  |
-| T2 2023 | 120,5 |  |
-| T3 2023 | 118,0 |  |
-| T4 2023 | 119,7 |  |
+- **Champ** : France, hors Mayotte ; salariés à temps complet dont le temps de travail est décompté en heures du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d'intérim.
+- **Lecture** : le nombre moyen d'heures supplémentaires rémunérées par salarié à temps complet aux heures augmente de 19,7 % entre le 1er trimestre 2013 et le 4e trimestre 2023.
+- **Note** : l’indicateur dont l’évolution est présentée dans ce graphique rapporte le nombre total d’heures supplémentaires rémunérées au nombre total de salariés susceptibles d’en faire (salariés à temps complet aux heures), qu’ils en effectuent ou non.
+- **Source** : déclaration sociale nominative (DSN) à partir de 2019, enquête Acemo trimestrielle de 2013 à 2018, traitement Dares (données CVS).
 <!-- /tableau -->
 
 # Tableau 1
@@ -435,36 +436,29 @@ Source : DSN, traitement Dares.
 
 Graphique EC 2 | Répartition des salariés effectuant des heures supplémentaires selon la nature de la compensation en 2023
 
-En %
+<!-- tableau id=p009-t006 feuille="Graphique EC 2" plage=A4:D22 -->
+- **Unité** : En %
 
-Toutes les heures compensées en salaire ou en repos
-
-Une partie des heures seulement compensées en salaire ou en repos
-
-Pas de compensation
-
-<!-- tableau id=p009-t006 feuille="Graphique EC 2" plage=A6:D22 -->
-- **Titre** : Sexe
-
-|  |  |  |  |
+|  | Toutes les heures compensées en salaire ou en repos | Une partie des heures seulement compensées en salaire ou en repos | Pas de compensation |
 | --- | --- | --- | --- |
-| Hommes | 68 | 7 | 25 |
-| Femmes | 63 | 8 | 30 |
-| + | 0 | 0 | 0 |
+| Sexe |  |  |  |
+| › Hommes | 68 | 7 | 25 |
+| › Femmes | 63 | 8 | 30 |
+|  | 0 | 0 | 0 |
 | Âge |  |  |  |
 | › Moins de 30 ans | 73 | 6 | 21 |
 | › 30-39 ans | 62 | 7 | 31 |
 | › 40-49 ans | 64 | 8 | 28 |
 | › 50-59 ans | 64 | 10 | 26 |
 | › 60 ans ou plus | 63 | 5 | 32 |
-| + | 0 | 0 | 0 |
+|  | 0 | 0 | 0 |
 | Catégorie socioprofessionnelle |  |  |  |
 | › Cadres et professions intellectuelles supérieures | 30 | 12 | 58 |
 | › Professions intermédiaires | 64 | 8 | 28 |
 | › Employés | 75 | 6 | 19 |
 | › Ouvriers | 84 | 6 | 11 |
-| + | 0 | 0 | 0 |
-| › Ensemble | 66 | 8 | 27 |
+|  | 0 | 0 | 0 |
+| Ensemble | 66 | 8 | 27 |
 
 - **Champ** : France, hors Mayotte ; population des ménages en logement ordinaire, personnes de 15 ans ou plus ayant un emploi salarié à temps complet dans le secteur privé, déclarant faire des heures supplémentaires pendant la semaine de référence dans l’emploi principal, hors salariés au forfait en jours.
 - **Lecture** : en 2023, parmi les salariés à temps complet (hors forfait-jours), 68 % des hommes reçoivent une compensation sous forme de salaire ou de repos pour toutes les heures supplémentaires effectuées.

@@ -1,0 +1,126 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:heures-supplementaires edition:2025 publication:rapport statut:realisation
+p002-t004	*			grandeur:indice-des-heures-supplementaires-par-salarie unite:indice
+p002-t004	0:1	100		exercice:2013 mois:janvier-a-mars
+p002-t004	1:1	102.2		exercice:2013 mois:avril-a-juin
+p002-t004	2:1	103.2		exercice:2013 mois:juillet-a-septembre
+p002-t004	3:1	102.1		exercice:2013 mois:octobre-a-decembre
+p002-t004	4:1	102		exercice:2014 mois:janvier-a-mars
+p002-t004	5:1	101.3		exercice:2014 mois:avril-a-juin
+p002-t004	6:1	102.1		exercice:2014 mois:juillet-a-septembre
+p002-t004	7:1	101.6		exercice:2014 mois:octobre-a-decembre
+p002-t004	8:1	101.9		exercice:2015 mois:janvier-a-mars
+p002-t004	9:1	103.1		exercice:2015 mois:avril-a-juin
+p002-t004	10:1	104.6		exercice:2015 mois:juillet-a-septembre
+p002-t004	11:1	105.4		exercice:2015 mois:octobre-a-decembre
+p002-t004	12:1	102.4		exercice:2016 mois:janvier-a-mars
+p002-t004	13:1	99.7		exercice:2016 mois:avril-a-juin
+p002-t004	14:1	102.6		exercice:2016 mois:juillet-a-septembre
+p002-t004	15:1	99.5		exercice:2016 mois:octobre-a-decembre
+p002-t004	16:1	103		exercice:2017 mois:janvier-a-mars
+p002-t004	17:1	102.6		exercice:2017 mois:avril-a-juin
+p002-t004	18:1	101.8		exercice:2017 mois:juillet-a-septembre
+p002-t004	19:1	102.3		exercice:2017 mois:octobre-a-decembre
+p002-t004	20:1	99.9		exercice:2018 mois:janvier-a-mars
+p002-t004	21:1	100.7		exercice:2018 mois:avril-a-juin
+p002-t004	22:1	103.5		exercice:2018 mois:juillet-a-septembre
+p002-t004	23:1	109.9		exercice:2018 mois:octobre-a-decembre
+p002-t004	24:1	111.3		exercice:2019 mois:janvier-a-mars
+p002-t004	25:1	114.1		exercice:2019 mois:avril-a-juin
+p002-t004	26:1	112.3		exercice:2019 mois:juillet-a-septembre
+p002-t004	27:1	113.7		exercice:2019 mois:octobre-a-decembre
+p002-t004	28:1	112.5		exercice:2020 mois:janvier-a-mars
+p002-t004	29:1	86.8		exercice:2020 mois:avril-a-juin
+p002-t004	30:1	108.8		exercice:2020 mois:juillet-a-septembre
+p002-t004	31:1	106		exercice:2020 mois:octobre-a-decembre
+p002-t004	32:1	107.4		exercice:2021 mois:janvier-a-mars
+p002-t004	33:1	109.3		exercice:2021 mois:avril-a-juin
+p002-t004	34:1	114.7		exercice:2021 mois:juillet-a-septembre
+p002-t004	35:1	116.3		exercice:2021 mois:octobre-a-decembre
+p002-t004	36:1	118.4		exercice:2022 mois:janvier-a-mars
+p002-t004	37:1	119.9		exercice:2022 mois:avril-a-juin
+p002-t004	38:1	117.6		exercice:2022 mois:juillet-a-septembre
+p002-t004	39:1	117.7		exercice:2022 mois:octobre-a-decembre
+p002-t004	40:1	120.3		exercice:2023 mois:janvier-a-mars
+p002-t004	41:1	120.5		exercice:2023 mois:avril-a-juin
+p002-t004	42:1	118		exercice:2023 mois:juillet-a-septembre
+p002-t004	43:1	119.7		exercice:2023 mois:octobre-a-decembre
+p003-t003	*			exercice:2023
+p003-t003	*:1			grandeur:taux-de-recours unite:pourcentage
+p003-t003	*:2			calcul:moyenne grandeur:duree unite:heure
+p003-t003	*:3			calcul:moyenne grandeur:montant unite:euro
+p003-t003	2:*			sexe:hommes
+p003-t003	3:*			sexe:femmes
+p003-t003	5:*			age:moins-de-30
+p003-t003	6:*			age:30-39
+p003-t003	7:*			age:40-49
+p003-t003	8:*			age:50-59
+p003-t003	9:*			age:60-et-plus
+p003-t003	11:*			categorie-sociale:cadres-et-professions-intellectuelles-superieures
+p003-t003	12:*			categorie-sociale:professions-intermediaires
+p003-t003	13:*			categorie-sociale:employes
+p003-t003	14:*			categorie-sociale:ouvriers
+p003-t003	16:*			taille-d-entreprise:0-a-9-salaries
+p003-t003	17:*			taille-d-entreprise:10-a-19-salaries
+p003-t003	18:*			taille-d-entreprise:20-a-49-salaries
+p003-t003	19:*			taille-d-entreprise:50-a-99-salaries
+p003-t003	20:*			taille-d-entreprise:100-a-249-salaries
+p003-t003	21:*			taille-d-entreprise:250-a-499-salaries
+p003-t003	22:*			taille-d-entreprise:500-salaries-ou-plus
+p003-t003	0:1	53		
+p003-t003	0:2	104		
+p003-t003	0:3	1906		
+p003-t003	2:1	60		
+p003-t003	2:2	117		
+p003-t003	2:3	2170		
+p003-t003	3:1	44		
+p003-t003	3:2	79		
+p003-t003	3:3	1403		
+p003-t003	5:1	50		
+p003-t003	5:2	88		
+p003-t003	5:3	1425		
+p003-t003	6:1	57		
+p003-t003	6:2	111		
+p003-t003	6:3	2093		
+p003-t003	7:1	56		
+p003-t003	7:2	112		
+p003-t003	7:3	2163		
+p003-t003	8:1	55		
+p003-t003	8:2	112		
+p003-t003	8:3	2157		
+p003-t003	9:1	44		
+p003-t003	9:2	102		
+p003-t003	9:3	1954		
+p003-t003	11:1	38		
+p003-t003	11:2	121		
+p003-t003	11:3	3151		
+p003-t003	12:1	46		
+p003-t003	12:2	95		
+p003-t003	12:3	1932		
+p003-t003	13:1	50		
+p003-t003	13:2	87		
+p003-t003	13:3	1421		
+p003-t003	14:1	69		
+p003-t003	14:2	117		
+p003-t003	14:3	2036		
+p003-t003	16:1	47		
+p003-t003	16:2	128		
+p003-t003	16:3	2294		
+p003-t003	17:1	60		
+p003-t003	17:2	135		
+p003-t003	17:3	2470		
+p003-t003	18:1	61		
+p003-t003	18:2	131		
+p003-t003	18:3	2435		
+p003-t003	19:1	57		
+p003-t003	19:2	110		
+p003-t003	19:3	2034		
+p003-t003	20:1	55		
+p003-t003	20:2	99		
+p003-t003	20:3	1813		
+p003-t003	21:1	51		
+p003-t003	21:2	83		
+p003-t003	21:3	1511		
+p003-t003	22:1	50		
+p003-t003	22:2	64		
+p003-t003	22:3	1181		

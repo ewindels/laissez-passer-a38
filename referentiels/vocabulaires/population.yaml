@@ -69,3 +69,7 @@ valeurs:
     nom: "Indépendants"
   hors-independants:
     nom: "Hors indépendants"
+  premiere-personne-a-charge:
+    nom: "Première personne à charge du foyer fiscal"
+  deuxieme-personne-a-charge:
+    nom: "Deuxième personne à charge du foyer fiscal"

@@ -1,0 +1,160 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			edition:2026 publication:rapport statut:realisation
+p001-t001	*:3			grandeur:declarations-par-annee-de-revenus unite:nombre
+p001-t001	*:4			grandeur:montant-declare-par-annee-de-revenus unite:euro
+p001-t001	0:*			depense-fiscale:120136 exercice:2007 population:declarant-1
+p001-t001	1:*			depense-fiscale:120136 exercice:2008 population:declarant-1
+p001-t001	2:*			depense-fiscale:120136 exercice:2009 population:declarant-1
+p001-t001	3:*			depense-fiscale:120136 exercice:2010 population:declarant-1
+p001-t001	4:*			depense-fiscale:120136 exercice:2011 population:declarant-1
+p001-t001	5:*			depense-fiscale:120136 exercice:2012 population:declarant-1
+p001-t001	6:*			depense-fiscale:120136 exercice:2013 population:declarant-1
+p001-t001	7:*			depense-fiscale:120136 exercice:2007 population:declarant-2
+p001-t001	8:*			depense-fiscale:120136 exercice:2008 population:declarant-2
+p001-t001	9:*			depense-fiscale:120136 exercice:2009 population:declarant-2
+p001-t001	10:*			depense-fiscale:120136 exercice:2010 population:declarant-2
+p001-t001	11:*			depense-fiscale:120136 exercice:2011 population:declarant-2
+p001-t001	12:*			depense-fiscale:120136 exercice:2012 population:declarant-2
+p001-t001	13:*			depense-fiscale:120136 exercice:2013 population:declarant-2
+p001-t001	14:*			depense-fiscale:120136 exercice:2007 population:premiere-personne-a-charge
+p001-t001	15:*			depense-fiscale:120136 exercice:2008 population:premiere-personne-a-charge
+p001-t001	16:*			depense-fiscale:120136 exercice:2009 population:premiere-personne-a-charge
+p001-t001	17:*			depense-fiscale:120136 exercice:2010 population:premiere-personne-a-charge
+p001-t001	18:*			depense-fiscale:120136 exercice:2011 population:premiere-personne-a-charge
+p001-t001	19:*			depense-fiscale:120136 exercice:2012 population:premiere-personne-a-charge
+p001-t001	20:*			depense-fiscale:120136 exercice:2013 population:premiere-personne-a-charge
+p001-t001	21:*			depense-fiscale:120136 exercice:2007 population:deuxieme-personne-a-charge
+p001-t001	22:*			depense-fiscale:120136 exercice:2008 population:deuxieme-personne-a-charge
+p001-t001	23:*			depense-fiscale:120136 exercice:2009 population:deuxieme-personne-a-charge
+p001-t001	24:*			depense-fiscale:120136 exercice:2010 population:deuxieme-personne-a-charge
+p001-t001	25:*			depense-fiscale:120136 exercice:2011 population:deuxieme-personne-a-charge
+p001-t001	26:*			depense-fiscale:120136 exercice:2012 population:deuxieme-personne-a-charge
+p001-t001	27:*			depense-fiscale:120136 exercice:2013 population:deuxieme-personne-a-charge
+p001-t001	28:*			depense-fiscale:120146 exercice:2019 population:declarant-1
+p001-t001	29:*			depense-fiscale:120146 exercice:2020 population:declarant-1
+p001-t001	30:*			depense-fiscale:120146 exercice:2021 population:declarant-1
+p001-t001	31:*			depense-fiscale:120146 exercice:2022 population:declarant-1
+p001-t001	32:*			depense-fiscale:120146 exercice:2023 population:declarant-1
+p001-t001	33:*			depense-fiscale:120146 exercice:2024 population:declarant-1
+p001-t001	34:*			depense-fiscale:120146 exercice:2019 population:declarant-2
+p001-t001	35:*			depense-fiscale:120146 exercice:2020 population:declarant-2
+p001-t001	36:*			depense-fiscale:120146 exercice:2021 population:declarant-2
+p001-t001	37:*			depense-fiscale:120146 exercice:2022 population:declarant-2
+p001-t001	38:*			depense-fiscale:120146 exercice:2023 population:declarant-2
+p001-t001	39:*			depense-fiscale:120146 exercice:2024 population:declarant-2
+p001-t001	40:*			depense-fiscale:120146 exercice:2019 population:premiere-personne-a-charge
+p001-t001	41:*			depense-fiscale:120146 exercice:2020 population:premiere-personne-a-charge
+p001-t001	42:*			depense-fiscale:120146 exercice:2021 population:premiere-personne-a-charge
+p001-t001	43:*			depense-fiscale:120146 exercice:2022 population:premiere-personne-a-charge
+p001-t001	44:*			depense-fiscale:120146 exercice:2023 population:premiere-personne-a-charge
+p001-t001	45:*			depense-fiscale:120146 exercice:2024 population:premiere-personne-a-charge
+p001-t001	46:*			depense-fiscale:120146 exercice:2019 population:deuxieme-personne-a-charge
+p001-t001	47:*			depense-fiscale:120146 exercice:2020 population:deuxieme-personne-a-charge
+p001-t001	48:*			depense-fiscale:120146 exercice:2021 population:deuxieme-personne-a-charge
+p001-t001	49:*			depense-fiscale:120146 exercice:2022 population:deuxieme-personne-a-charge
+p001-t001	50:*			depense-fiscale:120146 exercice:2023 population:deuxieme-personne-a-charge
+p001-t001	51:*			depense-fiscale:120146 exercice:2024 population:deuxieme-personne-a-charge
+p001-t001	0:3	3816531		
+p001-t001	0:4	1699884174		
+p001-t001	1:3	7843169		
+p001-t001	1:4	10172520837		
+p001-t001	2:3	7617166		
+p001-t001	2:4	10142195059		
+p001-t001	3:3	7915328		
+p001-t001	3:4	11026496612		
+p001-t001	4:3	7968965		
+p001-t001	4:4	11697763984		
+p001-t001	5:3	7189089		
+p001-t001	5:4	8010389758		
+p001-t001	6:3	415486		
+p001-t001	6:4	393248281		
+p001-t001	7:3	627696		
+p001-t001	7:4	216455531		
+p001-t001	8:3	1618681		
+p001-t001	8:4	1421551142		
+p001-t001	9:3	1627637		
+p001-t001	9:4	1487908804		
+p001-t001	10:3	1717893		
+p001-t001	10:4	1670617570		
+p001-t001	11:3	1746392		
+p001-t001	11:4	1784782621		
+p001-t001	12:3	1534525		
+p001-t001	12:4	1271472311		
+p001-t001	13:3	76447		
+p001-t001	13:4	53807702		
+p001-t001	14:3	7625		
+p001-t001	14:4	2802266		
+p001-t001	15:3	14608		
+p001-t001	15:4	6552015		
+p001-t001	16:3	12270		
+p001-t001	16:4	5444680		
+p001-t001	17:3	12512		
+p001-t001	17:4	5256829		
+p001-t001	18:3	13333		
+p001-t001	18:4	5894405		
+p001-t001	19:3	7539		
+p001-t001	19:4	2764483		
+p001-t001	20:3	931		
+p001-t001	20:4	701318		
+p001-t001	21:3	784		
+p001-t001	21:4	293167		
+p001-t001	22:3	1379		
+p001-t001	22:4	732968		
+p001-t001	23:3	1121		
+p001-t001	23:4	530032		
+p001-t001	24:3	1199		
+p001-t001	24:4	553194		
+p001-t001	25:3	1322		
+p001-t001	25:4	651761		
+p001-t001	26:3	733		
+p001-t001	26:4	284768		
+p001-t001	27:3	132		
+p001-t001	27:4	139677		
+p001-t001	28:3	354588		
+p001-t001	28:4	907766840		
+p001-t001	29:3	2830557		
+p001-t001	29:4	4193162385		
+p001-t001	30:3	8032567		
+p001-t001	30:4	12387011160		
+p001-t001	31:3	9223305		
+p001-t001	31:4	15649180763		
+p001-t001	32:3	9880434		
+p001-t001	32:4	17196719025		
+p001-t001	33:3	10062536		
+p001-t001	33:4	17996526307		
+p001-t001	34:3	98053		
+p001-t001	34:4	199937313		
+p001-t001	35:3	592554		
+p001-t001	35:4	742169918		
+p001-t001	36:3	1803489		
+p001-t001	36:4	2402315897		
+p001-t001	37:3	2116850		
+p001-t001	37:4	3109979393		
+p001-t001	38:3	2250299		
+p001-t001	38:4	3396390114		
+p001-t001	39:3	2298809		
+p001-t001	39:4	3673534276		
+p001-t001	40:3	2194		
+p001-t001	40:4	1937184		
+p001-t001	41:3	13399		
+p001-t001	41:4	5546697		
+p001-t001	42:3	98362		
+p001-t001	42:4	29141209		
+p001-t001	43:3	109590		
+p001-t001	43:4	29563834		
+p001-t001	44:3	130725		
+p001-t001	44:4	35028296		
+p001-t001	45:3	416914		
+p001-t001	45:4	139444727		
+p001-t001	46:3	572		
+p001-t001	46:4	802285		
+p001-t001	47:3	2645		
+p001-t001	47:4	1068916		
+p001-t001	48:3	19510		
+p001-t001	48:4	4848743		
+p001-t001	49:3	26132		
+p001-t001	49:4	6538805		
+p001-t001	50:3	26568		
+p001-t001	50:4	6902680		
+p001-t001	51:3	66820		
+p001-t001	51:4	21229348		
