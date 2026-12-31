@@ -4482,10 +4482,8 @@ Indice 100 = 29 210 euros. Champ : ménages ordinaires vivant en France métropo
 <!-- p. 165 -->
 <!-- entete-page: Annexe III 5 -->
 
-Tableau 2 : Répartition du coût budgétaire du quotient familial par nombre d’enfants (2019 sur
-
 <!-- tableau id=p165-t101 pages=165 -->
-- **Titre** : les revenus 2018)
+- **Titre** : Tableau 2 : Répartition du coût budgétaire du quotient familial par nombre d’enfants (2019 sur les revenus 2018)
 
 | Nombre d’enfants | Nombre de foyers fiscaux bénéficiaires | Coût budgétaire du QF en émission (en M€) |
 | --- | --- | --- |
@@ -4839,10 +4837,8 @@ Par ailleurs la redistribution horizontale par le QF repose sur l’hypothèse q
 <!-- p. 177 -->
 <!-- entete-page: Annexe III 17 -->
 
-Tableau 7 : Répartition du quotient familial par décile de revenu fiscal de référence (RFR),
-
 <!-- tableau id=p177-t101 pages=177 -->
-- **Titre** : revenus 2018.
+- **Titre** : Tableau 7 : Répartition du quotient familial par décile de revenu fiscal de référence (RFR), revenus 2018.
 
 | Borne inférieure du montant de RFR (en €) | Borne supérieure du montant de RFR (en €) | Nombre de foyers fiscaux bénéficiaires | Coût budgétaire du QF en émission (en M€) | Part du coût total du QF (en %) |
 | --- | --- | --- | --- | --- |
@@ -8183,10 +8179,8 @@ Le quotient familial constitue un mode de calcul de l’impôt intrinsèquement 
 
 Le quotient familial représente un levier majeur de la politique familiale, estimé à 12Md€ en 2019 pour 7 millions de foyers, opérant une redistribution horizontale consistant en une compensation des charges de famille en fonction du nombre d’enfants, quel que soit le décile de revenus du foyer considéré. Le tableau 8 montre que près de 20% du coût budgétaire du quotient familial est concentré sur les 10% de foyers fiscaux ayant le revenu fiscal de référence le plus élevé.
 
-Tableau 8 : Répartition du quotient familial par déciles de revenu fiscal de référence (RFR),
-
 <!-- tableau id=p314-t350 pages=314 -->
-- **Titre** : revenus 2018
+- **Titre** : Tableau 8 : Répartition du quotient familial par déciles de revenu fiscal de référence (RFR), revenus 2018
 
 | Borne inférieure du montant de RFR (en €) | Borne supérieure du montant de RFR (en €) | Nombre de foyers fiscaux bénéficiaires | Coût budgétaire du QF en émission (en M€) |
 | --- | --- | --- | --- |

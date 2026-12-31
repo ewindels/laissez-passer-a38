@@ -26,9 +26,9 @@ errata: []
 
 ## Juin 2020
 
-# Les dispositifs conjugaux et familiaux réduisent l’impôt sur le revenu de 29,7 milliards d’euros E
+# Les dispositifs conjugaux et familiaux réduisent l’impôt sur le revenu de 29,7 milliards d’euros
 
-## n France, l’impôt sur le revenu est conjugalisé et familialisé, c’est-à-dire qu’il tient compte des ressources et des charges familiales du foyer fiscal.
+## En France, l’impôt sur le revenu est conjugalisé et familialisé, c’est-à-dire qu’il tient compte des ressources et des charges familiales du foyer fiscal.
 
 En 2018, en France métropolitaine, les mécanismes conjugaux et familiaux réduisent les recettes fiscales de 29,7 milliards d’euros. Sans ces dispositifs, et à comportements des ménages inchangés, 15,1 millions de ménages paieraient un impôt plus élevé, dont 4,8 millions de ménages non imposables qui le deviendraient alors. Par ailleurs, 1,1 million de ménages paieraient un impôt plus faible, en raison principalement du mécanisme de décote, dont le calcul peut être moins favorable aux couples qu’aux personnes seules.
 
@@ -57,27 +57,22 @@ Afin d’évaluer les effets budgétaires et redis-tributifs des dispositifs con
 
 # 4,8 millions de ménages deviennent non imposables
 
-## 1 Effets des dispositifs de conjugalisation et de familialisation de l’impôt sur le revenu en 2018
-
 4,8 millions de ménages ne sont pas assujet-tis à l’IR en raison des dispositifs conjugaux et familiaux mais l’auraient été en leur absence. Cette baisse se décompose en 1,7 million dû à la conjugalisation et 3,0 millions dus à la familialisation. La part de ménages imposables passe de 68,1 % à 51,5 %, soit une baisse de 16,6 points. La baisse de la part de ménages imposables est plus faible pour les ménages aux extré-mités des échelles de niveau de vie. Les revenus des plus modestes sont trop faibles pour être imposables, même en l’absence des dispositifs conjugaux et familiaux. Les revenus des plus aisés, au contraire, sont trop élevés pour que ces dispositifs les rendent non imposables. Au niveau de vie médian, plus des trois quarts des ménages seraient imposables si les dispositifs conju-gaux et familiaux de calcul de l’impôt n’existaient pas, alors que seulement la moitié d’entre eux le sont avec l’IR de 2018.
 
-Baisse des recettes fiscales
+<!-- tableau id=p002-t395 pages=2 -->
+- **Titre** : 1 Effets des dispositifs de conjugalisation et de familialisation de l’impôt sur le revenu en 2018
 
-Ménages gagnants
+|  | Baisse des recettes fiscales › (en Md€ par an) | Baisse des recettes fiscales › (en %) | Ménages gagnants (en millions) | Ménages perdants (en millions) | Gain moyen par ménage gagnant (en euros par an) | Perte moyenne par ménage perdant (en euros par an) | Effet moyen cumulé (en euros par an) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Conjugalisation | 10,8 | 11,1 | 6,8 | 2,4 | 1 730 | – 430 | 1 160 |
+| Familialisation | 19,0 | 19,5 | 12,1 | ns | 1 570 | ns | 1 550 |
+| Effet cumulé | 29,7 | 30,6 | 15,1 | 1,1 | 2 000 | – 530 | 1 830 |
 
-Ménages perdants
-
-Gain moyen par ménage gagnant
-
-Perte moyenne par
-
-Effet moyen
-
-ménage perdant
-
-cumulé
-
-(en Md€ par an) (en %) (en millions) (en euros par an) Conjugalisation 10,8 11,1 6,8 2,4 1 730 – 430 1 160 Familialisation 19,0 19,5 12,1 ns 1 570 ns 1 550 Effet cumulé 29,7 30,6 15,1 1,1 2 000 – 530 1 830 ns : non significatif. Lecture : par rapport à une imposition fictive individualisée, les recettes fiscales de l’IR diminuent de 29,7 milliards d’euros (Md€), soit 30,6 % de baisse en raison des dispositifs conjugaux et familiaux. Les dispositifs conjugaux seuls entraînent une baisse de l’impôt pour 6,8 millions de ménages dits gagnants, pour un montant moyen de 1 730 euros par an, et une hausse de l’impôt pour 2,4 millions de ménages dits per-dants, pour un montant moyen de 430 euros par an. L’effet moyen de la conjugalisation représente un gain de 1 160 euros par an. Champ : France métropolitaine, ménages ordinaires dont le revenu est positif ou nul et dont la personne de référence n’est pas étudiante. Sources : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees-Cnaf, modèle Ines 2018, calculs de l’auteur.
+- **Note** : ns : non significatif.
+- **Lecture** : par rapport à une imposition fictive individualisée, les recettes fiscales de l’IR diminuent de 29,7 milliards d’euros (Md€), soit 30,6 % de baisse en raison des dispositifs conjugaux et familiaux. Les dispositifs conjugaux seuls entraînent une baisse de l’impôt pour 6,8 millions de ménages dits gagnants, pour un montant moyen de 1 730 euros par an, et une hausse de l’impôt pour 2,4 millions de ménages dits per-dants, pour un montant moyen de 430 euros par an. L’effet moyen de la conjugalisation représente un gain de 1 160 euros par an.
+- **Champ** : France métropolitaine, ménages ordinaires dont le revenu est positif ou nul et dont la personne de référence n’est pas étudiante.
+- **Source** : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees-Cnaf, modèle Ines 2018, calculs de l’auteur.
+<!-- /tableau -->
 
 ## 2 Ménages gagnants, perdants ou neutres aux dispositifs de conjugalisation et familialisation de l’impôt sur le revenu en fonction du niveau de vie
 

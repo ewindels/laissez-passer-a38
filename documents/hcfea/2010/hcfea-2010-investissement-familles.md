@@ -87,12 +87,8 @@ Le tableau ci-après fait apparaître les différentes composantes de l’invest
 
 <!-- p. 6 -->
 
-Tableau 1 : Investissement de la Nation en direction des familles en France selon le HCF, EUROSTAT et
-
-l’OCDE (en Mds€)
-
 <!-- tableau id=p006-t137 pages=6 -->
-- **Titre** : Cases en grisé = dépenses non intégrées dans la fonction famille
+- **Titre** : Tableau 1 : Investissement de la Nation en direction des familles en France selon le HCF, EUROSTAT et l’OCDE (en Mds€)
 
 | Années | HCF hypothèse haute › 2008 | HCF hypothèse basse › 2008 | EUROSTAT -Sespros - › 2008 | OCDE - Socx-2005 |
 | --- | --- | --- | --- | --- |
@@ -124,19 +120,15 @@ l’OCDE (en Mds€)
 | Total autres | 27,2 | 14,5 | 6,2 | 11,9 |
 | Total familles avec enfant(s) à charge | 100,2 | 61,4 | 47,8 | 65,1 |
 | En part du PIB | 5,1% | 3,2% | 2,5% | 3,8% |
+| Familles n'ayant plus d'enfant à charge |  |  |  |  |
+| Droits familiaux retraite | 16,3 | 16,3 |  |  |
+| Dépenses fiscales | 2,2 | 2,2 |  |  |
+| Total familles sans enfant à charge | 18,5 | 18,5 |  |  |
+| Total familles avec et sans enfant à charge | 118,7 | 78,4 | 47,8 | 65,1 |
+| En part de PIB | 6,1% | 4,0% | 2,5% | 3,8% |
+
+- **Note** : Cases en grisé = dépenses non intégrées dans la fonction famille
 <!-- /tableau -->
-
-Familles n'ayant plus d'enfant à charge
-
-Droits familiaux retraite 16,3 16,3
-
-Dépenses fiscales 2,2 2,2
-
-Total familles sans enfant à charge 18,5 18,5
-
-Total familles avec et sans enfant à charge 118,7 78,4 47,8 65,1
-
-En part de PIB 6,1% 4,0% 2,5% 3,8%
 
 (1) y compris AVPF pour le HCF (2) Les différences de dépenses d'action sociale s'expliquent par la prise en compte ou non d'une certaine partie des dépenses des collectivités locales (au titre de l'aide sociale ou des aides aux transports d'enfants notamment). Sources : HCF – L’investissement de la Nation en direction des familles ; Eurostat (Sespros et données transmises par la Drees) ; Ocde.
 
