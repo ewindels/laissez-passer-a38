@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p015	*			dispositif:dedoublement-des-classes-en-education-prioritaire edition:2017 publication:rapport
+p015	Dès la rentrée 2017, [2 500] postes sont consacrés	2500		exercice:2017 grandeur:emplois-mobilises population:classes-de-cp-en-rep-plus statut:realisation unite:nombre
+p015	en 2018, [3 500] le seront pour le dédoublement	3500		exercice:2018 grandeur:emplois-mobilises population:classes-de-cp-en-rep statut:prevision unite:nombre
+p015	pour un coût estimé à [154] millions d’euros (hors CAS)	154000000	1000000	exercice:2018 grandeur:depense statut:prevision unite:euro

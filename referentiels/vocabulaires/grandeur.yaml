@@ -774,3 +774,13 @@ valeurs:
     nom: "Indice de référence des loyers (IRL), raccordé à l'indice du coût de la construction (base 100 en 1987)"
   indice-du-cout-de-la-construction:
     nom: "Indice du coût de la construction (ICC, base 100 en 1987)"
+  taux-de-maitrise-satisfaisante:
+    nom: "Taux de maîtrise satisfaisante"
+    # part des élèves au-dessus du seuil 2 d'une évaluation nationale, dans une compétence
+  ecart-standardise-de-score:
+    nom: "Écart standardisé de score"
+    alias: ["D de Cohen"]
+    # avec le secteur public hors éducation prioritaire, en % de l'écart-type
+  emplois-mobilises:
+    nom: "Emplois mobilisés"
+    # emplois affectés à une mesure, créés ou redéployés

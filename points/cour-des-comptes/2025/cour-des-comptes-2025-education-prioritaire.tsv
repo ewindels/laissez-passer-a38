@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p019	*			dispositif:dedoublement-des-classes-en-education-prioritaire edition:2025 publication:rapport statut:realisation
+p019	Le dédoublement a mobilisé [15 987] emplois (ETP) supplémentaires	15987		grandeur:emplois-mobilises unite:etp
+p019	généré un surcoût en emplois de près de [800 M€] par an	800000000	1000000	grandeur:depense unite:euro

@@ -50,3 +50,6 @@ valeurs:
     nom: "Variation par déploiement"
   mediane:
     nom: "Médiane"
+  ecart-avec-le-secteur-public-hors-education-prioritaire:
+    nom: "Écart avec le secteur public hors éducation prioritaire"
+    # taux du secteur public hors éducation prioritaire moins taux du réseau nommé par `dispositif`

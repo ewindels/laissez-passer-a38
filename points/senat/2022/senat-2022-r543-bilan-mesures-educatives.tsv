@@ -1,0 +1,40 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2022 grandeur:emplois-mobilises publication:rapport unite:etp
+p051	À la rentrée 2021, [2 949] emplois y ont été dédiés	2949		dispositif:dedoublement-des-classes-en-education-prioritaire periode:2020-2021 population:grandes-sections statut:realisation
+p052-t126	*			dispositif:dedoublement-des-classes-en-education-prioritaire
+p052-t126	*:2			exercice:2018 statut:realisation
+p052-t126	*:3			exercice:2019 statut:realisation
+p052-t126	*:4			exercice:2020 statut:realisation
+p052-t126	*:5			exercice:2021 statut:realisation
+p052-t126	*:6			exercice:2022 statut:prevision
+p052-t126	*:8			periode:2020-2023 statut:prevision
+p052-t126	*:9			periode:2017-2023
+p052-t126	0:*			population:classes-de-cp-et-ce1-en-rep-plus
+p052-t126	1:*			population:classes-de-cp-et-ce1-en-rep
+p052-t126	3:*			population:grandes-sections-en-rep-plus
+p052-t126	4:*			population:grandes-sections-en-rep
+p052-t126	0:1	2200		exercice:2017 statut:realisation
+p052-t126	0:2	1500		
+p052-t126	0:3	700		
+p052-t126	0:9	4400		statut:realisation
+p052-t126	1:2	3200		
+p052-t126	1:3	3184		
+p052-t126	1:9	6384		statut:realisation
+p052-t126	2:8	5902		population:grandes-sections
+p052-t126	2:9	16686		statut:prevision
+p052-t126	3:4	480		
+p052-t126	3:5	1457		
+p052-t126	3:6	402		
+p052-t126	3:8	2339		
+p052-t126	3:9	2339		statut:prevision
+p052-t126	4:4	455		
+p052-t126	4:5	557		
+p052-t126	4:6	887		
+p052-t126	4:7	1664		exercice:2023 statut:prevision
+p052-t126	4:8	3563		
+p052-t126	4:9	3563		statut:prevision
+p056-t636	*			periode:2017-2023 statut:prevision
+p056-t636	0:2	10800		dispositif:dedoublement-des-classes-en-education-prioritaire population:classes-de-cp-et-ce1
+p056-t636	1:2	5900		dispositif:dedoublement-des-classes-en-education-prioritaire population:grandes-sections
+p056-t636	2:2	2600		dispositif:plafonnement-a-24-eleves-hors-education-prioritaire
+p056-t636	3:2	19300		dispositif:dedoublement-et-plafonnement-des-classes

@@ -1,5 +1,96 @@
 lieu	position	valeur	facteur	tags
-p052-t105	*			exercice:2021 statut:realisation
+*	*			statut:realisation
+p018-t125	*			competence:lire-a-voix-haute-un-texte edition:2023 grandeur:taux-de-maitrise-satisfaisante publication:rapport
+p018-t125	*:2			dispositif:education-prioritaire-rep population:eleves-en-debut-de-ce1
+p018-t125	*:3			population:eleves-en-debut-de-ce1-du-public-hors-education-prioritaire
+p018-t125	*:4			calcul:ecart-avec-le-secteur-public-hors-education-prioritaire dispositif:education-prioritaire-rep population:eleves-en-debut-de-ce1 unite:point
+p018-t125	0:*			exercice:2018
+p018-t125	1:*			exercice:2019
+p018-t125	2:*			calcul:variation periode:2018-2019 unite:point
+p018-t125	0:2	59.2		unite:pourcentage
+p018-t125	0:3	70.4		unite:pourcentage
+p018-t125	0:4	11.2		
+p018-t125	1:2	64.7		unite:pourcentage
+p018-t125	1:3	71.9		unite:pourcentage
+p018-t125	1:4	7.2		
+p018-t125	2:2	5.5		
+p018-t125	2:3	1.5		
+p020-t071	*			edition:2023 grandeur:taux-de-maitrise-satisfaisante publication:rapport
+p020-t071	*:3			dispositif:education-prioritaire-rep-plus population:eleves-en-debut-de-ce1
+p020-t071	*:4			dispositif:education-prioritaire-rep population:eleves-en-debut-de-ce1
+p020-t071	*:5			population:eleves-en-debut-de-ce1-du-public-hors-education-prioritaire
+p020-t071	0:*			competence:comprendre-des-mots-entendus exercice:2018 unite:pourcentage
+p020-t071	1:*			competence:comprendre-des-mots-entendus exercice:2022 unite:pourcentage
+p020-t071	2:*			calcul:variation competence:comprendre-des-mots-entendus periode:2018-2022 unite:point
+p020-t071	3:*			competence:comprendre-des-phrases-entendues exercice:2018 unite:pourcentage
+p020-t071	4:*			competence:comprendre-des-phrases-entendues exercice:2022 unite:pourcentage
+p020-t071	5:*			calcul:variation competence:comprendre-des-phrases-entendues periode:2018-2022 unite:point
+p020-t071	0:3	50.6		
+p020-t071	0:4	60.4		
+p020-t071	0:5	81.3		
+p020-t071	1:3	48.6		
+p020-t071	1:4	59.8		
+p020-t071	1:5	80.6		
+p020-t071	2:3	-2		
+p020-t071	2:4	-0.6		
+p020-t071	2:5	-0.7		
+p020-t071	3:3	55.6		
+p020-t071	3:4	63.6		
+p020-t071	3:5	80.1		
+p020-t071	4:3	61		
+p020-t071	4:4	70.4		
+p020-t071	4:5	85.5		
+p020-t071	5:3	5.4		
+p020-t071	5:4	6.8		
+p020-t071	5:5	5.4		
+p020-t544	*			competence:ecrire-des-nombres-entiers edition:2023 grandeur:taux-de-maitrise-satisfaisante publication:rapport
+p020-t544	*:2			dispositif:education-prioritaire-rep population:eleves-en-debut-de-ce1
+p020-t544	*:3			population:eleves-en-debut-de-ce1-du-public-hors-education-prioritaire
+p020-t544	*:4			calcul:ecart-avec-le-secteur-public-hors-education-prioritaire dispositif:education-prioritaire-rep population:eleves-en-debut-de-ce1 unite:point
+p020-t544	0:*			exercice:2018
+p020-t544	1:*			exercice:2019
+p020-t544	2:*			calcul:variation periode:2018-2019 unite:point
+p020-t544	0:2	59.4		unite:pourcentage
+p020-t544	0:3	70.7		unite:pourcentage
+p020-t544	0:4	11.3		
+p020-t544	1:2	67.3		unite:pourcentage
+p020-t544	1:3	73.4		unite:pourcentage
+p020-t544	1:4	6.1		
+p020-t544	2:2	7.9		
+p020-t544	2:3	2.7		
+p021-t152	*			competence:ecrire-des-nombres-entiers edition:2023 grandeur:taux-de-maitrise-satisfaisante publication:rapport
+p021-t152	*:3			dispositif:education-prioritaire-rep-plus population:eleves-en-debut-de-ce1
+p021-t152	*:4			dispositif:education-prioritaire-rep population:eleves-en-debut-de-ce1
+p021-t152	*:5			population:eleves-en-debut-de-ce1-du-public-hors-education-prioritaire
+p021-t152	0:*			exercice:2019 unite:pourcentage
+p021-t152	1:*			exercice:2022 unite:pourcentage
+p021-t152	2:*			calcul:variation periode:2019-2022 unite:point
+p021-t152	0:3	61.1		
+p021-t152	0:4	67.3		
+p021-t152	0:5	73.4		
+p021-t152	1:3	63.6		
+p021-t152	1:4	69.5		
+p021-t152	1:5	75.7		
+p021-t152	2:3	2.5		
+p021-t152	2:4	2.2		
+p021-t152	2:5	2.3		
+p021-t331	*			competence:calculer-mentalement edition:2023 grandeur:taux-de-maitrise-satisfaisante publication:rapport
+p021-t331	*:3			dispositif:education-prioritaire-rep-plus population:eleves-en-debut-de-ce1
+p021-t331	*:4			dispositif:education-prioritaire-rep population:eleves-en-debut-de-ce1
+p021-t331	*:5			population:eleves-en-debut-de-ce1-du-public-hors-education-prioritaire
+p021-t331	0:*			exercice:2019 unite:pourcentage
+p021-t331	1:*			exercice:2022 unite:pourcentage
+p021-t331	2:*			calcul:variation periode:2019-2022 unite:point
+p021-t331	0:3	65.9		
+p021-t331	0:4	70.3		
+p021-t331	0:5	76.8		
+p021-t331	1:3	66.1		
+p021-t331	1:4	70.4		
+p021-t331	1:5	77.4		
+p021-t331	2:3	0.2		
+p021-t331	2:4	0.1		
+p021-t331	2:5	0.6		
+p052-t105	*			exercice:2021
 p052-t105	*:1			dispositif:education-prioritaire-rep-plus grandeur:ecoles unite:nombre
 p052-t105	*:2			dispositif:education-prioritaire-rep-plus grandeur:eleves unite:personne
 p052-t105	*:3			calcul:part dispositif:education-prioritaire-rep-plus grandeur:eleves
