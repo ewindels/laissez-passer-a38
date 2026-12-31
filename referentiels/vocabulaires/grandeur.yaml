@@ -656,3 +656,34 @@ valeurs:
     nom: "Nouvelles caméras financées"
   cameras-renouvelees:
     nom: "Caméras financées en renouvellement"
+  communes-dans-le-champ:
+    nom: "Communes dans le champ du dispositif"
+    # loi SRU : toutes les communes visées par la loi, qu'elles aient ou non atteint leur taux légal, exemptées comprises
+  communes-soumises:
+    nom: "Communes soumises à une obligation de rattrapage"
+    # loi SRU : sous leur taux légal et non exemptées (communes « soumises » ou « déficitaires » des RAP), par an
+  communes-sous-le-taux-legal:
+    nom: "Communes sous leur taux légal, exemptées comprises"
+  communes-exemptees:
+    nom: "Communes exemptées"
+  communes-soumises-au-bilan-triennal:
+    nom: "Communes soumises au bilan triennal"
+  communes-ayant-atteint-leurs-objectifs:
+    nom: "Communes ayant atteint tous leurs objectifs"
+  communes-n-ayant-pas-atteint-leurs-objectifs:
+    nom: "Communes n'ayant pas atteint tous leurs objectifs"
+  communes-carencees:
+    nom: "Communes carencées"
+    # déclarées en état de carence par arrêté du préfet ; avec `periode`, au terme du bilan de cette période triennale
+  communes-proposees-a-la-carence:
+    nom: "Communes que les préfets proposent de carencer"
+  communes-dont-la-carence-est-recommandee:
+    nom: "Communes dont la commission nationale SRU recommande la carence"
+  taux-de-majoration-moyen:
+    nom: "Taux de majoration moyen"
+  objectif-de-logements-sociaux:
+    nom: "Objectif de production de logements sociaux"
+  logements-sociaux-realises:
+    nom: "Logements sociaux réalisés"
+  depenses-deductibles:
+    nom: "Dépenses déductibles"

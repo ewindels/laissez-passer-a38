@@ -27,16 +27,6 @@ Page du ministère : https://www.ecologie.gouv.fr/presse/ministre-delegue-logeme
 
 Communiqué de presse
 
-Partager la page
-
-Partager sur Facebook
-
-Partager sur Linkedin
-
-Partager sur X
-
-Partager l’adresse de la page par courriel
-
 Guillaume KASBARIAN, ministre délégué en charge du logement auprès de Christophe BECHU, ministre de la Transition écologique et de la Cohésion des territoires, a présenté le bilan 2020-2022 de l’application de la loi SRU. Il est revenu sur les résultats obtenus dans les communes concernées par la loi depuis sa mise en place, à l’occasion d’une visite dans la commune de Bussy-Saint-Georges, passée de 13 % à 23 % de logements sociaux.
 
 Entre 2020 et 2022, la loi SRU a permis de produire 186 000 logements sociaux, après la production de 229 000 logements entre 2017 et 2019, et 189 000 entre 2014 et 2016. Depuis la mise en place de la loi, un million de logements sociaux ont ainsi été produits, soit près de 20% du parc social actuel. Les objectifs fixés pour 2023-2025, d’environ 195 000 logements sociaux, devraient permettre la poursuite de cette production de logements dans les communes qui en manquent.

@@ -238,21 +238,35 @@ p059-t224	3:2	15401985265
 p059-t224	3:3	15401985265		
 p059-t224	3:5	15401985265		
 p059-t224	3:6	15401985265		
-p076-t443	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p076-t443	*			point-de-vue:citoyen programme:p135 publication:plf
 p076-t443	*:2			edition:2016 exercice:2013 statut:realisation
 p076-t443	*:3			edition:2016 exercice:2014 statut:realisation
 p076-t443	*:4			edition:2015 exercice:2015 statut:prevision
 p076-t443	*:5			edition:2016 exercice:2015 statut:prevision
 p076-t443	*:6			edition:2016 exercice:2016 statut:prevision
 p076-t443	*:7			edition:2016 exercice:2017 statut:objectif
-p076-t443	1:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
-p076-t443	3:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p076-t443	0:*			indicateur:nombre-de-communes-soumises-au-taux-de-20-pour-cent unite:nombre
+p076-t443	1:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent unite:pourcentage
+p076-t443	2:*			indicateur:nombre-de-communes-soumises-au-taux-de-25-pour-cent unite:nombre
+p076-t443	3:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent unite:pourcentage
+p076-t443	0:2	380		
+p076-t443	0:3	422		
+p076-t443	0:4	423		
+p076-t443	0:5	383		
+p076-t443	0:6	345		
+p076-t443	0:7	307		
 p076-t443	1:2	12.7		
 p076-t443	1:3	13.2		
 p076-t443	1:4	13.7		
 p076-t443	1:5	13.8		
 p076-t443	1:6	14.4		
 p076-t443	1:7	15.1		
+p076-t443	2:2	761		
+p076-t443	2:3	693		
+p076-t443	2:4	868		
+p076-t443	2:5	630		
+p076-t443	2:6	567		
+p076-t443	2:7	504		
 p076-t443	3:2	16		
 p076-t443	3:3	16.3		
 p076-t443	3:4	17.4		

@@ -16,7 +16,10 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 2
+    imprime: "En 2024, le prélèvement annuel"
+    motif: "année douteuse : ces montants semblent ceux du prélèvement 2025, assis sur l'inventaire au 1er janvier 2024. Les fichiers par commune du ministère totalisent 141,4 M€ de prélèvement net pour 2025 et 127,3 M€ pour 2024 ; le Fnap a reçu 68,6 M€ de majorations en 2025 et 61,4 M€ en 2024 (RAP 2025)"
 ---
 
 <!-- p. 1 -->
@@ -26,16 +29,6 @@ errata: []
 Page du ministère : https://www.ecologie.gouv.fr/politiques-publiques/larticle-55-loi-solidarite-renouvellement-urbain-sru (consultée le 31 décembre 2026)
 
 Logement social
-
-Partager la page
-
-Partager sur Facebook
-
-Partager sur Linkedin
-
-Partager sur X
-
-Partager l’adresse de la page par courriel
 
 Le dispositif de l’article 55 de la loi SRU vise à rééquilibrer l’offre de logement social et abordable sur l’ensemble du territoire, en favorisant une répartition équilibrée du parc social, garante de la mixité sociale et de la solidarité territoriale. C’est pourquoi il impose aux communes les plus peuplées de disposer d’une part minimale de logements sociaux au sein de leur parc résidentiel.
 

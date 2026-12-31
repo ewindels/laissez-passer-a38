@@ -1,6 +1,11 @@
 lieu	position	valeur	facteur	tags
-*	*			dispositif:prelevement-sru statut:realisation unite:euro
-p045-t432	*			grandeur:recette-nette
+*	*			statut:realisation
+p016	*			dispositif:loi-sru unite:nombre
+p016	2017-2019, [280] communes ont été carencées	280		grandeur:communes-carencees periode:2017-2019
+p016	cette situation concerne [1 100] communes soumises	1100		exercice:2020 grandeur:communes-soumises
+p016	pour [2 091] communes concernées	2091		exercice:2020 grandeur:communes-dans-le-champ
+p016	précédent bilan triennal ([264] communes)	264		grandeur:communes-carencees periode:2014-2016
+p045-t432	*			dispositif:prelevement-sru grandeur:recette-nette unite:euro
 p045-t432	0:0	29900000	1000000	exercice:2011
 p045-t432	0:1	24300000	1000000	exercice:2012
 p045-t432	0:2	30800000	1000000	exercice:2013
@@ -10,7 +15,7 @@ p045-t432	0:5	51100000	1000000	exercice:2016
 p045-t432	0:6	76700000	1000000	exercice:2017
 p045-t432	0:7	90000000	1000000	exercice:2018
 p045-t432	0:8	88700000	1000000	exercice:2019
-p054-t458	*			exercice:2019
+p054-t458	*			dispositif:prelevement-sru exercice:2019 unite:euro
 p054-t458	*:1			grandeur:recette-brute poste:hors-majoration
 p054-t458	*:2			grandeur:recette-brute poste:majoration
 p054-t458	*:3			grandeur:recette-brute
@@ -53,3 +58,4 @@ p054-t458	2:7	25189944
 p054-t458	2:8	6016757		
 p054-t458	2:9	29114989		
 p054-t458	2:10	631526		administration:fonds-national-des-aides-a-la-pierre-et-fonds-regional-d-amenagement-foncier-et-urbain
+p078	([269] communes après le triennal	269		dispositif:loi-sru grandeur:communes-carencees periode:2014-2016 unite:nombre

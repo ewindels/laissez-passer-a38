@@ -1,0 +1,7 @@
+lieu	position	valeur	facteur	tags
+p001	*			periode:2020-2022 statut:realisation
+p001	2020-2022, [711] communes n’ont pas atteint	711		dispositif:loi-sru grandeur:communes-n-ayant-pas-atteint-leurs-objectifs unite:nombre
+p001	[341] communes ont été carencées	341		dispositif:loi-sru grandeur:communes-carencees unite:nombre
+p001	aides à la pierre ([150 M€])	150000000	1000000	calcul:moyenne dispositif:prelevement-sru grandeur:recette-nette unite:euro
+p001	près de [240 M€], prélevés annuellement	240000000	1000000	calcul:moyenne dispositif:prelevement-sru grandeur:recette-brute unite:euro
+p001	quand elles le souhaitent ([90 M€])	90000000	1000000	calcul:moyenne dispositif:prelevement-sru grandeur:depenses-deductibles unite:euro

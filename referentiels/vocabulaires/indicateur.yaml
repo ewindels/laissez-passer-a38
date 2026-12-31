@@ -192,6 +192,10 @@ valeurs:
     nom: Part des bénéficiaires du PTZ à revenus modestes
   taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources:
     nom: Taux de sortie de la prime d'activité pour dépassement de ressources
+  nombre-de-communes-soumises-au-taux-de-25-pour-cent:
+    nom: Nombre de communes soumises au taux de 25 % (loi SRU)
+  nombre-de-communes-soumises-au-taux-de-20-pour-cent:
+    nom: Nombre de communes soumises au taux de 20 % (loi SRU)
   taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent:
     nom: Taux de logements locatifs sociaux dans les communes soumises au taux de 25 % (loi SRU)
   taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent:

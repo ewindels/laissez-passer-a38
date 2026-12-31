@@ -1,12 +1,11 @@
 lieu	position	valeur	facteur	tags
-*	*			mission:cohesion-des-territoires
-p016-t444	*			edition:2020 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen unite:pourcentage
+p016-t444	*			edition:2020 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen unite:pourcentage
 p016-t444	8:2	18.7		exercice:2018 publication:plr statut:realisation
 p016-t444	8:3	18.2		exercice:2019 publication:plr statut:realisation
 p016-t444	8:4	18.7		exercice:2020 publication:plf statut:prevision
 p016-t444	8:5	18.9		exercice:2020 publication:plr statut:prevision
 p016-t444	8:7	18.7		exercice:2020 publication:plf statut:objectif
-p020-t308	*			budget:budget-general exercice:2020 unite:euro
+p020-t308	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires unite:euro
 p020-t308	*:1			grandeur:ae
 p020-t308	*:2			grandeur:cp
 p020-t308	32:*			etape:execution
@@ -14,7 +13,7 @@ p020-t308	31:1	18220607935
 p020-t308	31:2	18160285642		
 p020-t308	32:1	17770348668		
 p020-t308	32:2	17724679487		
-p021-t249	*			budget:budget-general unite:euro
+p021-t249	*			budget:budget-general mission:cohesion-des-territoires unite:euro
 p021-t249	*:2			exercice:2019 grandeur:ae maquette:2020
 p021-t249	*:3			exercice:2020 grandeur:ae
 p021-t249	*:4			exercice:2019 grandeur:cp maquette:2020
@@ -349,7 +348,7 @@ p021-t249	65:2	24250000
 p021-t249	65:3	25000000		
 p021-t249	65:4	24250000		
 p021-t249	65:5	25000000		
-p036-t262	*			budget:budget-general exercice:2020 grandeur:ae unite:euro
+p036-t262	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires unite:euro
 p036-t262	*:2			titre:t3
 p036-t262	*:3			titre:t6
 p036-t262	*:5			etape:lfi fonds-de-concours:inclus
@@ -387,7 +386,7 @@ p036-t262	6:5	1965414477
 p036-t262	10:2	8065137		
 p036-t262	10:3	2403790495		
 p036-t262	10:4	2411855632		
-p036-t494	*			budget:budget-general exercice:2020 grandeur:cp unite:euro
+p036-t494	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires unite:euro
 p036-t494	*:2			titre:t3
 p036-t494	*:3			titre:t6
 p036-t494	*:5			etape:lfi fonds-de-concours:inclus
@@ -425,7 +424,7 @@ p036-t494	6:5	1991214477
 p036-t494	10:2	31016137		
 p036-t494	10:3	2402942733		
 p036-t494	10:4	2433958870		
-p037-t263	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 unite:euro
+p037-t263	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 mission:cohesion-des-territoires unite:euro
 p037-t263	*:2			titre:t3
 p037-t263	*:3			titre:t6
 p037-t263	*:4			etape:lfi
@@ -454,7 +453,7 @@ p037-t263	4:5	9132657		etape:lfi fonds-de-concours:inclus
 p037-t263	5:2	2655741		
 p037-t263	5:3	8798034		
 p037-t263	5:5	11453775		
-p037-t454	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 unite:euro
+p037-t454	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:cohesion-des-territoires unite:euro
 p037-t454	*:2			titre:t3
 p037-t454	*:3			titre:t6
 p037-t454	*:4			etape:lfi
@@ -483,7 +482,7 @@ p037-t454	4:5	9132657		etape:lfi fonds-de-concours:inclus
 p037-t454	5:2	2582295		
 p037-t454	5:3	8771534		
 p037-t454	5:5	11353829		
-p042-t272	*			budget:budget-general exercice:2020 unite:euro
+p042-t272	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires unite:euro
 p042-t272	*:2			grandeur:ae programme:p177 titre:t2
 p042-t272	*:3			grandeur:ae titre:hors-t2
 p042-t272	*:4			grandeur:ae
@@ -534,13 +533,13 @@ p042-t272	9:4	2411855632		programme:p177
 p042-t272	9:5	0		
 p042-t272	9:6	2433958870		programme:p177
 p042-t272	9:7	2433958870		programme:p177
-p065-t286	*			edition:2020 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen programme:p109 unite:pourcentage
+p065-t286	*			edition:2020 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen programme:p109 unite:pourcentage
 p065-t286	8:2	18.7		exercice:2018 publication:plr statut:realisation
 p065-t286	8:3	18.2		exercice:2019 publication:plr statut:realisation
 p065-t286	8:4	18.7		exercice:2020 publication:plf statut:prevision
 p065-t286	8:5	18.9		exercice:2020 publication:plr statut:prevision
 p065-t286	8:7	18.7		exercice:2020 publication:plf statut:objectif
-p067-t262	*			budget:budget-general exercice:2020 grandeur:ae unite:euro
+p067-t262	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires unite:euro
 p067-t262	*:2			titre:t3
 p067-t262	*:3			titre:t6
 p067-t262	*:5			etape:lfi fonds-de-concours:inclus
@@ -575,7 +574,7 @@ p067-t262	6:5	12038850337
 p067-t262	10:2	4478576		
 p067-t262	10:3	13889002369		
 p067-t262	10:4	13893480945		
-p067-t494	*			budget:budget-general exercice:2020 grandeur:cp unite:euro
+p067-t494	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires unite:euro
 p067-t494	*:2			titre:t3
 p067-t494	*:3			titre:t6
 p067-t494	*:5			etape:lfi fonds-de-concours:inclus
@@ -610,7 +609,7 @@ p067-t494	6:5	12038850337
 p067-t494	10:2	4478576		
 p067-t494	10:3	13889002369		
 p067-t494	10:4	13893480945		
-p068-t262	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 unite:euro
+p068-t262	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 mission:cohesion-des-territoires unite:euro
 p068-t262	*:2			titre:t6
 p068-t262	*:3			etape:lfi
 p068-t262	0:*			action:p109-01
@@ -634,7 +633,7 @@ p068-t262	4:3	5100000
 p068-t262	4:4	5100000		etape:lfi fonds-de-concours:inclus
 p068-t262	5:2	2603450		
 p068-t262	5:4	2603450		
-p068-t454	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 unite:euro
+p068-t454	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:cohesion-des-territoires unite:euro
 p068-t454	*:2			titre:t6
 p068-t454	*:3			etape:lfi
 p068-t454	0:*			action:p109-01
@@ -658,7 +657,7 @@ p068-t454	4:3	5100000
 p068-t454	4:4	5100000		etape:lfi fonds-de-concours:inclus
 p068-t454	5:2	2603450		
 p068-t454	5:4	2603450		
-p072-t272	*			budget:budget-general exercice:2020 unite:euro
+p072-t272	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires unite:euro
 p072-t272	*:2			grandeur:ae programme:p109 titre:t2
 p072-t272	*:3			grandeur:ae titre:hors-t2
 p072-t272	*:4			grandeur:ae
@@ -709,7 +708,12 @@ p072-t272	9:4	13893480945		programme:p109
 p072-t272	9:5	0		
 p072-t272	9:6	13893480945		programme:p109
 p072-t272	9:7	13893480945		programme:p109
-p090-t238	*			edition:2020 point-de-vue:citoyen programme:p135 unite:pourcentage
+p090	*			edition:2020 publication:plr statut:realisation unite:nombre
+p090	1 100 dont [759] (contre 716 en 2019)	759		exercice:2020 indicateur:nombre-de-communes-soumises-au-taux-de-25-pour-cent point-de-vue:citoyen programme:p135
+p090	dont 759 (contre [716] en 2019)	716		exercice:2019 indicateur:nombre-de-communes-soumises-au-taux-de-25-pour-cent point-de-vue:citoyen programme:p135
+p090	soumises à 25 % et [341] pour les communes	341		exercice:2020 indicateur:nombre-de-communes-soumises-au-taux-de-20-pour-cent point-de-vue:citoyen programme:p135
+p090	s’élève à [1 100] dont 759	1100		dispositif:loi-sru exercice:2020 grandeur:communes-soumises
+p090-t238	*			edition:2020 mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 unite:pourcentage
 p090-t238	*:2			exercice:2018 publication:plr statut:realisation
 p090-t238	*:3			exercice:2019 publication:plr statut:realisation
 p090-t238	*:4			exercice:2020 publication:plf statut:prevision
@@ -730,7 +734,10 @@ p090-t238	1:4	19.33
 p090-t238	1:5	18.67		
 p090-t238	1:6	17.56		
 p090-t238	1:7	19.93		
-p097-t262	*			budget:budget-general exercice:2020 grandeur:ae unite:euro
+p091	*			dispositif:loi-sru periode:2017-2019 statut:realisation unite:nombre
+p091	[280] communes ont fait l'objet	280		grandeur:communes-carencees
+p091	[550] communes n'ont pu atteindre	550		grandeur:communes-n-ayant-pas-atteint-leurs-objectifs
+p097-t262	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires unite:euro
 p097-t262	*:2			titre:t3
 p097-t262	*:3			titre:t5
 p097-t262	*:4			titre:t6
@@ -799,7 +806,7 @@ p097-t262	16:2	75826860
 p097-t262	16:3	9129665		
 p097-t262	16:4	507637527		
 p097-t262	16:5	592594052		
-p097-t559	*			budget:budget-general exercice:2020 grandeur:cp unite:euro
+p097-t559	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires unite:euro
 p097-t559	*:2			titre:t3
 p097-t559	*:3			titre:t5
 p097-t559	*:4			titre:t6
@@ -868,7 +875,7 @@ p097-t559	16:2	75178684
 p097-t559	16:3	7962050		
 p097-t559	16:4	426966342		
 p097-t559	16:5	510107077		
-p098-t262	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 unite:euro
+p098-t262	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 mission:cohesion-des-territoires unite:euro
 p098-t262	*:2			titre:t3
 p098-t262	*:3			action:p135-05 titre:t5
 p098-t262	*:4			titre:t6
@@ -926,7 +933,7 @@ p098-t262	11:2	8305760
 p098-t262	11:4	66931638		
 p098-t262	11:5	3000000		titre:t7
 p098-t262	11:7	78237399		
-p098-t518	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 unite:euro
+p098-t518	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:cohesion-des-territoires unite:euro
 p098-t518	*:2			titre:t3
 p098-t518	*:3			action:p135-05 titre:t5
 p098-t518	*:4			titre:t6
@@ -986,7 +993,7 @@ p098-t518	11:2	7765700		etape:execution
 p098-t518	11:4	47136158		etape:execution
 p098-t518	11:5	3000000		
 p098-t518	11:7	57901858		etape:execution
-p111-t272	*			budget:budget-general exercice:2020 unite:euro
+p111-t272	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires unite:euro
 p111-t272	*:2			grandeur:ae programme:p135 titre:t2
 p111-t272	*:3			grandeur:ae titre:hors-t2
 p111-t272	*:4			grandeur:ae
@@ -1067,7 +1074,10 @@ p111-t272	15:4	592594052		programme:p135
 p111-t272	15:5	0		
 p111-t272	15:6	510107077		programme:p135
 p111-t272	15:7	510107077		programme:p135
-p163-t262	*			budget:budget-general exercice:2020 grandeur:ae unite:euro
+p150	*			administration:fonds-national-des-aides-a-la-pierre dispositif:prelevement-sru edition:2020 grandeur:recette poste:majoration publication:plr statut:realisation unite:euro
+p150	[25 159 957,24 €] reçus au titre de la majoration SRU	25159957.24		exercice:2020
+p150	par rapport à 2019 ([27,6 M€])	27600000	1000000	exercice:2019
+p163-t262	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires unite:euro
 p163-t262	*:2			titre:t3
 p163-t262	*:3			titre:t6
 p163-t262	*:5			etape:lfi fonds-de-concours:inclus
@@ -1112,7 +1122,7 @@ p163-t262	8:5	223078981
 p163-t262	12:2	54850395		
 p163-t262	12:3	170357913		
 p163-t262	12:4	225208308		
-p163-t516	*			budget:budget-general exercice:2020 grandeur:cp unite:euro
+p163-t516	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires unite:euro
 p163-t516	*:2			titre:t3
 p163-t516	*:3			titre:t6
 p163-t516	*:5			etape:lfi fonds-de-concours:inclus
@@ -1157,7 +1167,7 @@ p163-t516	8:5	259146315
 p163-t516	12:2	58749278		
 p163-t516	12:3	207853436		
 p163-t516	12:4	266602713		
-p164-t262	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 unite:euro
+p164-t262	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 mission:cohesion-des-territoires unite:euro
 p164-t262	*:2			action:p112-13 titre:t2
 p164-t262	*:3			titre:t3
 p164-t262	*:5			titre:t6
@@ -1198,7 +1208,7 @@ p164-t262	6:8	10000000		etape:lfi fonds-de-concours:inclus
 p164-t262	7:3	152406		
 p164-t262	7:5	654755		
 p164-t262	7:8	807161		
-p164-t483	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 unite:euro
+p164-t483	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:cohesion-des-territoires unite:euro
 p164-t483	*:2			action:p112-13 titre:t2
 p164-t483	*:3			titre:t3
 p164-t483	*:5			titre:t6
@@ -1240,7 +1250,7 @@ p164-t483	6:8	56540437		etape:lfi fonds-de-concours:inclus
 p164-t483	7:3	149100		
 p164-t483	7:5	46296286		
 p164-t483	7:8	46445386		
-p173-t272	*			budget:budget-general exercice:2020 unite:euro
+p173-t272	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires unite:euro
 p173-t272	*:2			grandeur:ae programme:p112 titre:t2
 p173-t272	*:3			grandeur:ae titre:hors-t2
 p173-t272	*:4			grandeur:ae
@@ -1301,7 +1311,7 @@ p173-t272	11:4	225208308		programme:p112
 p173-t272	11:5	0		
 p173-t272	11:6	266602713		programme:p112
 p173-t272	11:7	266602713		programme:p112
-p213-t262	*			budget:budget-general exercice:2020 grandeur:ae unite:euro
+p213-t262	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires unite:euro
 p213-t262	*:2			titre:t3
 p213-t262	*:3			titre:t5
 p213-t262	*:4			titre:t6
@@ -1378,7 +1388,7 @@ p213-t262	18:2	3494708
 p213-t262	18:3	6046415		
 p213-t262	18:4	74130742		
 p213-t262	18:5	83671865		
-p213-t581	*			budget:budget-general exercice:2020 grandeur:cp unite:euro
+p213-t581	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires unite:euro
 p213-t581	*:2			titre:t3
 p213-t581	*:3			titre:t5
 p213-t581	*:4			titre:t6
@@ -1452,7 +1462,7 @@ p213-t581	14:3	0		etape:lfi
 p213-t581	14:4	32482970		etape:lfi
 p213-t581	14:5	38553170		etape:lfi
 p213-t581	14:6	58553170		
-p214-t361	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 unite:euro
+p214-t361	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:cohesion-des-territoires unite:euro
 p214-t361	*:5			fonds-de-concours:inclus
 p214-t361	5:*			action:p162-10
 p214-t361	7:*			action:p162-11
@@ -1460,7 +1470,7 @@ p214-t361	5:4	0
 p214-t361	5:5	0		
 p214-t361	7:4	0		
 p214-t361	7:5	0		
-p214-t638	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 unite:euro
+p214-t638	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:cohesion-des-territoires unite:euro
 p214-t638	*:2			titre:t3
 p214-t638	*:3			etape:execution titre:t5
 p214-t638	*:4			titre:t6
@@ -1509,7 +1519,7 @@ p214-t638	8:6	2476863		etape:lfi fonds-de-concours:inclus
 p214-t638	9:2	134950		
 p214-t638	9:4	2129586		
 p214-t638	9:6	2264535		
-p218-t272	*			budget:budget-general exercice:2020 unite:euro
+p218-t272	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires unite:euro
 p218-t272	*:2			grandeur:ae programme:p162 titre:t2
 p218-t272	*:3			grandeur:ae titre:hors-t2
 p218-t272	*:4			grandeur:ae
@@ -1599,7 +1609,7 @@ p218-t272	17:4	83671865		programme:p162
 p218-t272	17:5	0		
 p218-t272	17:6	55455433		programme:p162
 p218-t272	17:7	55455433		programme:p162
-p248-t262	*			budget:budget-general exercice:2020 grandeur:ae unite:euro
+p248-t262	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires unite:euro
 p248-t262	*:2			titre:t2
 p248-t262	*:3			titre:t3
 p248-t262	*:4			titre:t6
@@ -1648,7 +1658,7 @@ p248-t262	12:2	1672472
 p248-t262	12:3	28851716		
 p248-t262	12:4	533013677		
 p248-t262	12:5	563537865		
-p248-t516	*			budget:budget-general exercice:2020 grandeur:cp unite:euro
+p248-t516	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires unite:euro
 p248-t516	*:2			titre:t2
 p248-t516	*:3			titre:t3
 p248-t516	*:4			titre:t6
@@ -1698,7 +1708,7 @@ p248-t516	12:2	1672472
 p248-t516	12:3	30439169		
 p248-t516	12:4	532962807		
 p248-t516	12:5	565074449		
-p249-t262	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 unite:euro
+p249-t262	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 mission:cohesion-des-territoires unite:euro
 p249-t262	*:2			action:p147-03 titre:t2
 p249-t262	*:3			titre:t3
 p249-t262	*:5			titre:t6
@@ -1739,7 +1749,7 @@ p249-t262	6:7	185000000
 p249-t262	6:8	185000000		etape:lfi fonds-de-concours:inclus
 p249-t262	7:5	24250000		
 p249-t262	7:8	24250000		
-p249-t483	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 unite:euro
+p249-t483	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:cohesion-des-territoires unite:euro
 p249-t483	*:2			action:p147-03 titre:t2
 p249-t483	*:3			titre:t3
 p249-t483	*:5			titre:t6
@@ -1780,7 +1790,7 @@ p249-t483	6:7	25000000
 p249-t483	6:8	25000000		etape:lfi fonds-de-concours:inclus
 p249-t483	7:5	24250000		
 p249-t483	7:8	24250000		
-p258-t272	*			budget:budget-general exercice:2020 unite:euro
+p258-t272	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires unite:euro
 p258-t272	*:2			grandeur:ae titre:t2
 p258-t272	*:3			grandeur:ae titre:hors-t2
 p258-t272	*:4			grandeur:ae
