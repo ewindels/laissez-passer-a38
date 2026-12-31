@@ -28,6 +28,9 @@ valeurs:
     nom: Orthodontie remboursable
   optique-medicale:
     nom: Optique médicale
+  optique-medicale-hors-lentilles:
+    nom: Optique médicale hors lentilles
+    # verres et montures
   verres:
     nom: Verres
   montures:

@@ -1,0 +1,301 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2023 publication:rapport statut:realisation
+p001-t378	*			grandeur:depense unite:euro
+p001-t378	*:1			exercice:2019
+p001-t378	*:2			exercice:2020
+p001-t378	*:3			exercice:2021
+p001-t378	*:4			exercice:2022
+p001-t378	0:*			soin:audioprotheses
+p001-t378	1:*			panier:100-pour-cent-sante soin:audioprotheses
+p001-t378	2:*			panier:tarifs-libres soin:audioprotheses
+p001-t378	3:*			soin:optique-medicale-hors-lentilles
+p001-t378	4:*			panier:100-pour-cent-sante soin:optique-medicale-hors-lentilles
+p001-t378	5:*			panier:tarifs-libres soin:optique-medicale-hors-lentilles
+p001-t378	6:*			soin:protheses-dentaires
+p001-t378	7:*			panier:100-pour-cent-sante soin:protheses-dentaires
+p001-t378	8:*			panier:tarifs-maitrises soin:protheses-dentaires
+p001-t378	9:*			panier:tarifs-libres soin:protheses-dentaires
+p001-t378	0:1	1257000000	1000000	
+p001-t378	0:2	1263000000	1000000	
+p001-t378	0:3	2027000000	1000000	
+p001-t378	0:4	1977000000	1000000	
+p001-t378	1:1	88000000	1000000	
+p001-t378	1:2	62000000	1000000	
+p001-t378	1:3	496000000	1000000	
+p001-t378	1:4	474000000	1000000	
+p001-t378	2:1	1169000000	1000000	
+p001-t378	2:2	1200000000	1000000	
+p001-t378	2:3	1532000000	1000000	
+p001-t378	2:4	1503000000	1000000	
+p001-t378	3:2	5799000000	1000000	
+p001-t378	3:3	6737000000	1000000	
+p001-t378	3:4	6715000000	1000000	
+p001-t378	4:2	278000000	1000000	
+p001-t378	4:3	353000000	1000000	
+p001-t378	4:4	379000000	1000000	
+p001-t378	5:2	5521000000	1000000	
+p001-t378	5:3	6383000000	1000000	
+p001-t378	5:4	6335000000	1000000	
+p001-t378	6:1	5677000000	1000000	
+p001-t378	6:2	5849000000	1000000	
+p001-t378	6:3	7024000000	1000000	
+p001-t378	6:4	7072000000	1000000	
+p001-t378	7:1	1244000000	1000000	
+p001-t378	7:2	2259000000	1000000	
+p001-t378	7:3	2998000000	1000000	
+p001-t378	7:4	3022000000	1000000	
+p001-t378	8:1	1282000000	1000000	
+p001-t378	8:2	1672000000	1000000	
+p001-t378	8:3	1981000000	1000000	
+p001-t378	8:4	1993000000	1000000	
+p001-t378	9:1	3151000000	1000000	
+p001-t378	9:2	1918000000	1000000	
+p001-t378	9:3	2045000000	1000000	
+p001-t378	9:4	2057000000	1000000	
+p001-t521	*			calcul:evolution grandeur:depense
+p001-t521	*:2			exercice:2020
+p001-t521	*:3			exercice:2021
+p001-t521	*:4			exercice:2022
+p001-t521	0:*			soin:audioprotheses
+p001-t521	1:*			panier:100-pour-cent-sante soin:audioprotheses
+p001-t521	2:*			panier:tarifs-libres soin:audioprotheses
+p001-t521	3:*			soin:optique-medicale-hors-lentilles
+p001-t521	4:*			panier:100-pour-cent-sante soin:optique-medicale-hors-lentilles
+p001-t521	5:*			panier:tarifs-libres soin:optique-medicale-hors-lentilles
+p001-t521	6:*			soin:protheses-dentaires
+p001-t521	7:*			panier:100-pour-cent-sante soin:protheses-dentaires
+p001-t521	8:*			panier:tarifs-maitrises soin:protheses-dentaires
+p001-t521	9:*			panier:tarifs-libres soin:protheses-dentaires
+p001-t521	0:2	0.5		
+p001-t521	0:3	60.6		
+p001-t521	0:4	-2.5		
+p001-t521	1:2	-29.2		
+p001-t521	1:3	694.1		
+p001-t521	1:4	-4.5		
+p001-t521	2:2	2.7		
+p001-t521	2:3	27.6		
+p001-t521	2:4	-1.8		
+p001-t521	3:3	16.2		
+p001-t521	3:4	-0.3		
+p001-t521	4:3	27.1		
+p001-t521	4:4	7.4		
+p001-t521	5:3	15.6		
+p001-t521	5:4	-0.8		
+p001-t521	6:2	3		
+p001-t521	6:3	20.1		
+p001-t521	6:4	0.7		
+p001-t521	7:2	81.6		
+p001-t521	7:3	32.7		
+p001-t521	7:4	0.8		
+p001-t521	8:2	30.4		
+p001-t521	8:3	18.5		
+p001-t521	8:4	0.6		
+p001-t521	9:2	-39.1		
+p001-t521	9:3	6.6		
+p001-t521	9:4	0.6		
+p002-f01	*			calcul:part grandeur:depense soin:audioprotheses
+p002-f01	*:1			panier:100-pour-cent-sante
+p002-f01	*:2			panier:tarifs-libres
+p002-f01	0:*			exercice:2022
+p002-f01	1:*			exercice:2021
+p002-f01	2:*			exercice:2020
+p002-f01	3:*			exercice:2019
+p002-f01	0:1	24		
+p002-f01	0:2	76		
+p002-f01	1:1	24		
+p002-f01	1:2	76		
+p002-f01	2:1	5		
+p002-f01	2:2	95		
+p002-f01	3:1	7		
+p002-f01	3:2	93		
+p002-f02	*			calcul:part exercice:2022 grandeur:volume soin:audioprotheses
+p002-f02	0:0	39		panier:100-pour-cent-sante
+p002-f02	0:1	61		panier:tarifs-libres
+p003-t474	*			exercice:2022 grandeur:depense soin:audioprotheses
+p003-t474	*:1			unite:euro
+p003-t474	*:2			calcul:part
+p003-t474	*:3			panier:100-pour-cent-sante unite:euro
+p003-t474	*:4			calcul:part panier:100-pour-cent-sante
+p003-t474	*:5			panier:tarifs-libres unite:euro
+p003-t474	*:6			calcul:part panier:tarifs-libres
+p003-t474	0:*			financeur:securite-sociale
+p003-t474	1:*			financeur:etat
+p003-t474	2:*			financeur:organismes-complementaires
+p003-t474	3:*			financeur:menages
+p003-t474	0:1	442000000	1000000	
+p003-t474	0:2	22		
+p003-t474	0:3	136000000	1000000	
+p003-t474	0:4	29		
+p003-t474	0:5	306000000	1000000	
+p003-t474	0:6	20		
+p003-t474	1:1	0	1000000	
+p003-t474	1:2	0		
+p003-t474	1:3	0	1000000	
+p003-t474	1:4	0		
+p003-t474	1:5	0	1000000	
+p003-t474	1:6	0		
+p003-t474	2:1	829000000	1000000	
+p003-t474	2:2	42		
+p003-t474	2:3	295000000	1000000	
+p003-t474	2:4	62		
+p003-t474	2:5	534000000	1000000	
+p003-t474	2:6	36		
+p003-t474	3:1	706000000	1000000	
+p003-t474	3:2	36		
+p003-t474	3:3	42000000	1000000	
+p003-t474	3:4	9		
+p003-t474	3:5	663000000	1000000	
+p003-t474	3:6	44		
+p003-t474	4:1	1977000000	1000000	
+p003-t474	4:2	100		
+p003-t474	4:3	474000000	1000000	
+p003-t474	4:4	100		
+p003-t474	4:5	1503000000	1000000	
+p003-t474	4:6	100		
+p005-f01	*			calcul:part grandeur:depense
+p005-f01	*:1			panier:100-pour-cent-sante soin:verres
+p005-f01	*:2			panier:tarifs-libres soin:verres
+p005-f01	*:3			panier:100-pour-cent-sante soin:montures
+p005-f01	*:4			panier:tarifs-libres soin:montures
+p005-f01	0:*			exercice:2022
+p005-f01	1:*			exercice:2021
+p005-f01	2:*			exercice:2020
+p005-f01	0:1	6		
+p005-f01	0:2	94		
+p005-f01	0:3	3		
+p005-f01	0:4	97		
+p005-f01	1:1	6		
+p005-f01	1:2	94		
+p005-f01	1:3	3		
+p005-f01	1:4	97		
+p005-f01	2:1	5		
+p005-f01	2:2	95		
+p005-f01	2:3	3		
+p005-f01	2:4	97		
+p005-f02	*			calcul:part exercice:2022 grandeur:volume
+p005-f02	*:1			panier:100-pour-cent-sante
+p005-f02	*:2			panier:tarifs-libres
+p005-f02	0:*			soin:montures
+p005-f02	1:*			soin:verres
+p005-f02	0:1	15		
+p005-f02	0:2	85		
+p005-f02	1:1	17		
+p005-f02	1:2	83		
+p006-t484	*			exercice:2022 grandeur:depense soin:optique-medicale-hors-lentilles
+p006-t484	*:1			unite:euro
+p006-t484	*:2			calcul:part
+p006-t484	*:3			panier:100-pour-cent-sante unite:euro
+p006-t484	*:4			calcul:part panier:100-pour-cent-sante
+p006-t484	*:5			panier:tarifs-libres unite:euro
+p006-t484	*:6			calcul:part panier:tarifs-libres
+p006-t484	0:*			financeur:securite-sociale
+p006-t484	1:*			financeur:etat
+p006-t484	2:*			financeur:organismes-complementaires
+p006-t484	3:*			financeur:menages
+p006-t484	0:1	356000000	1000000	
+p006-t484	0:2	5		
+p006-t484	0:3	201000000	1000000	
+p006-t484	0:4	53		
+p006-t484	0:5	155000000	1000000	
+p006-t484	0:6	2		
+p006-t484	1:1	0	1000000	
+p006-t484	1:2	0		
+p006-t484	1:3	0	1000000	
+p006-t484	1:4	0		
+p006-t484	1:5	0	1000000	
+p006-t484	1:6	0		
+p006-t484	2:1	4807000000	1000000	
+p006-t484	2:2	72		
+p006-t484	2:3	176000000	1000000	
+p006-t484	2:4	47		
+p006-t484	2:5	4630000000	1000000	
+p006-t484	2:6	73		
+p006-t484	3:1	1551000000	1000000	
+p006-t484	3:2	23		
+p006-t484	3:3	2000000	1000000	
+p006-t484	3:4	0		
+p006-t484	3:5	1549000000	1000000	
+p006-t484	3:6	24		
+p006-t484	4:1	6715000000	1000000	
+p006-t484	4:2	100		
+p006-t484	4:3	379000000	1000000	
+p006-t484	4:4	100		
+p006-t484	4:5	6335000000	1000000	
+p006-t484	4:6	100		
+p008-f01	*			calcul:part grandeur:depense soin:protheses-dentaires
+p008-f01	*:1			panier:100-pour-cent-sante
+p008-f01	*:2			panier:tarifs-maitrises
+p008-f01	*:3			panier:tarifs-libres
+p008-f01	0:*			exercice:2022
+p008-f01	1:*			exercice:2021
+p008-f01	2:*			exercice:2020
+p008-f01	3:*			exercice:2019
+p008-f01	0:1	43		
+p008-f01	0:2	28		
+p008-f01	0:3	29		
+p008-f01	1:1	43		
+p008-f01	1:2	28		
+p008-f01	1:3	29		
+p008-f01	2:1	39		
+p008-f01	2:2	28		
+p008-f01	2:3	32		
+p008-f01	3:1	22		
+p008-f01	3:2	23		
+p008-f01	3:3	56		
+p008-f02	*			calcul:part exercice:2022 grandeur:volume soin:protheses-dentaires
+p008-f02	0:1	57		panier:100-pour-cent-sante
+p008-f02	0:2	22		panier:tarifs-maitrises
+p008-f02	0:3	21		panier:tarifs-libres
+p009-t251	*			exercice:2022 grandeur:depense soin:protheses-dentaires
+p009-t251	*:1			unite:euro
+p009-t251	*:2			calcul:part
+p009-t251	*:3			panier:100-pour-cent-sante unite:euro
+p009-t251	*:4			calcul:part panier:100-pour-cent-sante
+p009-t251	*:5			panier:tarifs-maitrises unite:euro
+p009-t251	*:6			calcul:part panier:tarifs-maitrises
+p009-t251	*:7			panier:tarifs-libres unite:euro
+p009-t251	*:8			calcul:part panier:tarifs-libres
+p009-t251	0:*			financeur:securite-sociale
+p009-t251	1:*			financeur:etat
+p009-t251	2:*			financeur:organismes-complementaires
+p009-t251	3:*			financeur:menages
+p009-t251	0:1	1969000000	1000000	
+p009-t251	0:2	28		
+p009-t251	0:3	872000000	1000000	
+p009-t251	0:4	29		
+p009-t251	0:5	733000000	1000000	
+p009-t251	0:6	37		
+p009-t251	0:7	365000000	1000000	
+p009-t251	0:8	18		
+p009-t251	1:1	15000000	1000000	
+p009-t251	1:2	0		
+p009-t251	1:3	9000000	1000000	
+p009-t251	1:4	0		
+p009-t251	1:5	5000000	1000000	
+p009-t251	1:6	0		
+p009-t251	1:7	0	1000000	
+p009-t251	1:8	0		
+p009-t251	2:1	3997000000	1000000	
+p009-t251	2:2	57		
+p009-t251	2:3	2137000000	1000000	
+p009-t251	2:4	71		
+p009-t251	2:5	885000000	1000000	
+p009-t251	2:6	44		
+p009-t251	2:7	975000000	1000000	
+p009-t251	2:8	47		
+p009-t251	3:1	1091000000	1000000	
+p009-t251	3:2	15		
+p009-t251	3:3	4000000	1000000	
+p009-t251	3:4	0		
+p009-t251	3:5	371000000	1000000	
+p009-t251	3:6	19		
+p009-t251	3:7	717000000	1000000	
+p009-t251	3:8	35		
+p009-t251	4:1	7072000000	1000000	
+p009-t251	4:2	100		
+p009-t251	4:3	3022000000	1000000	
+p009-t251	4:4	100		
+p009-t251	4:5	1993000000	1000000	
+p009-t251	4:6	100		
+p009-t251	4:7	2057000000	1000000	
+p009-t251	4:8	100		

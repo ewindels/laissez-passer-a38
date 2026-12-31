@@ -9,28 +9,28 @@
 
 ## Anomalies
 
-130491 anomalies dans 3640 documents : 130488 à examiner, 3 venant de la source (`errata` sans `correct`).
+130521 anomalies dans 3641 documents : 130518 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
 | `action-en-texte` | 2306 | 0 | 189 |
 | `caractere-prive` | 160 | 0 | 68 |
-| `cascade-de-niveaux` | 493 | 0 | 266 |
+| `cascade-de-niveaux` | 496 | 0 | 267 |
 | `cellules-indiscernables` | 59 | 0 | 31 |
-| `chevron-seul` | 15921 | 0 | 2159 |
+| `chevron-seul` | 15928 | 0 | 2160 |
 | `contradiction` | 142 | 3 | 141 |
 | `couverture-en-titres` | 2685 | 0 | 2685 |
-| `donnee-en-tete` | 221 | 0 | 36 |
-| `en-tete-repete` | 25963 | 0 | 2388 |
+| `donnee-en-tete` | 224 | 0 | 37 |
+| `en-tete-repete` | 25980 | 0 | 2389 |
 | `folio-en-entete` | 3000 | 0 | 3000 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
 | `montant-en-double` | 1157 | 0 | 549 |
 | `montant-illisible` | 674 | 0 | 200 |
-| `nombres-isoles` | 9504 | 0 | 1337 |
+| `nombres-isoles` | 9505 | 0 | 1338 |
 | `note-en-double-page` | 436 | 0 | 286 |
 | `pied-de-tableau-hors-bloc` | 751 | 0 | 561 |
-| `plusieurs-montants` | 4968 | 0 | 1202 |
+| `plusieurs-montants` | 4967 | 0 | 1202 |
 | `rangee-coupee` | 991 | 0 | 513 |
 | `saut-niveau-titre` | 49835 | 0 | 3331 |
 | `sommaire-en-tableau` | 1 | 0 | 1 |

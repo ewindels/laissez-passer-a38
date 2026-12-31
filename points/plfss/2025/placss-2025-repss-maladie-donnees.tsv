@@ -1,0 +1,209 @@
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p149-t007	*			grandeur:volume panier:100-pour-cent-sante
+p149-t007	*:2			calcul:part soin:audioprotheses
+p149-t007	*:3			calcul:part soin:equipements-d-optique
+p149-t007	*:4			calcul:part soin:protheses-dentaires
+p149-t007	*:6			soin:audioprotheses
+p149-t007	*:7			soin:equipements-d-optique
+p149-t007	*:8			soin:protheses-dentaires
+p149-t007	0:*			exercice:2019
+p149-t007	8:*			exercice:2021 mois:janvier-a-mars
+p149-t007	9:*			exercice:2021 mois:avril-a-juin
+p149-t007	10:*			exercice:2021 mois:juillet-a-septembre
+p149-t007	11:*			exercice:2021 mois:octobre-a-decembre
+p149-t007	12:*			exercice:2022 mois:janvier-a-mars
+p149-t007	13:*			exercice:2022 mois:avril-a-juin
+p149-t007	14:*			exercice:2022 mois:juillet-a-septembre
+p149-t007	15:*			exercice:2022 mois:octobre-a-decembre
+p149-t007	16:*			exercice:2023 mois:janvier-a-mars
+p149-t007	17:*			exercice:2023 mois:avril-a-juin
+p149-t007	18:*			exercice:2023 mois:juillet-a-septembre
+p149-t007	19:*			exercice:2023 mois:octobre-a-decembre
+p149-t007	20:*			exercice:2024 mois:janvier-a-mars
+p149-t007	21:*			exercice:2024 mois:avril-a-juin
+p149-t007	22:*			exercice:2024 mois:juillet-a-septembre
+p149-t007	23:*			exercice:2024 mois:octobre-a-decembre
+p149-t007	24:*			exercice:2025 mois:janvier-a-mars
+p149-t007	25:*			exercice:2025 mois:avril-a-juin
+p149-t007	26:*			exercice:2025 mois:juillet-a-septembre
+p149-t007	27:*			exercice:2025 mois:octobre-a-decembre
+p149-t007	0:2	12.7		mois:janvier-a-mars
+p149-t007	0:6	12.8		calcul:part
+p149-t007	0:8	42.5		calcul:part mois:avril-a-decembre
+p149-t007	1:2	13.7		exercice:2019 mois:avril-a-juin
+p149-t007	1:4	43.5		exercice:2019 mois:avril-a-juin
+p149-t007	1:6	12.4		calcul:part exercice:2020
+p149-t007	1:7	15.7		calcul:part exercice:2020
+p149-t007	1:8	52.7		calcul:part exercice:2020
+p149-t007	2:2	12.9		exercice:2019 mois:juillet-a-septembre
+p149-t007	2:4	43.3		exercice:2019 mois:juillet-a-septembre
+p149-t007	2:6	39.1		calcul:part exercice:2021
+p149-t007	2:7	17.1		calcul:part exercice:2021
+p149-t007	2:8	55.6		calcul:part exercice:2021
+p149-t007	3:2	12		exercice:2019 mois:octobre-a-decembre
+p149-t007	3:4	40.9		exercice:2019 mois:octobre-a-decembre
+p149-t007	3:6	39.2		calcul:part exercice:2022
+p149-t007	3:7	18.1		calcul:part exercice:2022
+p149-t007	3:8	55.6		calcul:part exercice:2022
+p149-t007	4:2	12.4		exercice:2020 mois:janvier-a-mars
+p149-t007	4:3	17.3		exercice:2020 mois:janvier-a-mars
+p149-t007	4:4	50.5		exercice:2020 mois:janvier-a-mars
+p149-t007	4:6	38.1		calcul:part exercice:2023
+p149-t007	4:7	19.5		calcul:part exercice:2023
+p149-t007	4:8	55.5		calcul:part exercice:2023
+p149-t007	5:2	12.8		exercice:2020 mois:avril-a-juin
+p149-t007	5:3	14.8		exercice:2020 mois:avril-a-juin
+p149-t007	5:4	51.9		exercice:2020 mois:avril-a-juin
+p149-t007	5:6	34.4		calcul:part exercice:2024
+p149-t007	5:7	20.4		calcul:part exercice:2024
+p149-t007	5:8	55.5		calcul:part exercice:2024
+p149-t007	6:2	13.4		exercice:2020 mois:juillet-a-septembre
+p149-t007	6:3	15		exercice:2020 mois:juillet-a-septembre
+p149-t007	6:4	54.4		exercice:2020 mois:juillet-a-septembre
+p149-t007	6:6	36.4		calcul:part exercice:2025
+p149-t007	6:7	21.5		calcul:part exercice:2025
+p149-t007	6:8	55.4		calcul:part exercice:2025
+p149-t007	7:2	11.4		exercice:2020 mois:octobre-a-decembre
+p149-t007	7:3	15.6		exercice:2020 mois:octobre-a-decembre
+p149-t007	7:4	53.4		exercice:2020 mois:octobre-a-decembre
+p149-t007	7:6	2		calcul:variation periode:2024-2025 unite:point
+p149-t007	7:7	1		calcul:variation periode:2024-2025 unite:point
+p149-t007	7:8	-0.1		calcul:variation periode:2024-2025 unite:point
+p149-t007	8:2	40.6		
+p149-t007	8:3	17.3		
+p149-t007	8:4	55.4		
+p149-t007	9:2	39.1		
+p149-t007	9:3	16.8		
+p149-t007	9:4	55.3		
+p149-t007	10:2	39.2		
+p149-t007	10:3	16.9		
+p149-t007	10:4	56.3		
+p149-t007	11:2	37.9		
+p149-t007	11:3	17.2		
+p149-t007	11:4	55.5		
+p149-t007	12:2	37.7		
+p149-t007	12:3	18		
+p149-t007	12:4	56.1		
+p149-t007	13:2	39.7		
+p149-t007	13:3	18.2		
+p149-t007	13:4	55.5		
+p149-t007	14:2	40.6		
+p149-t007	14:3	17.7		
+p149-t007	14:4	56		
+p149-t007	15:2	39		
+p149-t007	15:3	18.7		
+p149-t007	15:4	55		
+p149-t007	16:2	38.6		
+p149-t007	16:3	19.9		
+p149-t007	16:4	55.9		
+p149-t007	17:2	38		
+p149-t007	17:3	19.4		
+p149-t007	17:4	55.3		
+p149-t007	18:2	39.5		
+p149-t007	18:3	18.9		
+p149-t007	18:4	55.7		
+p149-t007	19:2	36.9		
+p149-t007	19:3	19.6		
+p149-t007	19:4	55.1		
+p149-t007	20:2	35.7		
+p149-t007	20:3	20.5		
+p149-t007	20:4	55.8		
+p149-t007	21:2	34.6		
+p149-t007	21:3	20.3		
+p149-t007	21:4	55.4		
+p149-t007	22:2	34.3		
+p149-t007	22:3	20.2		
+p149-t007	22:4	55.9		
+p149-t007	23:2	33		
+p149-t007	23:3	20.7		
+p149-t007	23:4	55.2		
+p149-t007	24:2	34		
+p149-t007	24:3	21.3		
+p149-t007	24:4	55.8		
+p149-t007	25:2	37.3		
+p149-t007	25:3	21.6		
+p149-t007	25:4	55.4		
+p149-t007	26:2	37.8		
+p149-t007	26:3	21		
+p149-t007	26:4	55.7		
+p149-t007	27:2	36.7		
+p149-t007	27:3	22.1		
+p149-t007	27:4	54.9		
+p151-t008	*			grandeur:beneficiaires
+p151-t008	*:1			panier:100-pour-cent-sante soin:audioprotheses unite:personne
+p151-t008	*:2			soin:audioprotheses unite:personne
+p151-t008	*:3			calcul:part panier:100-pour-cent-sante soin:audioprotheses
+p151-t008	*:4			panier:100-pour-cent-sante soin:equipements-d-optique unite:personne
+p151-t008	*:5			soin:equipements-d-optique unite:personne
+p151-t008	*:6			calcul:part panier:100-pour-cent-sante soin:equipements-d-optique
+p151-t008	*:7			panier:100-pour-cent-sante soin:protheses-dentaires unite:personne
+p151-t008	*:8			soin:protheses-dentaires unite:personne
+p151-t008	*:9			calcul:part panier:100-pour-cent-sante soin:protheses-dentaires
+p151-t008	0:*			exercice:2019
+p151-t008	1:*			exercice:2020
+p151-t008	2:*			exercice:2021
+p151-t008	3:*			exercice:2022
+p151-t008	4:*			exercice:2023
+p151-t008	5:*			exercice:2024
+p151-t008	6:*			exercice:2025
+p151-t008	0:1	58000		
+p151-t008	0:2	440000		
+p151-t008	0:3	13		
+p151-t008	0:7	1927000		
+p151-t008	0:8	5121000		
+p151-t008	0:9	38		
+p151-t008	1:1	56000		
+p151-t008	1:2	444000		
+p151-t008	1:3	13		
+p151-t008	1:4	2022000		
+p151-t008	1:5	13371000		
+p151-t008	1:6	15		
+p151-t008	1:7	2614000		
+p151-t008	1:8	4813000		
+p151-t008	1:9	54		
+p151-t008	2:1	299000		
+p151-t008	2:2	769000		
+p151-t008	2:3	39		
+p151-t008	2:4	2522000		
+p151-t008	2:5	15305000		
+p151-t008	2:6	16		
+p151-t008	2:7	3186000		
+p151-t008	2:8	5664000		
+p151-t008	2:9	56		
+p151-t008	3:1	302000		
+p151-t008	3:2	777000		
+p151-t008	3:3	39		
+p151-t008	3:4	2714000		
+p151-t008	3:5	15289000		
+p151-t008	3:6	18		
+p151-t008	3:7	3179000		
+p151-t008	3:8	5687000		
+p151-t008	3:9	56		
+p151-t008	4:1	286000		
+p151-t008	4:2	758000		
+p151-t008	4:3	38		
+p151-t008	4:4	3009000		
+p151-t008	4:5	16013000		
+p151-t008	4:6	19		
+p151-t008	4:7	3195000		
+p151-t008	4:8	5784000		
+p151-t008	4:9	55		
+p151-t008	5:1	253000		
+p151-t008	5:2	740000		
+p151-t008	5:3	34		
+p151-t008	5:4	3230000		
+p151-t008	5:5	16352000		
+p151-t008	5:6	20		
+p151-t008	5:7	3177000		
+p151-t008	5:8	5806000		
+p151-t008	5:9	55		
+p151-t008	6:1	292000		
+p151-t008	6:2	740000		
+p151-t008	6:3	39		
+p151-t008	6:4	3364000		
+p151-t008	6:5	16222000		
+p151-t008	6:6	21		
+p151-t008	6:7	3127000		
+p151-t008	6:8	5786000		
+p151-t008	6:9	54		

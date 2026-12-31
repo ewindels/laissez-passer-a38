@@ -2111,15 +2111,15 @@ Source : SNDS-DCIR Note : en dates de soins, remboursements jusqu’en février 
 <!-- tableau id=p121-t324 pages=121 -->
 - **Titre** : Tableau 2 ● Nombre d’assurés consommant des équipements 100 % Santé et total par secteur
 
-| Année | Audiologie 100% santé Total Part (%) | Audiologie 100% santé Total Part (%) | Audiologie 100% santé Total Part (%) | Optique 100% santé Total Part (%) 2 022 000 13 371 000 15% | Optique 100% santé Total Part (%) 2 022 000 13 371 000 15% | Optique 100% santé Total Part (%) 2 022 000 13 371 000 15% | Dentaire 100% santé Total Part (%) | Dentaire 100% santé Total Part (%) | Dentaire 100% santé Total Part (%) |
+| Année | Audiologie › 100% santé | Audiologie › Total | Audiologie › Part (%) | Optique › 100% santé | Optique › Total | Optique › Part (%) | Dentaire › 100% santé | Dentaire › Total | Dentaire › Part (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2019 | 58 000 | 440 000 | 13% |  |  |  | 1 927 000 | 5 121 000 | 38% |
-| 2020 | 56 000 | 444 000 | 13% |  |  |  | 2 614 000 3 186 000 | 4 813 000 5 664 000 | 54% 56% |
-| 2021 | 299 000 | 769 000 | 39% | 2 522 000 2 714 000 3 009 000 | 15 305 000 15 289 000 16 013 000 | 16% 18% 19% |  |  |  |
-| 2022 | 302 000 | 777 000 | 39% |  |  |  | 3 179 000 | 5 687 000 | 56% |
-| 2023 | 286 000 253 000 292 000 | 758 000 740 000 740 000 | 38% 34% 39% |  |  |  | 3 195 000 | 5 784 000 | 55% |
-| › 2024 |  |  |  | 3 230 000 | 16 352 000 | 20% | 3 177 000 | 5 806 000 | 55% |
-| 2025 |  |  |  | 3 364 000 | 16 222 000 | 21% | 3 127 000 | 5 786 000 | 54% |
+| 2020 | 56 000 | 444 000 | 13% | 2 022 000 | 13 371 000 | 15% | 2 614 000 | 4 813 000 | 54% |
+| 2021 | 299 000 | 769 000 | 39% | 2 522 000 | 15 305 000 | 16% | 3 186 000 | 5 664 000 | 56% |
+| 2022 | 302 000 | 777 000 | 39% | 2 714 000 | 15 289 000 | 18% | 3 179 000 | 5 687 000 | 56% |
+| 2023 | 286 000 | 758 000 | 38% | 3 009 000 | 16 013 000 | 19% | 3 195 000 | 5 784 000 | 55% |
+| 2024 | 253 000 | 740 000 | 34% | 3 230 000 | 16 352 000 | 20% | 3 177 000 | 5 806 000 | 55% |
+| 2025 | 292 000 | 740 000 | 39% | 3 364 000 | 16 222 000 | 21% | 3 127 000 | 5 786 000 | 54% |
 
 - **Source** : SNDS-DCIR Champ : France entière, tous régimes Note : en dates de soins, remboursements jusqu’en février 2026 Note de lecture : En 2022, 2 714 000 personnes ont consommé au moins un équipement d'optique appartenant au panier 100 % Santé au cours de l'année.
 <!-- /tableau -->
