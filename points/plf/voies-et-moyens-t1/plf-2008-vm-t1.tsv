@@ -352,3 +352,28 @@ p052-t104	40:7	362000000	1000
 p052-t104	41:2	7000000	1000	
 p052-t104	41:3	11000000	1000	
 p052-t104	41:7	8000000	1000	
+p117-t119	*			grandeur:recette-nette
+p117-t119	*:1			etape:execution exercice:2006
+p117-t119	*:2			edition:2008 exercice:2007 publication:plf statut:prevision
+p117-t119	*:3			edition:2008 exercice:2008 publication:plf statut:prevision
+p117-t119	0:*			impot:cotisation-de-securite-sociale-sur-les-alcools
+p117-t119	2:*			impot:droit-sur-les-vins
+p117-t119	3:*			impot:droit-sur-les-produits-intermediaires
+p117-t119	4:*			impot:droit-de-consommation-sur-les-alcools
+p117-t119	5:*			impot:droit-sur-les-bieres-et-boissons-non-alcoolisees
+p117-t119	0:1	404000000	1000000	
+p117-t119	0:2	415000000	1000000	
+p117-t119	0:3	421000000	1000000	
+p117-t119	2:1	119000000	1000000	
+p117-t119	2:2	113000000	1000000	
+p117-t119	2:3	110000000	1000000	
+p117-t119	3:1	119000000	1000000	
+p117-t119	3:2	105000000	1000000	
+p117-t119	3:3	105000000	1000000	
+p117-t119	4:1	1954000000	1000000	
+p117-t119	4:2	1990000000	1000000	
+p117-t119	4:3	2020000000	1000000	
+p117-t119	5:1	396000000	1000000	
+p117-t119	5:2	385000000	1000000	
+p117-t119	5:3	385000000	1000000	
+p117-t119	6:1	150000	1000000	impot:taxe-sur-les-premix

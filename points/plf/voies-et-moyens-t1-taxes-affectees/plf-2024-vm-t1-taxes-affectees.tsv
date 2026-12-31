@@ -1,0 +1,25 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			grandeur:recette-nette unite:euro
+p001-t001	*:10			etape:execution exercice:2022
+p001-t001	*:13			edition:2024 exercice:2023 publication:plf statut:prevision
+p001-t001	*:16			edition:2024 exercice:2024 publication:plf statut:prevision
+p001-t001	44:*			impot:droit-de-consommation-sur-les-alcools
+p001-t001	59:*			impot:droit-sur-les-bieres-et-boissons-non-alcoolisees
+p001-t001	66:*			impot:droit-sur-les-vins
+p001-t001	81:*			impot:cotisation-de-securite-sociale-sur-les-alcools
+p001-t001	191:*			impot:droit-sur-les-produits-intermediaires
+p001-t001	44:10	2269053675		
+p001-t001	44:13	2288636556		
+p001-t001	44:16	2270000000		
+p001-t001	59:10	1134965012		
+p001-t001	59:13	1179329637		
+p001-t001	59:16	1158000000		
+p001-t001	66:10	106143025		
+p001-t001	66:13	105557986		
+p001-t001	66:16	108000000		
+p001-t001	81:10	752724895		
+p001-t001	81:13	762244125		
+p001-t001	81:16	751000000		
+p001-t001	191:10	61929721		
+p001-t001	191:13	60649900		
+p001-t001	191:16	59576575		

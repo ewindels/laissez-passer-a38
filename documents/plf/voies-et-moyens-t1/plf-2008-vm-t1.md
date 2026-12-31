@@ -2801,169 +2801,33 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 404 | 415 | 421 |
-| Cotisation spéciale sur les boissons alcooliques |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds CMUC |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L 245-7 à L245-12 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 8464 | 9286 | 9036 |
-| › Taxe et droits de consommation sur les tabacs |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAMTS ; FCAATA ; Fonds de financement des prestations sociales des non-salariés agricoles ; Fonds CMUC ; FNAL; divers régimes de sécurité sociale au titre des allègements généraux; caisses du régime général au titre des charges financières imputables à la dette de l’État (2007 uniquement) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 575 du code général des impôts, art.47 de la LFI 1997, art. 55 de la LFI 2000, art.29 de la LFI 2001 et art. 57 de la LFI 2006; modification des clés de répartition proposée en LFR 2007 et dans le présent PLF |  |  |  |
-| › Nom de l’imposition : | 119 | 113 | 110 |
-| › Droit de circulation sur les vins, cidres, poirés et hydromels |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 438 du code général des impôts ; art. L. 135-3 du code de la sécurité sociale ; art. L 131.8 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 119 | 105 | 105 |
-| › Droit de consommation sur les produits intermédiaires |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art.402 bis du code général des impôts, art. 43 de la LFI 1994, art. 28 de la loi de financement de la sécurité sociale pour 1996 et art. L. 131-8 du code de la sécurité sociale |  |  |  |
-| Nom de l’imposition : | 1954 | 1990 | 2020 |
-| Droit de consommation sur les alcools |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 403-1 et 1.615 bis du code général des impôts, et art L 131-8 du code de la sécurité sociale ; |  |  |  |
-| › Nom de l’imposition : | 396 | 385 | 385 |
-| › Droit sur les bières et les boissons non alcoolisées |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 520 A I a et b du code général des impôts ; art. L135-3 du code de la sécurité sociale ; article 131-8 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 0,15 | nd | nd |
-| ›› Taxe sur les prémix |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1613 bis du CGI |  |  |  |
-| › Nom de l’imposition : | 2699 | 2735 | 3014 |
-| › Prélèvement sur les revenus du patrimoine et les produits de placement et contribution additionnelle de 0,3% |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAVTS, FSV, FRR et CNSA |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L. 245-14 à L. 245-16 du code de la sécurité sociale |  |  |  |
-| › Art. 9 de la loi n° 97-1164 du 19 décembre 1997 de financement de la sécurité sociale pour 1998 |  |  |  |
-| › Art. 10 de la loi n° 99-641 du 27 juillet 1999 portant création de la couverture maladie universelle ; art 11° 2) de la loi n°2004-626 du 30 juin 2004 |  |  |  |
-| › Nom de l’imposition : | 76441 | 79308 | 83443 |
-| › Contribution sociale généralisée (CSG) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAF, FSV, régimes obligatoires d’assurance maladie ; CNSA |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L. 136-1 à L. 136-8 et L. 139-2 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 3630 | 3535 | 4153 |
-| › Contibution sociale de solidarité des sociétés (C3S) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Régimes de protection sociale des non salariés ; FSV |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art.L651-1 à L. 651-9 du code de la sécurité sociale |  |  |  |
-| › Art. 36 de la LFI 2002 |  |  |  |
-| › Nom de l’imposition : | 855 | 910 | 960 |
-| › Contribution additionnelle à la contribution sociale de solidarité des sociétés |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAMTS |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L 245.13 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 5479 | 5698 | 5910 |
-| › Contribution pour le remboursement de la dette sociale (CRDS) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CADES |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 14 à 19 de l’ordonnance n°96-50 du 24 janvier 1996 relative au remboursement de la dette sociale |  |  |  |
-| › Nom de l’imposition : | 375 | 400 | 400 |
-| › Contribution due par les grossistes répartiteurs sur leurs ventes aux officines pharmaceutiques |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAMTS, CANAM, régimes des exploitants et salariés agricoles |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L138-1 à L138-9 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 0 | 100 | 100 |
-| › Contribution à la charge des laboratoires pharmaceutiques non conventionnés avec le comité économique du médicament |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAMTS; CANAM; régimes des exploitants et des salariés |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L. 138-10 à L. 138-19 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 212 | 257 | 287 |
-| › Contribution due par les laboratoires sur leurs dépenses de publicité |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAMTS |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L.245-1 à L.245-6, du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 1241 | 1252 | 1264 |
-| › Contribution de solidarité en faveur des travailleurs privés d’emploi |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds de solidarité |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Loi 82-939 du 4 novembre 1982 |  |  |  |
-| › Nom de l’imposition : | 24 | 24 | 24 |
-| › Prélèvement sur les ressources de différents régimes de prestations familiales |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Union nationale des associations familiales (UNAF) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L.211.10 du Code de l’action sociale et de la famille |  |  |  |
-| › Nom de l’imposition : | 609 | 639 | 664 |
-| › Taxe sur les contributions patronales pour le financement de la prévoyance complémentaire |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L 137-1 à L. 137-4 du code de la sécurité sociale ; art. L 131-8 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 2 | 2 | 2 |
-| › Redevance due par les titulaires de titres d’exploitation de mines d’hydrocarbures liquides ou gazeux |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Caisse Autonome Nationale de la Sécurité Sociale dans les Mines |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 31 code minier |  |  |  |
-| › Nom de l’imposition : | 650 | 693 | 742 |
-| › Contribution des organismes de protection sociale complémentaire au fonds de financement de la couverture maladie universelle complémentaire ("fonds CMU") |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds CMU |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 27 de la loi n°99-641 du 27 juillet 1999 portant création de la couverture maladie universelle |  |  |  |
-| › Art. L. 862-4 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 13 | 13 | 13 |
-| › Droits de plaidoirie |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Caisse nationale des barreaux français (CNBF) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Loi du 31 juillet 1921 réaffirmée par la loi n° 94-637 du 25 juillet 1994 |  |  |  |
-| › Nom de l’imposition : | 375 | 231 | 342 |
-| › Contribution due par les entreprises exploitant des médicaments bénéficiant d’une AMM |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAMTS |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L 245-6 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 0 | 0 | 50 |
-| ›› Contribution exceptionnelle assise sur le chiffre d’affaires des entreprises de ventes en gros de spécialités pharmaceutiques |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAMTS |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 9 du PLFSS 2008 |  |  |  |
-| › Nom de l’imposition : | 12 | 16 | 16 |
-| › Contribution due par les entreprises fabriquant ou exploitant des dispositifs médicaux sur leurs dépenses de publicité |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › CNAMTS |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L245-5-1 à L245-5-6 du Code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 2927 | 3115 | 3333 |
-| › TVA brute sur les produits pharmaceutiques (commerce de gros) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Article L 131-8 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 2928 | 3041 | 2959 |
-| › TVA brute sur les tabacs |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L 131-8 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 0 | 0 | 2098 |
-| ›› TVA brute collectée sur les producteurs de boissons alcoolisées |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
+| Nom de l’imposition : Cotisation spéciale sur les boissons alcooliques Organismes bénéficiaires : ♦ Fonds CMUC Textes législatifs : ♦ Art. L 245-7 à L245-12 du code de la sécurité sociale | 404 | 415 | 421 |
+| Nom de l’imposition : Taxe et droits de consommation sur les tabacs Organismes bénéficiaires : ♦ CNAMTS ; FCAATA ; Fonds de financement des prestations sociales des non-salariés agricoles ; Fonds CMUC ; FNAL; divers régimes de sécurité sociale au titre des allègements généraux; caisses du régime général au titre des charges financières imputables à la dette de l’État (2007 uniquement) Textes législatifs : ♦ Art. 575 du code général des impôts, art.47 de la LFI 1997, art. 55 de la LFI 2000, art.29 de la LFI 2001 et art. 57 de la LFI 2006; modification des clés de répartition proposée en LFR 2007 et dans le présent PLF | 8464 | 9286 | 9036 |
+| Nom de l’imposition : Droit de circulation sur les vins, cidres, poirés et hydromels Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux Textes législatifs : ♦ Art. 438 du code général des impôts ; art. L. 135-3 du code de la sécurité sociale ; art. L 131.8 du code de la sécurité sociale | 119 | 113 | 110 |
+| Nom de l’imposition : Droit de consommation sur les produits intermédiaires Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale Textes législatifs : ♦ Art.402 bis du code général des impôts, art. 43 de la LFI 1994, art. 28 de la loi de financement de la sécurité sociale pour 1996 et art. L. 131-8 du code de la sécurité sociale | 119 | 105 | 105 |
+| Nom de l’imposition : Droit de consommation sur les alcools Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux Textes législatifs : ♦ Art. 403-1 et 1.615 bis du code général des impôts, et art L 131-8 du code de la sécurité sociale ; | 1954 | 1990 | 2020 |
+| Nom de l’imposition : Droit sur les bières et les boissons non alcoolisées Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux Textes législatifs : ♦ Art 520 A I a et b du code général des impôts ; art. L135-3 du code de la sécurité sociale ; article 131-8 du code de la sécurité sociale | 396 | 385 | 385 |
+| Nom de l’imposition : Taxe sur les prémix Organismes bénéficiaires : ♦ Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) Textes législatifs : ♦ Art. 1613 bis du CGI | 0,15 | nd | nd |
+| Nom de l’imposition : Prélèvement sur les revenus du patrimoine et les produits de placement et contribution additionnelle de 0,3% Organismes bénéficiaires : ♦ CNAVTS, FSV, FRR et CNSA Textes législatifs : ♦ Art. L. 245-14 à L. 245-16 du code de la sécurité sociale ♦ Art. 9 de la loi n° 97-1164 du 19 décembre 1997 de financement de la sécurité sociale pour 1998 ♦ Art. 10 de la loi n° 99-641 du 27 juillet 1999 portant création de la couverture maladie universelle ; art 11° 2) de la loi n°2004-626 du 30 juin 2004 | 2699 | 2735 | 3014 |
+| Nom de l’imposition : Contribution sociale généralisée (CSG) Organismes bénéficiaires : ♦ CNAF, FSV, régimes obligatoires d’assurance maladie ; CNSA Textes législatifs : ♦ Art L. 136-1 à L. 136-8 et L. 139-2 du code de la sécurité sociale | 76441 | 79308 | 83443 |
+| Nom de l’imposition : Contibution sociale de solidarité des sociétés (C3S) Organismes bénéficiaires : ♦ Régimes de protection sociale des non salariés ; FSV Textes législatifs : ♦ Art.L651-1 à L. 651-9 du code de la sécurité sociale ♦ Art. 36 de la LFI 2002 | 3630 | 3535 | 4153 |
+| Nom de l’imposition : Contribution additionnelle à la contribution sociale de solidarité des sociétés Organismes bénéficiaires : ♦ CNAMTS Textes législatifs : ♦ Art L 245.13 du code de la sécurité sociale | 855 | 910 | 960 |
+| Nom de l’imposition : Contribution pour le remboursement de la dette sociale (CRDS) Organismes bénéficiaires : ♦ CADES Textes législatifs : ♦ Art. 14 à 19 de l’ordonnance n°96-50 du 24 janvier 1996 relative au remboursement de la dette sociale | 5479 | 5698 | 5910 |
+| Nom de l’imposition : Contribution due par les grossistes répartiteurs sur leurs ventes aux officines pharmaceutiques Organismes bénéficiaires : ♦ CNAMTS, CANAM, régimes des exploitants et salariés agricoles Textes législatifs : ♦ Art. L138-1 à L138-9 du code de la sécurité sociale | 375 | 400 | 400 |
+| Nom de l’imposition : Contribution à la charge des laboratoires pharmaceutiques non conventionnés avec le comité économique du médicament Organismes bénéficiaires : ♦ CNAMTS; CANAM; régimes des exploitants et des salariés Textes législatifs : ♦ Art. L. 138-10 à L. 138-19 du code de la sécurité sociale | 0 | 100 | 100 |
+| Nom de l’imposition : Contribution due par les laboratoires sur leurs dépenses de publicité Organismes bénéficiaires : ♦ CNAMTS Textes législatifs : ♦ Art. L.245-1 à L.245-6, du code de la sécurité sociale | 212 | 257 | 287 |
+| Nom de l’imposition : Contribution de solidarité en faveur des travailleurs privés d’emploi Organismes bénéficiaires : ♦ Fonds de solidarité Textes législatifs : ♦ Loi 82-939 du 4 novembre 1982 | 1241 | 1252 | 1264 |
+| Nom de l’imposition : Prélèvement sur les ressources de différents régimes de prestations familiales Organismes bénéficiaires : ♦ Union nationale des associations familiales (UNAF) Textes législatifs : ♦ Art. L.211.10 du Code de l’action sociale et de la famille | 24 | 24 | 24 |
+| Nom de l’imposition : Taxe sur les contributions patronales pour le financement de la prévoyance complémentaire Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale Textes législatifs : ♦ Art. L 137-1 à L. 137-4 du code de la sécurité sociale ; art. L 131-8 du code de la sécurité sociale | 609 | 639 | 664 |
+| Nom de l’imposition : Redevance due par les titulaires de titres d’exploitation de mines d’hydrocarbures liquides ou gazeux Organismes bénéficiaires : ♦ Caisse Autonome Nationale de la Sécurité Sociale dans les Mines Textes législatifs : ♦ Art 31 code minier | 2 | 2 | 2 |
+| Nom de l’imposition : Contribution des organismes de protection sociale complémentaire au fonds de financement de la couverture maladie universelle complémentaire ("fonds CMU") Organismes bénéficiaires : ♦ Fonds CMU Textes législatifs : ♦ Art. 27 de la loi n°99-641 du 27 juillet 1999 portant création de la couverture maladie universelle ♦ Art. L. 862-4 du code de la sécurité sociale | 650 | 693 | 742 |
+| Nom de l’imposition : Droits de plaidoirie Organismes bénéficiaires : ♦ Caisse nationale des barreaux français (CNBF) Textes législatifs : ♦ Loi du 31 juillet 1921 réaffirmée par la loi n° 94-637 du 25 juillet 1994 | 13 | 13 | 13 |
+| Nom de l’imposition : Contribution due par les entreprises exploitant des médicaments bénéficiant d’une AMM Organismes bénéficiaires : ♦ CNAMTS Textes législatifs : ♦ Art. L 245-6 du code de la sécurité sociale | 375 | 231 | 342 |
+| Nom de l’imposition : Contribution exceptionnelle assise sur le chiffre d’affaires des entreprises de ventes en gros de spécialités pharmaceutiques Organismes bénéficiaires : ♦ CNAMTS Textes législatifs : ♦ Art. 9 du PLFSS 2008 | 0 | 0 | 50 |
+| Nom de l’imposition : Contribution due par les entreprises fabriquant ou exploitant des dispositifs médicaux sur leurs dépenses de publicité Organismes bénéficiaires : ♦ CNAMTS Textes législatifs : ♦ Art. L245-5-1 à L245-5-6 du Code de la sécurité sociale | 12 | 16 | 16 |
+| Nom de l’imposition : TVA brute sur les produits pharmaceutiques (commerce de gros) Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux Textes législatifs : ♦ Article L 131-8 du code de la sécurité sociale | 2927 | 3115 | 3333 |
+| Nom de l’imposition : TVA brute sur les tabacs Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux Textes législatifs : ♦ Art L 131-8 du code de la sécurité sociale | 2928 | 3041 | 2959 |
+| Nom de l’imposition : TVA brute collectée sur les producteurs de boissons alcoolisées Organismes bénéficiaires : | 0 | 0 | 2098 |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -2979,45 +2843,13 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 <!-- tableau id=p122-t084 pages=122-123 -->
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 9567 | 10442 | 10929 |
-| Taxe sur les salaires |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L. 131-8 du code de la sécurité sociale tel que modifié par le présent PLF; projet de LFR 2007 |  |  |  |
-| › Nom de l’imposition : | 982 | 982 | 978 |
-| › Taxes sur les primes d’assurance automobile |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L 137-6 et L 131-8 du code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 0 | 0 | 300 |
-| ›› Droit de licence sur la rémunération des débitants de tabacs |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des allégements généraux |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 568 du Code général des impôts; Affectation proposée dans le présent PLF |  |  |  |
-| › Nom de l’imposition : | 0 | 0 | 1405 |
-| ›› Contribution sociale sur les bénéfices (CSB) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 235 ter ZC du code général des impôts; affectation proposée au présent PLF |  |  |  |
-| › Nom de l’imposition : | 0 | 273 | 622 |
-| › Taxe sur les véhicules de société (TVS) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1010 du Code général des impôts; affectation proposée dans le présent PLF et dans le PLFR 2007 |  |  |  |
-| › Nom de l’imposition : | 110 | 112 | 114 |
-| › Taxe spéciale sur les huiles |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds de financement des prestations sociales des non-salariés agricoles (FFIPSA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1609 vicies du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 59 | 60 | 61 |
-| › Taxe sur les farines, semoules et gruaux de blé tendre |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
+| Nom de l’imposition : Taxe sur les salaires Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux Textes législatifs : ♦ Art L. 131-8 du code de la sécurité sociale tel que modifié par le présent PLF; projet de LFR 2007 | 9567 | 10442 | 10929 |
+| Nom de l’imposition : Taxes sur les primes d’assurance automobile Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux Textes législatifs : ♦ Art L 137-6 et L 131-8 du code de la sécurité sociale | 982 | 982 | 978 |
+| Nom de l’imposition : Droit de licence sur la rémunération des débitants de tabacs Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des allégements généraux Textes législatifs : ♦ Art. 568 du Code général des impôts; Affectation proposée dans le présent PLF | 0 | 0 | 300 |
+| Nom de l’imposition : Contribution sociale sur les bénéfices (CSB) Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires Textes législatifs : ♦ Art. 235 ter ZC du code général des impôts; affectation proposée au présent PLF | 0 | 0 | 1405 |
+| Nom de l’imposition : Taxe sur les véhicules de société (TVS) Organismes bénéficiaires : ♦ Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires Textes législatifs : ♦ Art. 1010 du Code général des impôts; affectation proposée dans le présent PLF et dans le PLFR 2007 | 0 | 273 | 622 |
+| Nom de l’imposition : Taxe spéciale sur les huiles Organismes bénéficiaires : ♦ Fonds de financement des prestations sociales des non-salariés agricoles (FFIPSA) Textes législatifs : ♦ Art. 1609 vicies du Code général des impôts | 110 | 112 | 114 |
+| Nom de l’imposition : Taxe sur les farines, semoules et gruaux de blé tendre Organismes bénéficiaires : | 59 | 60 | 61 |
 <!-- /tableau -->
 
 <!-- p. 123 -->
@@ -3033,36 +2865,11 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 <!-- tableau id=p124-t091 pages=124 -->
 | Formation professionnelle › Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 2202 | 2353 | 2500 |
-| PEFPC : Participation des employeurs occupant 10 salariés ou plus au développement de la formation professionnelle continue |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L951-1 du Code du travail |  |  |  |
-| › Nom de l’imposition : | 322 | 377 | 430 |
-| › PEFPC : Participation des employeurs occupant moins de 10 salariés au développement de la formation professionnelle continue |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L952-1 du Code du travail |  |  |  |
-| › Nom de l’imposition : | 641 | 662 | 680 |
-| › Participation des employeurs occupant 10 salariés ou plus au financement du congé individuel de formation des salariés (0,2% des rémunérations) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L951-1-1 du Code du travail |  |  |  |
-| › Nom de l’imposition : | 160 | 168 | 180 |
-| › Financement des congés individuels de formation des salariés sous contrats à durée déterminée (1% des salaires versés, ou moins en cas d’accord de branche) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L. 931-20 du code du travail |  |  |  |
-| › Nom de l’imposition : | 67 | 67 | 67 |
-| › PEFPC : Participation au financement de la formation des professions non salariées (à l’exception des artisans et des exploitants agricoles) correspondant à 0,15% du montant annuel du plafond de la sécurité sociale |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds d’assurance formation (FAF) des professions concernées |  |  |  |
-| Textes législatifs : |  |  |  |
-| L. 953-1 du code du travail |  |  |  |
+| Nom de l’imposition : PEFPC : Participation des employeurs occupant 10 salariés ou plus au développement de la formation professionnelle continue Organismes bénéficiaires : ♦ Organismes paritaires collecteurs agréés (OPCA) Textes législatifs : ♦ Art. L951-1 du Code du travail | 2202 | 2353 | 2500 |
+| Nom de l’imposition : PEFPC : Participation des employeurs occupant moins de 10 salariés au développement de la formation professionnelle continue Organismes bénéficiaires : ♦ Organismes paritaires collecteurs agréés (OPCA) Textes législatifs : ♦ Art. L952-1 du Code du travail | 322 | 377 | 430 |
+| Nom de l’imposition : Participation des employeurs occupant 10 salariés ou plus au financement du congé individuel de formation des salariés (0,2% des rémunérations) Organismes bénéficiaires : ♦ Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) Textes législatifs : ♦ Art. L951-1-1 du Code du travail | 641 | 662 | 680 |
+| Nom de l’imposition : Financement des congés individuels de formation des salariés sous contrats à durée déterminée (1% des salaires versés, ou moins en cas d’accord de branche) Organismes bénéficiaires : ♦ Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) Textes législatifs : ♦ Art. L. 931-20 du code du travail | 160 | 168 | 180 |
+| Nom de l’imposition : PEFPC : Participation au financement de la formation des professions non salariées (à l’exception des artisans et des exploitants agricoles) correspondant à 0,15% du montant annuel du plafond de la sécurité sociale Organismes bénéficiaires : ♦ Fonds d’assurance formation (FAF) des professions concernées Textes législatifs : ♦ L. 953-1 du code du travail | 67 | 67 | 67 |
 <!-- /tableau -->
 
 <!-- p. 125 -->
@@ -3129,8 +2936,7 @@ Taxe destinée à financer le développement des actions de formation profession
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 28 | 28 | 28 |
-| Taxe pour le développement de la formation professionnelle dans les métiers de la réparation de l’automobile, du cycle et du motocycle |  |  |  |
+| Nom de l’imposition : Taxe pour le développement de la formation professionnelle dans les métiers de la réparation de l’automobile, du cycle et du motocycle | 28 | 28 | 28 |
 <!-- /tableau -->
 
 ###### Organismes bénéficiaires :
@@ -3148,30 +2954,10 @@ Taxe destinée à financer le développement des actions de formation profession
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 275 | 281 | 285 |
-| Taxe pour frais de chambres d’agriculture |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Chambres départementales d’agriculture |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1604 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 1,024 | 1,024 | 1,030 |
-| › Taxe spécifique pour la Chambre nationale de la batellerie artisanale |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Chambre nationale de la batellerie artisanale (CNBA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art.93-11 de la loi de finances pour 1985 |  |  |  |
-| › Nom de l’imposition : | 247 | 252 | 255 |
-| › Taxe pour frais de chambres de métiers et de l’artisanat |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Chambres départementales et régionales de métiers et de l’artisanat; assemblée permanente des chambres de métiers et de l’artisanat |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1601 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 1113 | 1161 | 1200 |
-| › Taxe pour frais de chambres de commerce et d’industrie |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Chambres de commerce et d’industrie (CCI); Chambres régionales de commerce et d’industrie; assemblée des chambres françaises de commerce et d’industrie |  |  |  |
-| Textes législatifs : |  |  |  |
-| Art. 1600 du code général des impôts |  |  |  |
+| Nom de l’imposition : Taxe pour frais de chambres d’agriculture Organismes bénéficiaires : ♦ Chambres départementales d’agriculture Textes législatifs : ♦ Art. 1604 du code général des impôts | 275 | 281 | 285 |
+| Nom de l’imposition : Taxe spécifique pour la Chambre nationale de la batellerie artisanale Organismes bénéficiaires : ♦ Chambre nationale de la batellerie artisanale (CNBA) Textes législatifs : ♦ Art.93-11 de la loi de finances pour 1985 | 1,024 | 1,024 | 1,030 |
+| Nom de l’imposition : Taxe pour frais de chambres de métiers et de l’artisanat Organismes bénéficiaires : ♦ Chambres départementales et régionales de métiers et de l’artisanat; assemblée permanente des chambres de métiers et de l’artisanat Textes législatifs : ♦ Art. 1601 du code général des impôts | 247 | 252 | 255 |
+| Nom de l’imposition : Taxe pour frais de chambres de commerce et d’industrie Organismes bénéficiaires : ♦ Chambres de commerce et d’industrie (CCI); Chambres régionales de commerce et d’industrie; assemblée des chambres françaises de commerce et d’industrie Textes législatifs : ♦ Art. 1600 du code général des impôts | 1113 | 1161 | 1200 |
 <!-- /tableau -->
 
 <!-- p. 128 -->
@@ -3181,175 +2967,31 @@ Taxe destinée à financer le développement des actions de formation profession
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 76,5 | 75,5 | 75,5 |
-| Taxes spéciales d’équipement |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Etablissement public foncier de Lorraine |  |  |  |
-| › Etablissement public foncier de Normandie |  |  |  |
-| › Etablissement public d’aménagement en Guyane |  |  |  |
-| › Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Guadeloupe |  |  |  |
-| › Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Martinique |  |  |  |
-| › Etablissement public foncier de l’Ouest Rhône-Alpes |  |  |  |
-| › Etablissement public foncier de Provence-Alpes-Côte d’Azur |  |  |  |
-| › Etablissement public foncier-SMAF, département du Puy-de-Dôme |  |  |  |
-| › Etablissement public d’action foncière d’Argenteuil-Bezons |  |  |  |
-| › Etablissement public foncier local de la région grenobloise |  |  |  |
-| › Etablissement public foncier de la Réunion |  |  |  |
-| › Etablissement public foncier local du département de la Haute-Savoie |  |  |  |
-| › Etablissement public foncier local des collectivités de Côte-d’Or |  |  |  |
-| › Etablissement public foncier de la région Ile-de-France |  |  |  |
-| › Etablissement public foncier des Hauts-de-Seine |  |  |  |
-| › Etablissement public foncier des Yvelines |  |  |  |
-| › Etablissement public foncier Nord-Pas-de-Calais |  |  |  |
-| › Etablissement public foncier local du Pays basque |  |  |  |
-| › Etablissement public foncier de l’Ain |  |  |  |
-| › Etablissement public foncier local de la Savoie |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1607 bis, 1608, 1609, 1609 B, 1609C, 1609D, 1609 E, 1609 F du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 3 | 3 | 3 |
-| › Taxe spéciale d’équipement routier de la Savoie |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Département de la Savoie |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1599-0 B du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 638 | 606 | 606 |
-| › Taxe spéciale d’équipement pour la région Ile-de-France |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Région Ile-de-France |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1599 quinquies du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 437 | 463 | 488 |
-| › Taxes locales d’équipement |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou Groupements de communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1585 A et 1635 bis B du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 12 | 12 | 12 |
-| › Taxe complémentaire à la taxe locale d’équipement au profit de la région Ile-de-France |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Région Ile-de-France |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1599 octies du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 1410 | 1475 | 1540 |
-| › Participation des employeurs à l’effort de construction (PEEC) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Organismes collecteurs divers prévus à l’article R. 313-21 et suivants du code de la construction et de l’habitation |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L. 313-1 du code de la construction et de l’habitation |  |  |  |
-| › Nom de l’imposition : | 73,9 | 74 | 74 |
-| › Cotisation versée par les organismes HLM et les SEM |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Caisse de garantie du logement social |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L452-4 du Code de la construction et de l’habitation |  |  |  |
-| › Nom de l’imposition : | 59 | 60 | 60 |
-| › Cotisation additionnelle versée par les organismes HLM et les SEM |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Caisse de garantie du logement locatif social |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L452-7 du Code de la construction et de l’habitation |  |  |  |
-| › Nom de l’imposition : | 1768 | 2096 | 2170 |
-| › Cotisation des employeurs |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds national d’aide au logement (FNAL) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L834-1 du Code de la sécurité sociale |  |  |  |
-| › Nom de l’imposition : | 19,7 | 20 | 20 |
-| › Taxe annuelle sur les logements vacants |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale de l’habitat (Anah) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 232-I et suiv. du Code général des impôts |  |  |  |
-| Nom de l’imposition : | 2045 | 2049 | 2053 |
-| Versement transport dû par les entreprises de plus de 9 salariés implantées en Ile de France |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Syndicat des transports d’Ile de France (STIF) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L2531-2 du Code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 2604 | 2695 | 2800 |
-| › Versement transport dû par les entreprises de plus de 9 salariés implantées en province |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Autorités organisatrices des transports urbains |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L2333-64 du Code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 139 | 140 | 140 |
-| › Droits de consommation sur les tabacs |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds national d’aide au logement (FNAL) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 41 de la LFI 2007 |  |  |  |
-| › Nom de l’imposition : | 124 | 124 | 124 |
-| › Taxe sur les titulaires d’ouvrages de prise d’eau, rejet d’eau ou autres ouvrages hydrauliques destinés à prélever ou à évacuer des volumes d’eau |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Voies navigables de France (VNF) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 124 de la LFI pour 1991 |  |  |  |
-| › Nom de l’imposition : | 129,6 | 130 | 130 |
-| › Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux et les locaux de stockage perçue dans la région Ile-de-France |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Union d’économie sociale du logement (UESL) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 231 ter du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 578 | 648 | 740 |
-| › Taxe d’aéroport |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Personnes publiques ou privées exploitant des aérodromes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1609 quatervicies du Code général des impôts; modification proposée à l’article 44 du présent PLF |  |  |  |
-| › Nom de l’imposition : | 40,6 | 53 | 62 |
-| › Taxes sur les nuisances sonores aériennes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Personnes publiques ou privées exploitant des aérodromes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1609 quatervicies A du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 45 | 160 | 160 |
-| › Contribution de solidarité sur les billets d’avion |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds de solidarité pour le développement géré par l’Agence française de développement (AFD) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › § VI de l’art. 302 bis K du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 512 | 520 | 530 |
-| › Taxe due par les concessionnaires d’autoroutes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence de financement des infrastructures de transports de France (AFITF) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 302 bis ZB du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 12 | 13 | 14 |
-| › Droit de sécurité |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Etablissement public de sécurité ferroviaire |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 3.1 de la loi n°2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports |  |  |  |
-| › Nom de l’imposition : | 54 | 56 | 59 |
-| › Taxe départementale pour le financement des conseils d’Architecture, de l’urbanisme et de l’environnement (CAUE) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1599 B du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 172 | 185 | 199 |
-| › Taxe départementale des espaces naturels sensibles |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L.142-2 à L.142-5 du Code de l’urbanisme |  |  |  |
-| › Nom de l’imposition : | 35 | 35 | 35 |
-| › Versement pour dépassement du plafond légal de densité |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1723 octies à 1723 quaterdecies du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 13 | 13 | 13 |
-| › Participation pour non réalisation d’aires de stationnement |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L.123-1-2 et L.332-7-1 du Code de l’urbanisme |  |  |  |
-| › Nom de l’imposition : | 165 | 165 | 165 |
-| › Redevance pour création de bureaux ou de locaux de recherche en région Ile-de-France |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Région Île-de-France |  |  |  |
-| Textes législatifs : |  |  |  |
-| Art. L.520-1 à L.520-11 du Code de l’urbanisme |  |  |  |
+| Nom de l’imposition : Taxes spéciales d’équipement Organismes bénéficiaires : ♦ Etablissement public foncier de Lorraine ♦ Etablissement public foncier de Normandie ♦ Etablissement public d’aménagement en Guyane ♦ Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Guadeloupe ♦ Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Martinique ♦ Etablissement public foncier de l’Ouest Rhône-Alpes ♦ Etablissement public foncier de Provence-Alpes-Côte d’Azur ♦ Etablissement public foncier-SMAF, département du Puy-de-Dôme ♦ Etablissement public d’action foncière d’Argenteuil-Bezons ♦ Etablissement public foncier local de la région grenobloise ♦ Etablissement public foncier de la Réunion ♦ Etablissement public foncier local du département de la Haute-Savoie ♦ Etablissement public foncier local des collectivités de Côte-d’Or ♦ Etablissement public foncier de la région Ile-de-France ♦ Etablissement public foncier des Hauts-de-Seine ♦ Etablissement public foncier des Yvelines ♦ Etablissement public foncier Nord-Pas-de-Calais ♦ Etablissement public foncier local du Pays basque ♦ Etablissement public foncier de l’Ain ♦ Etablissement public foncier local de la Savoie Textes législatifs : ♦ Art. 1607 bis, 1608, 1609, 1609 B, 1609C, 1609D, 1609 E, 1609 F du Code général des impôts | 76,5 | 75,5 | 75,5 |
+| Nom de l’imposition : Taxe spéciale d’équipement routier de la Savoie Organismes bénéficiaires : ♦ Département de la Savoie Textes législatifs : ♦ Art 1599-0 B du Code général des impôts | 3 | 3 | 3 |
+| Nom de l’imposition : Taxe spéciale d’équipement pour la région Ile-de-France Organismes bénéficiaires : ♦ Région Ile-de-France Textes législatifs : ♦ Art. 1599 quinquies du code général des impôts | 638 | 606 | 606 |
+| Nom de l’imposition : Taxes locales d’équipement Organismes bénéficiaires : ♦ Communes ou Groupements de communes Textes législatifs : ♦ Art 1585 A et 1635 bis B du Code général des impôts | 437 | 463 | 488 |
+| Nom de l’imposition : Taxe complémentaire à la taxe locale d’équipement au profit de la région Ile-de-France Organismes bénéficiaires : ♦ Région Ile-de-France Textes législatifs : ♦ Art 1599 octies du Code général des impôts | 12 | 12 | 12 |
+| Nom de l’imposition : Participation des employeurs à l’effort de construction (PEEC) Organismes bénéficiaires : ♦ Organismes collecteurs divers prévus à l’article R. 313-21 et suivants du code de la construction et de l’habitation Textes législatifs : ♦ Art. L. 313-1 du code de la construction et de l’habitation | 1410 | 1475 | 1540 |
+| Nom de l’imposition : Cotisation versée par les organismes HLM et les SEM Organismes bénéficiaires : ♦ Caisse de garantie du logement social Textes législatifs : ♦ Art. L452-4 du Code de la construction et de l’habitation | 73,9 | 74 | 74 |
+| Nom de l’imposition : Cotisation additionnelle versée par les organismes HLM et les SEM Organismes bénéficiaires : ♦ Caisse de garantie du logement locatif social Textes législatifs : ♦ Art. L452-7 du Code de la construction et de l’habitation | 59 | 60 | 60 |
+| Nom de l’imposition : Cotisation des employeurs Organismes bénéficiaires : ♦ Fonds national d’aide au logement (FNAL) Textes législatifs : ♦ Art L834-1 du Code de la sécurité sociale | 1768 | 2096 | 2170 |
+| Nom de l’imposition : Taxe annuelle sur les logements vacants Organismes bénéficiaires : ♦ Agence nationale de l’habitat (Anah) Textes législatifs : ♦ Art. 232-I et suiv. du Code général des impôts | 19,7 | 20 | 20 |
+| Nom de l’imposition : Versement transport dû par les entreprises de plus de 9 salariés implantées en Ile de France Organismes bénéficiaires : ♦ Syndicat des transports d’Ile de France (STIF) Textes législatifs : ♦ Art L2531-2 du Code général des collectivités territoriales | 2045 | 2049 | 2053 |
+| Nom de l’imposition : Versement transport dû par les entreprises de plus de 9 salariés implantées en province Organismes bénéficiaires : ♦ Autorités organisatrices des transports urbains Textes législatifs : ♦ Art L2333-64 du Code général des collectivités territoriales | 2604 | 2695 | 2800 |
+| Nom de l’imposition : Droits de consommation sur les tabacs Organismes bénéficiaires : ♦ Fonds national d’aide au logement (FNAL) Textes législatifs : ♦ Art 41 de la LFI 2007 | 139 | 140 | 140 |
+| Nom de l’imposition : Taxe sur les titulaires d’ouvrages de prise d’eau, rejet d’eau ou autres ouvrages hydrauliques destinés à prélever ou à évacuer des volumes d’eau Organismes bénéficiaires : ♦ Voies navigables de France (VNF) Textes législatifs : ♦ Art. 124 de la LFI pour 1991 | 124 | 124 | 124 |
+| Nom de l’imposition : Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux et les locaux de stockage perçue dans la région Ile-de-France Organismes bénéficiaires : ♦ Union d’économie sociale du logement (UESL) Textes législatifs : ♦ Art 231 ter du Code général des impôts | 129,6 | 130 | 130 |
+| Nom de l’imposition : Taxe d’aéroport Organismes bénéficiaires : ♦ Personnes publiques ou privées exploitant des aérodromes Textes législatifs : ♦ Art. 1609 quatervicies du Code général des impôts; modification proposée à l’article 44 du présent PLF | 578 | 648 | 740 |
+| Nom de l’imposition : Taxes sur les nuisances sonores aériennes Organismes bénéficiaires : ♦ Personnes publiques ou privées exploitant des aérodromes Textes législatifs : ♦ Art. 1609 quatervicies A du Code général des impôts | 40,6 | 53 | 62 |
+| Nom de l’imposition : Contribution de solidarité sur les billets d’avion Organismes bénéficiaires : ♦ Fonds de solidarité pour le développement géré par l’Agence française de développement (AFD) Textes législatifs : ♦ § VI de l’art. 302 bis K du Code général des impôts | 45 | 160 | 160 |
+| Nom de l’imposition : Taxe due par les concessionnaires d’autoroutes Organismes bénéficiaires : ♦ Agence de financement des infrastructures de transports de France (AFITF) Textes législatifs : ♦ Art 302 bis ZB du Code général des impôts | 512 | 520 | 530 |
+| Nom de l’imposition : Droit de sécurité Organismes bénéficiaires : ♦ Etablissement public de sécurité ferroviaire Textes législatifs : ♦ Art 3.1 de la loi n°2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports | 12 | 13 | 14 |
+| Nom de l’imposition : Taxe départementale pour le financement des conseils d’Architecture, de l’urbanisme et de l’environnement (CAUE) Organismes bénéficiaires : ♦ Départements Textes législatifs : ♦ Art. 1599 B du code général des impôts | 54 | 56 | 59 |
+| Nom de l’imposition : Taxe départementale des espaces naturels sensibles Organismes bénéficiaires : ♦ Départements Textes législatifs : ♦ Art L.142-2 à L.142-5 du Code de l’urbanisme | 172 | 185 | 199 |
+| Nom de l’imposition : Versement pour dépassement du plafond légal de densité Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements Textes législatifs : ♦ Art. 1723 octies à 1723 quaterdecies du code général des impôts | 35 | 35 | 35 |
+| Nom de l’imposition : Participation pour non réalisation d’aires de stationnement Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre Textes législatifs : ♦ Art. L.123-1-2 et L.332-7-1 du Code de l’urbanisme | 13 | 13 | 13 |
+| Nom de l’imposition : Redevance pour création de bureaux ou de locaux de recherche en région Ile-de-France Organismes bénéficiaires : ♦ Région Île-de-France Textes législatifs : ♦ Art. L.520-1 à L.520-11 du Code de l’urbanisme | 165 | 165 | 165 |
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -3361,369 +3003,67 @@ Taxe destinée à financer le développement des actions de formation profession
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 91 | 91 | 91 |
-| Contributions additionnelles aux primes ou cotisations afférentes à certaines conventions d’assurance |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds national de garantie des calamités agricoles; Fonds de garantie des calamités agricoles dans les départements d’outre-mer |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1635 bis A et 1635 bis AA du Code général des impôts; Art L361-5 et L362-1 du Code rural |  |  |  |
-| › Nom de l’imposition : | 0,37 | 0,37 | 0,37 |
-| ›› Taxes de protection des obtentions végétales |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Institut national de recherche agronomique (INRA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Loi 70-489 du 11/06/70 (arrêté du 19 décembre 1986) |  |  |  |
-| › Nom de l’imposition : | 81 | 90 | 91 |
-| › Taxe d’abattage |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Office national interprofessionnel de l’élevage et de ses productions (ONIEP) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1609 sepvicies du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 20 | 19 | 19 |
-| › Taxe sur les céréales |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Office national interprofessionnel des grandes cultures (ONIGC) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1619 du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 4 | 4 | 5 |
-| › Taxe au profit de l’Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 75 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
-| › Nom de l’imposition : | 13 | 16 | 16 |
-| › Taxe affectée au Centre technique interprofessionnel des fruits et légumes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centre technique interprofessionnel des fruits et légumes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 73 de la LFR pour 2003 |  |  |  |
-| › Nom de l’imposition : | 18 | 12 | 5 |
-| › Taxe au profit de l’Office national d’intervention chargé du lait et des produits laitiers |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Office national interprofessionnel de l’élevage et de ses productions (ONIEP) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Article 25 de la loi n°2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 |  |  |  |
-| › Nom de l’imposition : | 5,41 | 5,52 | 5,52 |
-| › Taxe perçue lors de la mise sur le marché de médicaments vétérinaires, ainsi qu’une taxe annuelle pour certaines autorisations ou enregistrements |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence française de sécurité sanitaire des aliments (AFSSA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L5141-8 du Code de la santé publique |  |  |  |
-| › Nom de l’imposition : | 0 | 6,41 | 6,41 |
-| › Taxe pour l’évaluation et le contrôle de la mise sur le marché des produits phytopharmaceutiques |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence française de sécurité sanitaire des aliments (AFSSA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 130 de la LFI pour 2007 |  |  |  |
-| › Nom de l’imposition : | 156 | 159 | 160 |
-| › Redevances perçues à l’occasion des procédures et formalités en matière de propriété industrielle ainsi que de registre du commerce et des sociétés, établies par divers textes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Institut national de la propriété industrielle (INPI) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Articles L611-1 à L615-22 et L4111-1 à L4111-5 du Code de la propriété intellectuelle; Décret n°81-599 du 15 mai 1981 |  |  |  |
-| › Nom de l’imposition : | 9 | 9 | 9 |
-| › Majoration de 10% du montant maximum du droit fixe de la taxe pour frais de chambres de métiers |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds national de promotion du commerce et de l’artisanat |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1601 A du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 326 | 326 | 326 |
-| › Contribution annuelle des distributeurs d’énergie électrique en basse tension |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds d’amortissement des charges d’électrification |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 108 de la LFR du 31 décembre 1936 |  |  |  |
-| › Nom de l’imposition : | 13 | 13 | 13 |
-| › Taxe pour le développement des industries de l’ameublement et du bois |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Comité de développement des industries françaises de l’ameublement (CODIFA); Centre technique du bois et de l’ameublement; Centre technique de la mécanique |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 71 A de la LFR pour 2003; art 44 de la LFI pour 2005; art 109 de la LFI pour 2007 |  |  |  |
-| › Nom de l’imposition : | 9 | 9 | 9 |
-| › Taxe pour le développement des industries du cuir, de la maroquinerie, de la ganterie et de la chaussure |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Comité interprofessionnel de développement des industries du cuir, de la maroquinerie et de la chaussure et Centre technique Cuir Chaussure Maroquinerie |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 71 B de la LFR pour 2003 et art 44 de la LFI pour 2005 |  |  |  |
-| › Nom de l’imposition : | 8 | 11 | 13 |
-| › Taxe pour le développement des industies de l’horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Comité professionnel de développement de l’horlogerie, de la bijouterie, de la joaillerie et de l’orfèvrerie (CPDHBJO) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 71 C de la LFR pour 2003; art 44 de la LFI pour 2005; art 110 de la LFI pour 2007 |  |  |  |
-| › Nom de l’imposition : | 10 | 10 | 10 |
-| › Taxe pour le développement des industries de l’habillement |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Comité de développement et de promotion de l’habillement |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 71 D de la LFR pour 2003 et art 44 de la LFI pour 2005 |  |  |  |
-| › Nom de l’imposition : | 57 | 65 | 71 |
-| › Taxe pour le développement des industries de la mécanique et de la construction métallique, des matériels et consommables de soudage et produits du décolletage et des matériels aérauliques et thermiques |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centres techniques industriels de la mécanique |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 71 E de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 modifié par l’article 43 du présent PLF |  |  |  |
-| › Nom de l’imposition : | 17 | 18 | 17 |
-| › Taxe pour le développement des industries des matériaux de construction regroupant les industries du béton, de la terre cuite et des roches ornementales et de construction |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centre d’étude et de recherche de l’industrie du béton; Centre technique des matériaux naturels de construction |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 71 F de la LFR pour 2003 et art 111 de la LFI pour 2007 |  |  |  |
-| › Nom de l’imposition : | 3 | 3 | 3 |
-| › Taxe pour le développement de l’industrie de la conservation des produits agricoles |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centre technique de la conservation des produits agricoles |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 72 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
-| › Nom de l’imposition : | 1 | 1 | 1 |
-| ›› Taxe pour le comité professionnel des stocks stratégiques pétroliers |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Comité professionnel des stocks stratégiques pétroliers |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Loi 92-1443 du 31 décembre 1992 |  |  |  |
-| › Nom de l’imposition : | 0 | 825 | 0 |
-| ›› Contribution sociale sur les bénéfices |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale pour la recherche |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 45 de la LFI pour 2007; suppression de l’affectation de la taxe proposée par le présent PLF avec nouvelle affectation à la sécurité sociale (art. 26 du présent PLF) |  |  |  |
-| › Nom de l’imposition : | 0 | 130 | 0 |
-| ›› Contribution sociale sur les bénéfices |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › OSEO |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 45 de la LFI pour 2007; suppression de l’affectation de la taxe proposée par le présent PLF avec nouvelle affectation à la sécurité sociale (art. 26 du présent PLF) |  |  |  |
-| › Nom de l’imposition : | 0 | 89,1 | 88,2 |
-| › Taxe additionnelle à la taxe sur les installations nucléaires de base - Recherche |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale pour la gestion des déchets radioactifs (ANDRA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
-| › Nom de l’imposition : | 0 | 22 | 22 |
-| › Taxe additionnelle à la taxe sur les installations nucléaires de base - Accompagnement |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Groupements d’intérêt public "Objectif Meuse" et "Haute-Marne" |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
-| › Nom de l’imposition : | 0 | 18 | 18 |
-| › Taxe additionnelle à la taxe sur les installations nucléaires de base - Diffusion technologique |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Groupements d’intérêt public "Objectif Meuse" et "Haute-Marne" |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
-| › Nom de l’imposition : | 36 | 36 | 35 |
-| › Impôt sur les spectacles, jeux et divertissements |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1559 à 1566 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 19 | 20 | 20 |
-| › Surtaxe sur les eaux minérales |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art . 1582 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 2 | 2 | 2 |
-| › Droit annuel de francisation et de navigation en Corse |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Collectivité territoriale de Corse |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 222 à 226 et 238 à 240 du Code des douanes |  |  |  |
-| › Nom de l’imposition : | 39 | 42 | 45 |
-| › Droit de consommation sur les tabacs en Corse |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Corse |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 268 bis du Code des douanes et Art. 575 E bis du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 839 | 867 | 895 |
-| › Droit d’octroi de mer et droit d’octroi de mer régional |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Collectivités territoriales des DOM |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Loi du 2 juillet 2004 n°2004-639 |  |  |  |
-| › Nom de l’imposition : | 502 | 511 | 519 |
-| › Taxe spéciale sur les carburants |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 266 quater du code des douanes |  |  |  |
-| › Nom de l’imposition : | 2 | 2 | 2 |
-| › Taxe due par les entreprises de transport public aérien et maritime sur les passagers embarqués |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 285 ter du code des douanes |  |  |  |
-| › Nom de l’imposition : | 285 | 294 | 306 |
-| › Droit départemental d’enregistrement sur les mutations à titre onéreux d’immeubles |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1594 A du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 7157 | 7371 | 7666 |
-| › Taxe de publicité foncière sur les mutations à titres onéreux |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1594 A du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 2294 | 2363 | 2457 |
-| › Taxe communale additionnelle à certains droits d’enregistrement |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1584 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 115 | 118 | 123 |
-| › Taxe départementale additionnelle à certains droits d’enregistrement |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1595 du code général des impôts |  |  |  |
-| Nom de l’imposition : | nd | nd | nd |
-| › Redevance proportionnelle sur l’énergie hydraulique |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes et départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Loi du 16 octobre 1919 |  |  |  |
-| › Nom de l’imposition : | 26 | 26 | 26 |
-| › Taxe due par les entreprises de transport public aérien et maritime |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Corse |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art.1599 vicies du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 7 | 6 | 6 |
-| › Taxe sur les permis de conduire |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Régions |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1599 terdecies du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 1852 | 1840 | 1907 |
-| › Taxe sur les certificats d’immatriculation des véhicules (cartes grises) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Régions |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1599 quindecies du code général des impôts |  |  |  |
-| Nom de l’imposition : | nd | nd | nd |
-| › Taxe additionnelle sur les certificats d’immatriculation perçue au profit des communes de Saint-Martin et Saint-Barthélémy |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes de Saint-Martin et de Saint Barthélémy |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1585 I du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 162 | 173 | 181 |
-| › Taxe de séjour, taxe de séjour forfaitaire |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L2333-26 à L2333-46 du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 4 | 4 | 4 |
-| › Taxe additionnelle départementale à la taxe de séjour |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L3333-1 du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 16 | 16 | 16 |
-| › Taxe communale sur les affiches réclames et enseignes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L2333-6 à L2333-16 du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 0 | 0 | 0 |
-| ›› Taxe sur les véhicules publicitaires |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L2333-17 à L2333-20 du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 26 | 26 | 26 |
-| › Taxe sur les emplacements publicitaires fixes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L2333-21 à L2333-25 du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 43 | 43 | 43 |
-| › Taxe sur les remontées mécaniques |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L2333-49 à L2333-53, L3333-4 à L3333-7 du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 1509 | 1538 | 1567 |
-| › Taxe locale sur l’électricité |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L2333-2 et suivants du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 4601 | 4808 | 5096 |
-| › Taxes d’enlèvement des ordures ménagères |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1520 à 1526 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 69 | 69 | 69 |
-| › Taxe de balayage |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1528 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 25,6 | 24 | 23 |
-| › Redevances communale et départementale des mines |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1519 et 1587 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 171 | 182 | 190 |
-| › Imposition forfaitaire annuelle sur les pylônes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1519 A du code général des impôts |  |  |  |
-| Nom de l’imposition : | nd | nd | nd |
-| › Taxe d’usage des abattoirs publics |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Collectivité territoriale propriétaire de l’abattoir |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L. 2333-1 du code général des collectivités territoriales |  |  |  |
-| Nom de l’imposition : | nd | nd | nd |
-| › Taxes de trottoir et de pavage |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L. 2333-58 à L. 2333-63 du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 333 | 350 | 367 |
-| › Prélèvement progressif sur le produit des jeux dans les casinos au profit des communes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L2333-54 à L. 2333-57 du code général des collectivités territoriales |  |  |  |
-| Nom de l’imposition : | nd | nd | nd |
-| › Taxe sur les activités commerciales non salariées à durée saisonnière |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art.L 2333-88 à L 2333-91 du code général des collectivités territoriales |  |  |  |
-| › Nom de l’imposition : | 1 | 1 | 1 |
-| ›› Droit départemental de passage sur les ouvrages d’art reliant le continent aux îles maritimes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Départements |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L.173-3 du Code de la voirie routière; Art. L.321-11 du Code de l’environnement |  |  |  |
-| › Nom de l’imposition : | 0 | nd | nd |
-| ›› Taxe sur la cession de terrains devenus constructibles |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1529 du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 0 | 0 | nd |
-| ›› Taxes sur les friches commerciales |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1530 du code général des impôts (à compter de 2008) |  |  |  |
-| Nom de l’imposition : | nd | nd | nd |
-| › Taxe sur les éoliennes maritimes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Communes (par l’intermédiaire du Fonds national de compensation de l’énergie éolienne en mer) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1519 B et C du code général des impôts |  |  |  |
-| Nom de l’imposition : | nd | nd | nd |
-| › Taxe sur les déchets réceptionnés dans une installation de stockage ou un incinérateur de déchets ménagers |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
+| Nom de l’imposition : Contributions additionnelles aux primes ou cotisations afférentes à certaines conventions d’assurance Organismes bénéficiaires : ♦ Fonds national de garantie des calamités agricoles; Fonds de garantie des calamités agricoles dans les départements d’outre-mer Textes législatifs : ♦ Art 1635 bis A et 1635 bis AA du Code général des impôts; Art L361-5 et L362-1 du Code rural | 91 | 91 | 91 |
+| Nom de l’imposition : Taxes de protection des obtentions végétales Organismes bénéficiaires : ♦ Institut national de recherche agronomique (INRA) Textes législatifs : ♦ Loi 70-489 du 11/06/70 (arrêté du 19 décembre 1986) | 0,37 | 0,37 | 0,37 |
+| Nom de l’imposition : Taxe d’abattage Organismes bénéficiaires : ♦ Office national interprofessionnel de l’élevage et de ses productions (ONIEP) Textes législatifs : ♦ Art. 1609 sepvicies du code général des impôts | 81 | 90 | 91 |
+| Nom de l’imposition : Taxe sur les céréales Organismes bénéficiaires : ♦ Office national interprofessionnel des grandes cultures (ONIGC) Textes législatifs : ♦ Art 1619 du Code général des impôts | 20 | 19 | 19 |
+| Nom de l’imposition : Taxe au profit de l’Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) Organismes bénéficiaires : ♦ Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) Textes législatifs : ♦ Art. 75 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 | 4 | 4 | 5 |
+| Nom de l’imposition : Taxe affectée au Centre technique interprofessionnel des fruits et légumes Organismes bénéficiaires : ♦ Centre technique interprofessionnel des fruits et légumes Textes législatifs : ♦ Art 73 de la LFR pour 2003 | 13 | 16 | 16 |
+| Nom de l’imposition : Taxe au profit de l’Office national d’intervention chargé du lait et des produits laitiers Organismes bénéficiaires : ♦ Office national interprofessionnel de l’élevage et de ses productions (ONIEP) Textes législatifs : ♦ Article 25 de la loi n°2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 | 18 | 12 | 5 |
+| Nom de l’imposition : Taxe perçue lors de la mise sur le marché de médicaments vétérinaires, ainsi qu’une taxe annuelle pour certaines autorisations ou enregistrements Organismes bénéficiaires : ♦ Agence française de sécurité sanitaire des aliments (AFSSA) Textes législatifs : ♦ Art L5141-8 du Code de la santé publique | 5,41 | 5,52 | 5,52 |
+| Nom de l’imposition : Taxe pour l’évaluation et le contrôle de la mise sur le marché des produits phytopharmaceutiques Organismes bénéficiaires : ♦ Agence française de sécurité sanitaire des aliments (AFSSA) Textes législatifs : ♦ Art 130 de la LFI pour 2007 | 0 | 6,41 | 6,41 |
+| Nom de l’imposition : Redevances perçues à l’occasion des procédures et formalités en matière de propriété industrielle ainsi que de registre du commerce et des sociétés, établies par divers textes Organismes bénéficiaires : ♦ Institut national de la propriété industrielle (INPI) Textes législatifs : ♦ Articles L611-1 à L615-22 et L4111-1 à L4111-5 du Code de la propriété intellectuelle; Décret n°81-599 du 15 mai 1981 | 156 | 159 | 160 |
+| Nom de l’imposition : Majoration de 10% du montant maximum du droit fixe de la taxe pour frais de chambres de métiers Organismes bénéficiaires : ♦ Fonds national de promotion du commerce et de l’artisanat Textes législatifs : ♦ Art. 1601 A du Code général des impôts | 9 | 9 | 9 |
+| Nom de l’imposition : Contribution annuelle des distributeurs d’énergie électrique en basse tension Organismes bénéficiaires : ♦ Fonds d’amortissement des charges d’électrification Textes législatifs : ♦ Art. 108 de la LFR du 31 décembre 1936 | 326 | 326 | 326 |
+| Nom de l’imposition : Taxe pour le développement des industries de l’ameublement et du bois Organismes bénéficiaires : ♦ Comité de développement des industries françaises de l’ameublement (CODIFA); Centre technique du bois et de l’ameublement; Centre technique de la mécanique Textes législatifs : ♦ Art 71 A de la LFR pour 2003; art 44 de la LFI pour 2005; art 109 de la LFI pour 2007 | 13 | 13 | 13 |
+| Nom de l’imposition : Taxe pour le développement des industries du cuir, de la maroquinerie, de la ganterie et de la chaussure Organismes bénéficiaires : ♦ Comité interprofessionnel de développement des industries du cuir, de la maroquinerie et de la chaussure et Centre technique Cuir Chaussure Maroquinerie Textes législatifs : ♦ Art 71 B de la LFR pour 2003 et art 44 de la LFI pour 2005 | 9 | 9 | 9 |
+| Nom de l’imposition : Taxe pour le développement des industies de l’horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table Organismes bénéficiaires : ♦ Comité professionnel de développement de l’horlogerie, de la bijouterie, de la joaillerie et de l’orfèvrerie (CPDHBJO) Textes législatifs : ♦ Art 71 C de la LFR pour 2003; art 44 de la LFI pour 2005; art 110 de la LFI pour 2007 | 8 | 11 | 13 |
+| Nom de l’imposition : Taxe pour le développement des industries de l’habillement Organismes bénéficiaires : ♦ Comité de développement et de promotion de l’habillement Textes législatifs : ♦ Art 71 D de la LFR pour 2003 et art 44 de la LFI pour 2005 | 10 | 10 | 10 |
+| Nom de l’imposition : Taxe pour le développement des industries de la mécanique et de la construction métallique, des matériels et consommables de soudage et produits du décolletage et des matériels aérauliques et thermiques Organismes bénéficiaires : ♦ Centres techniques industriels de la mécanique Textes législatifs : ♦ Art. 71 E de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 modifié par l’article 43 du présent PLF | 57 | 65 | 71 |
+| Nom de l’imposition : Taxe pour le développement des industries des matériaux de construction regroupant les industries du béton, de la terre cuite et des roches ornementales et de construction Organismes bénéficiaires : ♦ Centre d’étude et de recherche de l’industrie du béton; Centre technique des matériaux naturels de construction Textes législatifs : ♦ Art 71 F de la LFR pour 2003 et art 111 de la LFI pour 2007 | 17 | 18 | 17 |
+| Nom de l’imposition : Taxe pour le développement de l’industrie de la conservation des produits agricoles Organismes bénéficiaires : ♦ Centre technique de la conservation des produits agricoles Textes législatifs : ♦ Art. 72 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 | 3 | 3 | 3 |
+| Nom de l’imposition : Taxe pour le comité professionnel des stocks stratégiques pétroliers Organismes bénéficiaires : ♦ Comité professionnel des stocks stratégiques pétroliers Textes législatifs : ♦ Loi 92-1443 du 31 décembre 1992 | 1 | 1 | 1 |
+| Nom de l’imposition : Contribution sociale sur les bénéfices Organismes bénéficiaires : ♦ Agence nationale pour la recherche Textes législatifs : ♦ Art 45 de la LFI pour 2007; suppression de l’affectation de la taxe proposée par le présent PLF avec nouvelle affectation à la sécurité sociale (art. 26 du présent PLF) | 0 | 825 | 0 |
+| Nom de l’imposition : Contribution sociale sur les bénéfices Organismes bénéficiaires : ♦ OSEO Textes législatifs : ♦ Art 45 de la LFI pour 2007; suppression de l’affectation de la taxe proposée par le présent PLF avec nouvelle affectation à la sécurité sociale (art. 26 du présent PLF) | 0 | 130 | 0 |
+| Nom de l’imposition : Taxe additionnelle à la taxe sur les installations nucléaires de base - Recherche Organismes bénéficiaires : ♦ Agence nationale pour la gestion des déchets radioactifs (ANDRA) Textes législatifs : ♦ Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 | 0 | 89,1 | 88,2 |
+| Nom de l’imposition : Taxe additionnelle à la taxe sur les installations nucléaires de base - Accompagnement Organismes bénéficiaires : ♦ Groupements d’intérêt public "Objectif Meuse" et "Haute-Marne" Textes législatifs : ♦ Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 | 0 | 22 | 22 |
+| Nom de l’imposition : Taxe additionnelle à la taxe sur les installations nucléaires de base - Diffusion technologique Organismes bénéficiaires : ♦ Groupements d’intérêt public "Objectif Meuse" et "Haute-Marne" Textes législatifs : ♦ Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 | 0 | 18 | 18 |
+| Nom de l’imposition : Impôt sur les spectacles, jeux et divertissements Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art. 1559 à 1566 du code général des impôts | 36 | 36 | 35 |
+| Nom de l’imposition : Surtaxe sur les eaux minérales Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art . 1582 du code général des impôts | 19 | 20 | 20 |
+| Nom de l’imposition : Droit annuel de francisation et de navigation en Corse Organismes bénéficiaires : ♦ Collectivité territoriale de Corse Textes législatifs : ♦ Art. 222 à 226 et 238 à 240 du Code des douanes | 2 | 2 | 2 |
+| Nom de l’imposition : Droit de consommation sur les tabacs en Corse Organismes bénéficiaires : ♦ Corse Textes législatifs : ♦ Art. 268 bis du Code des douanes et Art. 575 E bis du Code général des impôts | 39 | 42 | 45 |
+| Nom de l’imposition : Droit d’octroi de mer et droit d’octroi de mer régional Organismes bénéficiaires : ♦ Collectivités territoriales des DOM Textes législatifs : ♦ Loi du 2 juillet 2004 n°2004-639 | 839 | 867 | 895 |
+| Nom de l’imposition : Taxe spéciale sur les carburants Organismes bénéficiaires : ♦ Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion Textes législatifs : ♦ Art. 266 quater du code des douanes | 502 | 511 | 519 |
+| Nom de l’imposition : Taxe due par les entreprises de transport public aérien et maritime sur les passagers embarqués Organismes bénéficiaires : ♦ Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion Textes législatifs : ♦ Art. 285 ter du code des douanes | 2 | 2 | 2 |
+| Nom de l’imposition : Droit départemental d’enregistrement sur les mutations à titre onéreux d’immeubles Organismes bénéficiaires : ♦ Départements Textes législatifs : ♦ Art 1594 A du code général des impôts | 285 | 294 | 306 |
+| Nom de l’imposition : Taxe de publicité foncière sur les mutations à titres onéreux Organismes bénéficiaires : ♦ Départements Textes législatifs : ♦ Art 1594 A du code général des impôts | 7157 | 7371 | 7666 |
+| Nom de l’imposition : Taxe communale additionnelle à certains droits d’enregistrement Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art. 1584 du code général des impôts | 2294 | 2363 | 2457 |
+| Nom de l’imposition : Taxe départementale additionnelle à certains droits d’enregistrement Organismes bénéficiaires : ♦ Départements Textes législatifs : ♦ Art. 1595 du code général des impôts | 115 | 118 | 123 |
+| Nom de l’imposition : Redevance proportionnelle sur l’énergie hydraulique Organismes bénéficiaires : ♦ Communes et départements Textes législatifs : ♦ Loi du 16 octobre 1919 | nd | nd | nd |
+| Nom de l’imposition : Taxe due par les entreprises de transport public aérien et maritime Organismes bénéficiaires : ♦ Corse Textes législatifs : ♦ Art.1599 vicies du code général des impôts | 26 | 26 | 26 |
+| Nom de l’imposition : Taxe sur les permis de conduire Organismes bénéficiaires : ♦ Régions Textes législatifs : ♦ Art. 1599 terdecies du code général des impôts | 7 | 6 | 6 |
+| Nom de l’imposition : Taxe sur les certificats d’immatriculation des véhicules (cartes grises) Organismes bénéficiaires : ♦ Régions Textes législatifs : ♦ Art. 1599 quindecies du code général des impôts | 1852 | 1840 | 1907 |
+| Nom de l’imposition : Taxe additionnelle sur les certificats d’immatriculation perçue au profit des communes de Saint-Martin et Saint-Barthélémy Organismes bénéficiaires : ♦ Communes de Saint-Martin et de Saint Barthélémy Textes législatifs : ♦ Art. 1585 I du Code général des impôts | nd | nd | nd |
+| Nom de l’imposition : Taxe de séjour, taxe de séjour forfaitaire Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre Textes législatifs : ♦ Art. L2333-26 à L2333-46 du code général des collectivités territoriales | 162 | 173 | 181 |
+| Nom de l’imposition : Taxe additionnelle départementale à la taxe de séjour Organismes bénéficiaires : ♦ Départements Textes législatifs : ♦ Art. L3333-1 du code général des collectivités territoriales | 4 | 4 | 4 |
+| Nom de l’imposition : Taxe communale sur les affiches réclames et enseignes Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art. L2333-6 à L2333-16 du code général des collectivités territoriales | 16 | 16 | 16 |
+| Nom de l’imposition : Taxe sur les véhicules publicitaires Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art. L2333-17 à L2333-20 du code général des collectivités territoriales | 0 | 0 | 0 |
+| Nom de l’imposition : Taxe sur les emplacements publicitaires fixes Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art. L2333-21 à L2333-25 du code général des collectivités territoriales | 26 | 26 | 26 |
+| Nom de l’imposition : Taxe sur les remontées mécaniques Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements Textes législatifs : ♦ Art. L2333-49 à L2333-53, L3333-4 à L3333-7 du code général des collectivités territoriales | 43 | 43 | 43 |
+| Nom de l’imposition : Taxe locale sur l’électricité Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements Textes législatifs : ♦ Art. L2333-2 et suivants du code général des collectivités territoriales | 1509 | 1538 | 1567 |
+| Nom de l’imposition : Taxes d’enlèvement des ordures ménagères Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre Textes législatifs : ♦ Art. 1520 à 1526 du code général des impôts | 4601 | 4808 | 5096 |
+| Nom de l’imposition : Taxe de balayage Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art. 1528 du code général des impôts | 69 | 69 | 69 |
+| Nom de l’imposition : Redevances communale et départementale des mines Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements Textes législatifs : ♦ Art. 1519 et 1587 du code général des impôts | 25,6 | 24 | 23 |
+| Nom de l’imposition : Imposition forfaitaire annuelle sur les pylônes Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art. 1519 A du code général des impôts | 171 | 182 | 190 |
+| Nom de l’imposition : Taxe d’usage des abattoirs publics Organismes bénéficiaires : ♦ Collectivité territoriale propriétaire de l’abattoir Textes législatifs : ♦ Art. L. 2333-1 du code général des collectivités territoriales | nd | nd | nd |
+| Nom de l’imposition : Taxes de trottoir et de pavage Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art. L. 2333-58 à L. 2333-63 du code général des collectivités territoriales | nd | nd | nd |
+| Nom de l’imposition : Prélèvement progressif sur le produit des jeux dans les casinos au profit des communes Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre Textes législatifs : ♦ Art. L2333-54 à L. 2333-57 du code général des collectivités territoriales | 333 | 350 | 367 |
+| Nom de l’imposition : Taxe sur les activités commerciales non salariées à durée saisonnière Organismes bénéficiaires : ♦ Communes Textes législatifs : ♦ Art.L 2333-88 à L 2333-91 du code général des collectivités territoriales | nd | nd | nd |
+| Nom de l’imposition : Droit départemental de passage sur les ouvrages d’art reliant le continent aux îles maritimes Organismes bénéficiaires : ♦ Départements Textes législatifs : ♦ Art. L.173-3 du Code de la voirie routière; Art. L.321-11 du Code de l’environnement | 1 | 1 | 1 |
+| Nom de l’imposition : Taxe sur la cession de terrains devenus constructibles Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre Textes législatifs : ♦ Art. 1529 du code général des impôts | 0 | nd | nd |
+| Nom de l’imposition : Taxes sur les friches commerciales Organismes bénéficiaires : ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre Textes législatifs : ♦ Art. 1530 du code général des impôts (à compter de 2008) | 0 | 0 | nd |
+| Nom de l’imposition : Taxe sur les éoliennes maritimes Organismes bénéficiaires : ♦ Communes (par l’intermédiaire du Fonds national de compensation de l’énergie éolienne en mer) Textes législatifs : ♦ Art. 1519 B et C du code général des impôts | nd | nd | nd |
+| Nom de l’imposition : Taxe sur les déchets réceptionnés dans une installation de stockage ou un incinérateur de déchets ménagers Organismes bénéficiaires : | nd | nd | nd |
 <!-- /tableau -->
 
 <!-- p. 143 -->
@@ -3809,41 +3149,12 @@ Taxe destinée à financer le développement des actions de formation profession
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 7,6 | 8,2 | 8,2 |
-| Cotisations (normale et supplémentaire) des entreprises cinématographiques |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centre national de la cinématographie (CNC) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 8 et 10 du Code de l’industrie cinématographique |  |  |  |
-| › Nom de l’imposition : | 4,8 | 3,6 | 3,8 |
-| › Taxe sur les spectacles perçue au profit de l’Association pour le soutien du théâtre privé |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Association pour le soutien du théâtre privé |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 76 et 77 LFR 2003; art. 60 LFR 2004; art 86 LFI 2006 |  |  |  |
-| › Nom de l’imposition : | 14,5 | 15,9 | 16,5 |
-| › Taxe sur les spectacles de variétés |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centre national de la chanson de variétés et du jazz |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 76 LFR 2003 |  |  |  |
-| › Nom de l’imposition : | 5,6 | 5 | 5 |
-| › Taxe sur l’édition des ouvrages de librairie |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centre national du livre |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1609 undecies à quindecies du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 15 | 30,2 | 30 |
-| › Taxe sur les appareils de reproduction ou d’impression |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centre national du livre |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1609 undecies à quindecies du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 66,7 | 65 | 65 |
-| › Redevance d’archéologie préventive |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds national pour l’archéologie préventive; Institut national de recherche en archéologie préventive (INRAP); Services locaux d’archéologie |  |  |  |
-| Textes législatifs : |  |  |  |
+| Nom de l’imposition : Cotisations (normale et supplémentaire) des entreprises cinématographiques Organismes bénéficiaires : ♦ Centre national de la cinématographie (CNC) Textes législatifs : ♦ Art. 8 et 10 du Code de l’industrie cinématographique | 7,6 | 8,2 | 8,2 |
+| Nom de l’imposition : Taxe sur les spectacles perçue au profit de l’Association pour le soutien du théâtre privé Organismes bénéficiaires : ♦ Association pour le soutien du théâtre privé Textes législatifs : ♦ Art. 76 et 77 LFR 2003; art. 60 LFR 2004; art 86 LFI 2006 | 4,8 | 3,6 | 3,8 |
+| Nom de l’imposition : Taxe sur les spectacles de variétés Organismes bénéficiaires : ♦ Centre national de la chanson de variétés et du jazz Textes législatifs : ♦ Art. 76 LFR 2003 | 14,5 | 15,9 | 16,5 |
+| Nom de l’imposition : Taxe sur l’édition des ouvrages de librairie Organismes bénéficiaires : ♦ Centre national du livre Textes législatifs : ♦ Art. 1609 undecies à quindecies du Code général des impôts | 5,6 | 5 | 5 |
+| Nom de l’imposition : Taxe sur les appareils de reproduction ou d’impression Organismes bénéficiaires : ♦ Centre national du livre Textes législatifs : ♦ Art. 1609 undecies à quindecies du Code général des impôts | 15 | 30,2 | 30 |
+| Nom de l’imposition : Redevance d’archéologie préventive Organismes bénéficiaires : ♦ Fonds national pour l’archéologie préventive; Institut national de recherche en archéologie préventive (INRAP); Services locaux d’archéologie Textes législatifs : | 66,7 | 65 | 65 |
 <!-- /tableau -->
 
 - Loi du 1er août 2003 et art. 17 de la loi du 9 août 2004
@@ -3873,90 +3184,20 @@ Taxe additionnelle aux droits d’enregistrement et à la taxe de publicité fon
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 1677 | 1729 | 1852 |
-| Redevances pour pollution de l’eau, modernisation des réseaux de collecte, pollutions diffuses, prélèvement sur la ressource en eau, stockage d’eau en période d’étiage, obstacle sur les cours d’eau et protection du milieu aquatique |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agences de l’eau |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L213-10 du Code de l’environnement |  |  |  |
-| › Nom de l’imposition : | 1 | 1 | 1 |
-| ›› Taxe sur les passagers maritimes embarqués à destination d’espaces naturels protégés |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Parc naturel de Port-Cros, Conservatoire de l’espace littoral et des rivages lacustres, Office national des forêts, Collectivités concernées par la taxe |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 285 quater du Code des douanes; décret n°96-25 du 1er janvier 1996 (modalités); décret n°96-555 du 21 janvier 1996 (liste des sites) |  |  |  |
-| › Nom de l’imposition : | 24,2 | 35 | 35 |
-| › Droit de francisation et de navigation |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Conservatoire de l’espace littoral et des rivages lacustres |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 224 du Code des douanes; reconduction de l’affectation proposée au présent PLF (article 25) |  |  |  |
-| Nom de l’imposition : | nd | nd | nd |
-| › Taxe sur les boues d’épuration urbaines ou industrielles |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds de garantie des risques liés à l’épandage des boues d’épuration urbaines ou industrielles |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 302 bis ZF du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 0,2 | 5,8 | 5,4 |
-| › Redevances biocides |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence française de sécurité sanitaire de l’environnement et du travail (AFSSET) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L522.8 du Code de l’environnement |  |  |  |
-| › Nom de l’imposition : | 6 | 19 | 0 |
-| › Taxe sur les voitures particulières les plus polluantes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1635 bis O du Code général des impôts; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
-| › Nom de l’imposition : | 187 | 193 | 0 |
-| › Taxe intérieure sur les consommations de gaz naturel |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 58 de la LFI 2006; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
-| › Nom de l’imposition : | 0 | 2,5 | 0 |
-| ›› Taxe intérieure de consommation sur les houilles, lignites et cokes |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 266 quinquies B du code des douanes; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
-| › Nom de l’imposition : | 0 | 25 | 242 |
-| › Taxe générale sur les activités polluantes (TGAP) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 266 sexies du Code des douanes; article 20 du présent PLF |  |  |  |
-| › Nom de l’imposition : | 32,3 | 10 | 0 |
-| › Taxe piscicole |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Office national de l’eau et des milieux aquatiques (ONEMA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 141 du Code rural; loi 2006-1772 du 30 décembre 2006 sur l’eau et les milieux aquatiques - suppression à/c de 2008 |  |  |  |
-| › Nom de l’imposition : | 72,2 | 73 | 74,7 |
-| › Redevances cynégétiques |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Office national de la chasse et de la faune sauvage (ONCFS) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L423-12 du Code de l’environnement |  |  |  |
-| › Nom de l’imposition : | 25 | 50 | 50 |
-| › Prélèvement sur le produit des primes ou cotisations additionnelles relatives à la grarantie contre le risque de catastrophes naturelles |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds de prévention des risques naturels majeurs (FPRNM) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 1635 bis AD du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 4 | 10 | 0 |
-| › Taxe sur les installations nucléaires de base |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Institut de radioprotection et de sûreté nucléaire (IRSN) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 42 LFI 2007; rebudgétisation effective au présent PLF |  |  |  |
-| › Nom de l’imposition : | 0 | 23 | 83 |
-| › Prélèvement de solidarité sur l’eau |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agences de l’eau; Office national de l’eau et des milieux aquatiques (ONEMA) |  |  |  |
-| Textes législatifs : |  |  |  |
-| loi 2006-1772 du 30 décembre 2006 sur l’eau et les milieux aquatiques |  |  |  |
+| Nom de l’imposition : Redevances pour pollution de l’eau, modernisation des réseaux de collecte, pollutions diffuses, prélèvement sur la ressource en eau, stockage d’eau en période d’étiage, obstacle sur les cours d’eau et protection du milieu aquatique Organismes bénéficiaires : ♦ Agences de l’eau Textes législatifs : ♦ Art L213-10 du Code de l’environnement | 1677 | 1729 | 1852 |
+| Nom de l’imposition : Taxe sur les passagers maritimes embarqués à destination d’espaces naturels protégés Organismes bénéficiaires : ♦ Parc naturel de Port-Cros, Conservatoire de l’espace littoral et des rivages lacustres, Office national des forêts, Collectivités concernées par la taxe Textes législatifs : ♦ Art 285 quater du Code des douanes; décret n°96-25 du 1er janvier 1996 (modalités); décret n°96-555 du 21 janvier 1996 (liste des sites) | 1 | 1 | 1 |
+| Nom de l’imposition : Droit de francisation et de navigation Organismes bénéficiaires : ♦ Conservatoire de l’espace littoral et des rivages lacustres Textes législatifs : ♦ Art 224 du Code des douanes; reconduction de l’affectation proposée au présent PLF (article 25) | 24,2 | 35 | 35 |
+| Nom de l’imposition : Taxe sur les boues d’épuration urbaines ou industrielles Organismes bénéficiaires : ♦ Fonds de garantie des risques liés à l’épandage des boues d’épuration urbaines ou industrielles Textes législatifs : ♦ Art 302 bis ZF du Code général des impôts | nd | nd | nd |
+| Nom de l’imposition : Redevances biocides Organismes bénéficiaires : ♦ Agence française de sécurité sanitaire de l’environnement et du travail (AFSSET) Textes législatifs : ♦ Art L522.8 du Code de l’environnement | 0,2 | 5,8 | 5,4 |
+| Nom de l’imposition : Taxe sur les voitures particulières les plus polluantes Organismes bénéficiaires : ♦ Agence de l’environnement et de la maîtrise de l’énergie (ADEME) Textes législatifs : ♦ Art 1635 bis O du Code général des impôts; rebudgétisation proposée au présent PLF (article 20) | 6 | 19 | 0 |
+| Nom de l’imposition : Taxe intérieure sur les consommations de gaz naturel Organismes bénéficiaires : ♦ Agence de l’environnement et de la maîtrise de l’énergie (ADEME) Textes législatifs : ♦ Art 58 de la LFI 2006; rebudgétisation proposée au présent PLF (article 20) | 187 | 193 | 0 |
+| Nom de l’imposition : Taxe intérieure de consommation sur les houilles, lignites et cokes Organismes bénéficiaires : ♦ Agence de l’environnement et de la maîtrise de l’énergie (ADEME) Textes législatifs : ♦ Art 266 quinquies B du code des douanes; rebudgétisation proposée au présent PLF (article 20) | 0 | 2,5 | 0 |
+| Nom de l’imposition : Taxe générale sur les activités polluantes (TGAP) Organismes bénéficiaires : ♦ Agence de l’environnement et de la maîtrise de l’énergie (ADEME) Textes législatifs : ♦ Art 266 sexies du Code des douanes; article 20 du présent PLF | 0 | 25 | 242 |
+| Nom de l’imposition : Taxe piscicole Organismes bénéficiaires : ♦ Office national de l’eau et des milieux aquatiques (ONEMA) Textes législatifs : ♦ Art 141 du Code rural; loi 2006-1772 du 30 décembre 2006 sur l’eau et les milieux aquatiques - suppression à/c de 2008 | 32,3 | 10 | 0 |
+| Nom de l’imposition : Redevances cynégétiques Organismes bénéficiaires : ♦ Office national de la chasse et de la faune sauvage (ONCFS) Textes législatifs : ♦ Art L423-12 du Code de l’environnement | 72,2 | 73 | 74,7 |
+| Nom de l’imposition : Prélèvement sur le produit des primes ou cotisations additionnelles relatives à la grarantie contre le risque de catastrophes naturelles Organismes bénéficiaires : ♦ Fonds de prévention des risques naturels majeurs (FPRNM) Textes législatifs : ♦ Art 1635 bis AD du Code général des impôts | 25 | 50 | 50 |
+| Nom de l’imposition : Taxe sur les installations nucléaires de base Organismes bénéficiaires : ♦ Institut de radioprotection et de sûreté nucléaire (IRSN) Textes législatifs : ♦ Art 42 LFI 2007; rebudgétisation effective au présent PLF | 4 | 10 | 0 |
+| Nom de l’imposition : Prélèvement de solidarité sur l’eau Organismes bénéficiaires : ♦ Agences de l’eau; Office national de l’eau et des milieux aquatiques (ONEMA) Textes législatifs : ♦ loi 2006-1772 du 30 décembre 2006 sur l’eau et les milieux aquatiques | 0 | 23 | 83 |
 <!-- /tableau -->
 
 <!-- p. 150 -->
@@ -3968,75 +3209,18 @@ Taxe additionnelle aux droits d’enregistrement et à la taxe de publicité fon
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
-| Nom de l’imposition : | 6 | 6 | 7 |
-| Redevance due par les employeurs de main-d’oeuvre étrangère permanente et saisonnière |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L.341-2, L.341-9, R.341-25 et R.341-7 du Code du travail |  |  |  |
-| › Nom de l’imposition : | 10 | 24 | 22 |
-| › Taxe applicable lors du renouvellement des autorisations de travail aux travailleurs étrangers |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1635 bis du code général des impôts |  |  |  |
-| › Nom de l’imposition : | 4 | 3 | 3 |
-| › Redevance perçue à l’occasion de l’introduction des familles étrangères en France |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L341-9 du code du travail |  |  |  |
-| › Nom de l’imposition : | 2 | 3 | 3 |
-| › Contribution spéciale versée par les employeurs de main-d’oeuvre en situation irrégulière |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L.341-7, R.341-33 à R.341-35 du Code du travail |  |  |  |
-| › Nom de l’imposition : | 20 | 22 | 22 |
-| › Taxe perçue à l’occasion de la délivrance du premier titre de séjour |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1635-0 bis du CGI |  |  |  |
-| › Nom de l’imposition : | 9 | 11 | 15 |
-| › Taxe applicable aux demandes de validation d’une attestation d’accueil |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 1635 bis-0 A du code général des impôts; revalorisation de la taxe proposée au présent PLF (article 51) |  |  |  |
-| › Nom de l’imposition : | 6,8 | 7 | 7 |
-| › Taxes sur les primes d’assurance |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Fonds de garantie des assurances obligatoires de dommages (FGAO) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. L.421-1 à 421-7 du Code des assurances |  |  |  |
-| › Nom de l’imposition : | 24,5 | 27,4 | 28,5 |
-| › Contribution pour frais de contrôle |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Autorité de contrôle des assurances et des mutuelles (ACAM, ex-CCAMIP) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L 310-12-4 du code des assurances |  |  |  |
-| › Nom de l’imposition : | 56,7 | 53,1 | 57,5 |
-| › Droits et contributions pour frais de contrôle |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Autorité des marchés financiers (AMF) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art L621-5-3 et D621-27 et suiv. du Code monétaire et financier |  |  |  |
-| › Nom de l’imposition : | 0 | 45 | 47 |
-| › Droits de timbre sur les passeports sécurisés |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Agence nationale des titres sécurisés (ANTS) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art. 46 de la LFI pour 2007; augmentation de l’affectation proposée au présent PLF (article 21) |  |  |  |
-| › Nom de l’imposition : | 38 | 40 | 40 |
-| › Contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
-| › Centre national de développement du sport (CNDS) |  |  |  |
-| Textes législatifs : |  |  |  |
-| › Art 302 bis ZE du Code général des impôts |  |  |  |
-| › Nom de l’imposition : | 0 | nd | nd |
-| ›› Contribution perçue au profit de l’Institut national de prévention et d’éducation pour la santé (INPES) |  |  |  |
-| Organismes bénéficiaires : |  |  |  |
+| Nom de l’imposition : Redevance due par les employeurs de main-d’oeuvre étrangère permanente et saisonnière Organismes bénéficiaires : ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) Textes législatifs : ♦ Art. L.341-2, L.341-9, R.341-25 et R.341-7 du Code du travail | 6 | 6 | 7 |
+| Nom de l’imposition : Taxe applicable lors du renouvellement des autorisations de travail aux travailleurs étrangers Organismes bénéficiaires : ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) Textes législatifs : ♦ Art. 1635 bis du code général des impôts | 10 | 24 | 22 |
+| Nom de l’imposition : Redevance perçue à l’occasion de l’introduction des familles étrangères en France Organismes bénéficiaires : ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) Textes législatifs : ♦ Art. L341-9 du code du travail | 4 | 3 | 3 |
+| Nom de l’imposition : Contribution spéciale versée par les employeurs de main-d’oeuvre en situation irrégulière Organismes bénéficiaires : ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) Textes législatifs : ♦ Art. L.341-7, R.341-33 à R.341-35 du Code du travail | 2 | 3 | 3 |
+| Nom de l’imposition : Taxe perçue à l’occasion de la délivrance du premier titre de séjour Organismes bénéficiaires : ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) Textes législatifs : ♦ Art. 1635-0 bis du CGI | 20 | 22 | 22 |
+| Nom de l’imposition : Taxe applicable aux demandes de validation d’une attestation d’accueil Organismes bénéficiaires : ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) Textes législatifs : ♦ Art. 1635 bis-0 A du code général des impôts; revalorisation de la taxe proposée au présent PLF (article 51) | 9 | 11 | 15 |
+| Nom de l’imposition : Taxes sur les primes d’assurance Organismes bénéficiaires : ♦ Fonds de garantie des assurances obligatoires de dommages (FGAO) Textes législatifs : ♦ Art. L.421-1 à 421-7 du Code des assurances | 6,8 | 7 | 7 |
+| Nom de l’imposition : Contribution pour frais de contrôle Organismes bénéficiaires : ♦ Autorité de contrôle des assurances et des mutuelles (ACAM, ex-CCAMIP) Textes législatifs : ♦ Art L 310-12-4 du code des assurances | 24,5 | 27,4 | 28,5 |
+| Nom de l’imposition : Droits et contributions pour frais de contrôle Organismes bénéficiaires : ♦ Autorité des marchés financiers (AMF) Textes législatifs : ♦ Art L621-5-3 et D621-27 et suiv. du Code monétaire et financier | 56,7 | 53,1 | 57,5 |
+| Nom de l’imposition : Droits de timbre sur les passeports sécurisés Organismes bénéficiaires : ♦ Agence nationale des titres sécurisés (ANTS) Textes législatifs : ♦ Art. 46 de la LFI pour 2007; augmentation de l’affectation proposée au présent PLF (article 21) | 0 | 45 | 47 |
+| Nom de l’imposition : Contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives Organismes bénéficiaires : ♦ Centre national de développement du sport (CNDS) Textes législatifs : ♦ Art 302 bis ZE du Code général des impôts | 38 | 40 | 40 |
+| Nom de l’imposition : Contribution perçue au profit de l’Institut national de prévention et d’éducation pour la santé (INPES) Organismes bénéficiaires : | 0 | nd | nd |
 <!-- /tableau -->
 
 <!-- p. 152 -->

@@ -497,3 +497,31 @@ p050-t212	40:1	149075000	1000
 p050-t212	40:2	157000000	1000	
 p050-t212	40:3	157000000	1000	
 p050-t212	40:8	157000000	1000	
+p117-t198	*			grandeur:recette-nette
+p117-t198	*:1			etape:execution exercice:2008
+p117-t198	*:2			edition:2010 exercice:2009 publication:plf statut:prevision
+p117-t198	*:3			edition:2010 exercice:2010 publication:plf statut:prevision
+p117-t198	18:*			impot:cotisation-de-securite-sociale-sur-les-alcools
+p117-t198	19:*			impot:taxe-sur-les-premix
+p117-t198	45:*			impot:droit-sur-les-vins
+p117-t198	47:*			impot:droit-sur-les-produits-intermediaires
+p117-t198	48:*			impot:droit-de-consommation-sur-les-alcools
+p117-t198	49:*			impot:droit-sur-les-bieres-et-boissons-non-alcoolisees
+p117-t198	2:1	114000000	1000000	impot:droit-sur-les-vins
+p117-t198	3:1	107000000	1000000	impot:droit-sur-les-produits-intermediaires
+p117-t198	4:1	2005000000	1000000	impot:droit-de-consommation-sur-les-alcools
+p117-t198	5:1	375000000	1000000	impot:droit-sur-les-bieres-et-boissons-non-alcoolisees
+p117-t198	18:1	416000000	1000000	
+p117-t198	18:2	507000000	1000000	
+p117-t198	18:3	502000000	1000000	
+p117-t198	19:1	0	1000000	
+p117-t198	19:2	0	1000000	
+p117-t198	19:3	0	1000000	
+p117-t198	45:2	114000000	1000000	
+p117-t198	45:3	116000000	1000000	
+p117-t198	47:2	102000000	1000000	
+p117-t198	47:3	101000000	1000000	
+p117-t198	48:2	2045000000	1000000	
+p117-t198	48:3	2081000000	1000000	
+p117-t198	49:2	383000000	1000000	
+p117-t198	49:3	395000000	1000000	

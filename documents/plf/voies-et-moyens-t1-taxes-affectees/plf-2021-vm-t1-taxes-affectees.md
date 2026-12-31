@@ -18,7 +18,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: taxes affectées
+    tableau: p001-t001
+    imprime: "Exécution 2020"
+    correct: "Prévision 2020"
+    motif: "le PLF 2021 ne peut pas connaître l'exécution 2020 ; les mêmes taxes affectées s'y lisent « Prévision 2020 » dans le tome I en PDF (plf-2021-vm-t1)"
+  - feuille: taxes affectées
+    tableau: p001-t001
+    imprime: "Exécution 2021"
+    correct: "Prévision 2021"
+    motif: "le PLF 2021 ne peut pas connaître l'exécution 2021 ; les mêmes taxes affectées s'y lisent « Prévision 2021 » dans le tome I en PDF (plf-2021-vm-t1)"
 ---
 
 <!-- tableau id=p001-t001 feuille="taxes affectées" plage=A1:U288 -->

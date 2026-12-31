@@ -2256,9 +2256,8 @@ La branche maladie connaitrait une baisse de ses recettes en 2026 (-5,1%), due e
 <!-- tableau id=p063-t082 pages=63 -->
 - **Titre** : Tableau 2 ● Contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (en millions d’euros)
 
-|  |  |  |  |  |  |  |  |  |
+|  | 2024 | % | 2025 | % | 2026 (p) | % | 2027 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2024 % |  | 2025 % |  | 2026 (p) % |  | 2027 (p) % |  |
 | Contributions sociales et recettes fiscales brutes - Tous affectataires (hors UCN) | 115 678 | 3,2 | 118 603 | 2,5 | 114 201 | -3,7 | 114 584 | 0,3 |
 | TVA nette | 49 435 | 2,1 | 49 588 | 0,3 | 44 958 | -9,3 | 45 910 | 2,1 |
 | Taxe sur les salaires | 17 445 | 3,6 | 17 772 | 1,9 | 18 171 | 2,2 | 18 502 | 1,8 |
@@ -2280,7 +2279,8 @@ La branche maladie connaitrait une baisse de ses recettes en 2026 (-5,1%), due e
 | Contribution des OC au financement forfaitaire des médecins traitants | 385 | 14,4 | 395 | 2,7 | 1 485 | \++ | 434 | -- |
 | Droits de plaidoirie | 115 | 1,8 | 118 | 2,7 | 129 | 8,6 | 142 | 10,6 |
 | Autres contributions, impôts et taxes | 131 | 18,7 | 129 | -1,9 | 124 | -3,7 | 124 | 0,2 |
-| S DSSSDEPF6A |  |  |  |  |  |  |  |  |
+
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 Encadré 2 ● Les taxes sur le tabac Le rendement des droits de consommation sur le tabac (DCT) s’est établi à 12,6 Md€ en 2025 (- 0,1 Md€ par rapport à 2024, montant net de Frais d’Assiette et de Recouvrement) ; s’y ajoutent 0,3 Md€ de droits de licence acquittés par les buralistes. Après deux années 2020 et 2021 de rendements fiscaux de 14 Md€ en moyenne sur les seuls droits à la consommation et une année 2022 sans réforme, la loi de financement de la sécurité sociale pour 2023 a porté plusieurs réformes significatives visant la fiscalité du tabac dans le contexte de forte inflation (+5,3% en 2022 et +4,8% en 2023) :
