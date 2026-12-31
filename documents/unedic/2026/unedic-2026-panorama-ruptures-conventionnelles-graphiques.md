@@ -19,7 +19,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: graphique-1-ruptures-et-ouvertures-de-droit
+    tableau: p001-t002
+    cellule: ["2024", "Nombre de ruptures conventionnelles"]
+    imprime: "514600"
+    motif: "la série de la Dares (mouvements de main-d'œuvre), source citée du graphique, donne 514 768, que reprend la note 9 du panorama ; arrondie, elle ferait 514 800"
+  - feuille: graphique-1-ruptures-et-ouvertures-de-droit
+    tableau: p001-t002
+    cellule: ["2024", "Nombre d'ouvertures de droit chômage suite à une rupture conventionnelle"]
+    imprime: "378500"
+    motif: "le texte du panorama, p. 10, donne 375 000 ouvertures de droit en 2024"
 ---
 
 # graphique-1-ruptures-et-ouvertures-de-droit
