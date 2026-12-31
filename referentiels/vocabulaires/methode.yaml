@@ -29,3 +29,6 @@ valeurs:
     # valeur de marché ; l'assurance-vie y couvre tous les droits des ménages sur les provisions des assureurs et des fonds
     # de pension, épargne retraite comprise. Sans ce tag, un encours d'assurance-vie est celui que déclarent les assureurs
     # (provisions mathématiques et participation aux bénéfices), plus bas
+  correction-des-variations-climatiques:
+    nom: Correction des variations climatiques
+    # ce qu'auraient été les émissions ou la consommation avec un climat moyen

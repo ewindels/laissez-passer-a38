@@ -1,0 +1,47 @@
+cle: secteur
+sens: le secteur d'activité dont on mesure les émissions de gaz à effet de serre
+absent: tous les secteurs
+# Les secteurs du format Secten (Citepa) et ceux du bilan de l'énergie (SDES) ne se recouvrent pas : chacun garde son id.
+valeurs:
+  transports:
+    nom: Transports (tous modes, trafic intérieur)
+  residentiel-et-tertiaire:
+    nom: Résidentiel et tertiaire
+    alias:
+    - Usage des bâtiments et activités résidentiels/tertiaires
+  industrie-de-l-energie:
+    nom: Industrie de l'énergie
+  industrie-manufacturiere-et-construction:
+    nom: Industrie manufacturière et construction
+  agriculture-et-sylviculture:
+    nom: Agriculture et sylviculture
+  traitement-centralise-des-dechets:
+    nom: Traitement centralisé des déchets
+  utilisation-des-terres-et-foret:
+    nom: Utilisation des terres, changement d'affectation des terres et forêt
+    # à part du total national ; une valeur négative est une absorption
+    alias:
+    - UTCATF
+  transport-international:
+    nom: Transport international (maritime, fluvial et aérien)
+    # hors du total national
+    alias:
+    - Transport hors total
+  emissions-naturelles:
+    nom: Émissions naturelles
+    # hors du total national
+  transport-de-voyageurs:
+    nom: Transport de voyageurs
+  transport-de-marchandises:
+    nom: Transport de marchandises
+  residentiel:
+    nom: Résidentiel
+  tertiaire:
+    nom: Tertiaire
+  industrie:
+    nom: Industrie
+  agriculture:
+    nom: Agriculture
+  complement-de-la-branche-energie:
+    nom: Complément de la branche énergie
+    # la ligne imprimée après le total des secteurs, qui ne la comprend pas

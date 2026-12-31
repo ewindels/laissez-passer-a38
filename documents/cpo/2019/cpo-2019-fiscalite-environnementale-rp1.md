@@ -1444,8 +1444,8 @@ Source : ADEME (La fiscalité environnementale : un levier pour atteindre les ob
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lois de finances pour 201464et de transition énergétique65 | 7,0 | 14,5 | 22,0 | 30,5 | 39,0* | 47,5* | 56,0* | - | - | 100,066 |
-| Loi de finances pour 201867 (hors TVA) | - | - | - | - | 44,6 | 55,0 | 65,4 | 75,8 | 86,2 | - |
+| Lois de finances pour 2014[^64] et de transition énergétique[^65] | 7,0 | 14,5 | 22,0 | 30,5 | 39,0* | 47,5* | 56,0* | - | - | 100,0[^66] |
+| Loi de finances pour 2018[^67] (hors TVA) | - | - | - | - | 44,6 | 55,0 | 65,4 | 75,8 | 86,2 | - |
 | Trajectoire après LF 2018 (TVA incluse) | 8,4 | 17,3 | 26,3 | 36,6 | 53,5 | 66,0 | 78,5 | 91,0 | 103,4 | - |
 | Augmentation annuelle (hors TVA) | - | - | - | - | \+ 14,1 | \+ 10,4 | \+ 10,4 | \+ 10,4 | \+ 10,4 | - |
 

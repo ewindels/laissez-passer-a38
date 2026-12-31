@@ -2,6 +2,7 @@ cle: periode
 sens: les années que couvre une valeur donnée sur plusieurs années
 absent: la valeur est celle d'une année (clé exercice)
 exclusif-avec: [exercice]
-# Remplace exercice : un cumul, une moyenne ou une évolution de la première à la dernière année.
+# Remplace exercice : un cumul, une moyenne ou une évolution de la première à la dernière année, ou une valeur restée
+# la même toutes ces années (« gelée depuis 2018 »).
 ouvert: true
 forme: \d{4}-\d{4}

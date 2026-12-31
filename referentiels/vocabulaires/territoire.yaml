@@ -4,6 +4,8 @@ absent: la France entière, au sens de la source
 valeurs:
   france-metropolitaine:
     nom: France métropolitaine
+    alias:
+    - France hors DROM
   france-continentale:
     nom: France continentale (métropole sans la Corse)
   allemagne:
