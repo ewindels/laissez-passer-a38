@@ -1,0 +1,119 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:quotient-familial impot:impot-sur-le-revenu statut:realisation
+p022	*			unite:euro
+p022	a réduit à [12,2 Md€]	12200000000	1000000000	exercice:2013 grandeur:cout
+p022	et [12,2 Md€] en 2019	12200000000	1000000000	exercice:2019 grandeur:cout
+p022	l’a amené à [11,6 Md€]	11600000000	1000000000	exercice:2014 grandeur:cout
+p022	puis [11,6 Md€] en 2017	11600000000	1000000000	exercice:2017 grandeur:cout
+p022	revenant à [12,1 Md€] en 2015	12100000000	1000000000	exercice:2015 grandeur:cout
+p022	sur les revenus 2011 était de [12,4 Md€]	12400000000	1000000000	exercice:2011 grandeur:cout-par-annee-de-revenus
+p165-t101	*			exercice:2018
+p165-t101	*:1			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p165-t101	*:2			grandeur:cout-par-annee-de-revenus unite:euro
+p165-t101	0:*			composition-familiale:un-enfant
+p165-t101	1:*			composition-familiale:deux-enfants
+p165-t101	2:*			composition-familiale:trois-enfants
+p165-t101	3:*			composition-familiale:quatre-enfants
+p165-t101	4:*			composition-familiale:plus-de-quatre-enfants
+p165-t101	0:1	3125373		
+p165-t101	0:2	3525000000	1000000	
+p165-t101	1:1	2736021		
+p165-t101	1:2	5411000000	1000000	
+p165-t101	2:1	793930		
+p165-t101	2:2	2607000000	1000000	
+p165-t101	3:1	138642		
+p165-t101	3:2	533000000	1000000	
+p165-t101	4:1	37647		
+p165-t101	4:2	162000000	1000000	
+p165-t101	5:1	6831613		
+p165-t101	5:2	12238000000	1000000	
+p177-t101	*			exercice:2018
+p177-t101	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p177-t101	*:3			grandeur:cout-par-annee-de-revenus unite:euro
+p177-t101	0:*			revenu:decile-1-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	1:*			revenu:decile-2-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	2:*			revenu:decile-3-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	3:*			revenu:decile-4-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	4:*			revenu:decile-5-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	5:*			revenu:decile-6-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	6:*			revenu:decile-7-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	7:*			revenu:decile-8-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	8:*			revenu:decile-9-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	9:*			revenu:decile-10-de-rfr-des-beneficiaires-du-quotient-familial
+p177-t101	0:2	683161		
+p177-t101	0:3	279000000	1000000	
+p177-t101	1:2	683161		
+p177-t101	1:3	811000000	1000000	
+p177-t101	2:2	683161		
+p177-t101	2:3	871000000	1000000	
+p177-t101	3:2	683161		
+p177-t101	3:3	824000000	1000000	
+p177-t101	4:2	683161		
+p177-t101	4:3	1108000000	1000000	
+p177-t101	5:2	683161		
+p177-t101	5:3	1389000000	1000000	
+p177-t101	6:2	683161		
+p177-t101	6:3	1254000000	1000000	
+p177-t101	7:2	683161		
+p177-t101	7:3	1362000000	1000000	
+p177-t101	8:2	683161		
+p177-t101	8:3	2012000000	1000000	
+p177-t101	9:2	683161		
+p177-t101	9:3	2328000000	1000000	
+p177-t101	10:2	6831613		
+p177-t101	10:3	12238000000	1000000	
+p314-t350	*			exercice:2018
+p314-t350	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p314-t350	*:3			grandeur:cout-par-annee-de-revenus unite:euro
+p314-t350	0:*			revenu:decile-1-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	1:*			revenu:decile-2-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	2:*			revenu:decile-3-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	3:*			revenu:decile-4-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	4:*			revenu:decile-5-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	5:*			revenu:decile-6-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	6:*			revenu:decile-7-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	7:*			revenu:decile-8-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	8:*			revenu:decile-9-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	9:*			revenu:decile-10-de-rfr-des-beneficiaires-du-quotient-familial
+p314-t350	0:2	683161		
+p314-t350	0:3	279000000	1000000	
+p314-t350	1:2	683161		
+p314-t350	1:3	811000000	1000000	
+p314-t350	2:2	683161		
+p314-t350	2:3	871000000	1000000	
+p314-t350	3:2	683161		
+p314-t350	3:3	824000000	1000000	
+p314-t350	4:2	683161		
+p314-t350	4:3	1108000000	1000000	
+p314-t350	5:2	683161		
+p314-t350	5:3	1389000000	1000000	
+p314-t350	6:2	683161		
+p314-t350	6:3	1254000000	1000000	
+p314-t350	7:2	683161		
+p314-t350	7:3	1362000000	1000000	
+p314-t350	8:2	683161		
+p314-t350	8:3	2012000000	1000000	
+p314-t350	9:2	683161		
+p314-t350	9:3	2328000000	1000000	
+p314-t350	10:2	6831613		
+p314-t350	10:3	12238000000	1000000	
+p315-t089	*			exercice:2018
+p315-t089	*:1			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p315-t089	*:2			grandeur:cout-par-annee-de-revenus unite:euro
+p315-t089	0:*			composition-familiale:un-enfant
+p315-t089	1:*			composition-familiale:deux-enfants
+p315-t089	2:*			composition-familiale:trois-enfants
+p315-t089	3:*			composition-familiale:quatre-enfants
+p315-t089	4:*			composition-familiale:plus-de-quatre-enfants
+p315-t089	0:1	3125373		
+p315-t089	0:2	3525000000	1000000	
+p315-t089	1:1	2736021		
+p315-t089	1:2	5411000000	1000000	
+p315-t089	2:1	793930		
+p315-t089	2:2	2607000000	1000000	
+p315-t089	3:1	138642		
+p315-t089	3:2	533000000	1000000	
+p315-t089	4:1	37647		
+p315-t089	4:2	162000000	1000000	
+p315-t089	5:1	6831613		
+p315-t089	5:2	12238000000	1000000	

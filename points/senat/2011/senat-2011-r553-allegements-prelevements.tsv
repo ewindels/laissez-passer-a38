@@ -1,0 +1,16 @@
+lieu	position	valeur	facteur	tags
+p050-t135	*			grandeur:cout-par-annee-de-revenus impot:impot-sur-le-revenu statut:realisation unite:euro
+p050-t135	*:1			exercice:2008
+p050-t135	*:2			exercice:2009
+p050-t135	0:*			dispositif:quotient-conjugal
+p050-t135	1:*			dispositif:quotient-conjugal-et-quotient-familial-de-droit-commun
+p050-t135	2:*			dispositif:quotient-conjugal-et-quotient-familial
+p050-t135	3:*			dispositif:demi-parts-derogatoires-du-quotient-familial
+p050-t135	0:1	26780000000	1000000000	
+p050-t135	0:2	26810000000	1000000000	
+p050-t135	1:1	43630000000	1000000000	
+p050-t135	1:2	43820000000	1000000000	
+p050-t135	2:1	48110000000	1000000000	
+p050-t135	2:2	48080000000	1000000000	
+p050-t135	3:1	4480000000	1000000000	
+p050-t135	3:2	4260000000	1000000000	

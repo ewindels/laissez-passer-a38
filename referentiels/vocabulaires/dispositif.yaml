@@ -315,6 +315,27 @@ valeurs:
     nom: Quotient conjugal
     alias:
     - QC
+  quotient-familial-de-droit-commun:
+    nom: Quotient familial de droit commun
+    # la seule demi-part ordinaire de chaque enfant à charge, sans la majoration du 3e enfant ni les demi-parts dérogatoires
+  demi-parts-derogatoires-du-quotient-familial:
+    nom: Demi-parts dérogatoires du quotient familial
+    # 3e enfant, parent isolé, veuvage, invalidité, anciens combattants… : la liste exacte change selon la source
+  quotient-conjugal-et-quotient-familial:
+    nom: Quotient conjugal et quotient familial
+    # y compris les demi-parts dérogatoires
+  quotient-conjugal-et-quotient-familial-de-droit-commun:
+    nom: Quotient conjugal et quotient familial de droit commun
+  familialisation-de-l-impot-sur-le-revenu:
+    nom: "Familialisation de l'impôt sur le revenu"
+    # l'Insee : le quotient familial, plus la décote, les crédits et réductions d'impôt qui dépendent des charges de famille
+  conjugalisation-de-l-impot-sur-le-revenu:
+    nom: "Conjugalisation de l'impôt sur le revenu"
+    # l'Insee : le quotient conjugal, plus les effets de l'imposition commune sur la décote, les crédits et réductions
+  conjugalisation-et-familialisation-de-l-impot-sur-le-revenu:
+    nom: "Conjugalisation et familialisation de l'impôt sur le revenu"
+  plafonnement-du-quotient-familial:
+    nom: Plafonnement du quotient familial
   compte-personnel-de-formation:
     nom: Compte personnel de formation
   regulation-du-cpf:

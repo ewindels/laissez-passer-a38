@@ -1,5 +1,5 @@
 lieu	position	valeur	facteur	tags
-*	*			unite:euro
+p017-t198	*			unite:euro
 p017-t198	*:1			etape:execution exercice:2013
 p017-t198	*:2			etape:lfr exercice:2014
 p017-t198	*:3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -140,6 +140,7 @@ p017-t198	26:2	3906000000	1000000
 p017-t198	26:8	3925000000	1000000	
 p017-t198	27:2	222893000000	1000000	
 p017-t198	27:8	224945000000	1000000	
+p021-t198	*			unite:euro
 p021-t198	*:1			etape:execution exercice:2013
 p021-t198	*:2			etape:lfr exercice:2014
 p021-t198	*:3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -154,6 +155,62 @@ p021-t198	1:1	72518664000	1000
 p021-t198	1:2	77147000000	1000	
 p021-t198	1:3	75298000000	1000	
 p021-t198	1:8	75808000000	1000	
+p026-t146	*			dispositif:quotient-familial exercice:2012 impot:impot-sur-le-revenu statut:realisation
+p026-t146	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p026-t146	*:3			grandeur:cout-par-annee-de-revenus unite:euro
+p026-t146	0:*			revenu:decile-1-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	1:*			revenu:decile-2-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	2:*			revenu:decile-3-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	3:*			revenu:decile-4-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	4:*			revenu:decile-5-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	5:*			revenu:decile-6-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	6:*			revenu:decile-7-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	7:*			revenu:decile-8-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	8:*			revenu:decile-9-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	9:*			revenu:decile-10-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	0:2	777307		
+p026-t146	0:3	357000000	1000000	
+p026-t146	1:2	777307		
+p026-t146	1:3	666000000	1000000	
+p026-t146	2:2	777307		
+p026-t146	2:3	606000000	1000000	
+p026-t146	3:2	777307		
+p026-t146	3:3	668000000	1000000	
+p026-t146	4:2	777307		
+p026-t146	4:3	892000000	1000000	
+p026-t146	5:2	777307		
+p026-t146	5:3	1114000000	1000000	
+p026-t146	6:2	777307		
+p026-t146	6:3	1194000000	1000000	
+p026-t146	7:2	777307		
+p026-t146	7:3	1231000000	1000000	
+p026-t146	8:2	777307		
+p026-t146	8:3	2080000000	1000000	
+p026-t146	9:2	777307		
+p026-t146	9:3	3421000000	1000000	
+p026-t146	10:2	7773070		
+p026-t146	10:3	12229000000	1000000	
+p026-t364	*			dispositif:quotient-familial exercice:2012 impot:impot-sur-le-revenu statut:realisation
+p026-t364	*:1			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p026-t364	*:2			grandeur:cout-par-annee-de-revenus unite:euro
+p026-t364	0:*			composition-familiale:un-enfant
+p026-t364	1:*			composition-familiale:deux-enfants
+p026-t364	2:*			composition-familiale:trois-enfants
+p026-t364	3:*			composition-familiale:quatre-enfants
+p026-t364	4:*			composition-familiale:plus-de-quatre-enfants
+p026-t364	0:1	3642030		
+p026-t364	0:2	3613000000	1000000	
+p026-t364	1:1	2952826		
+p026-t364	1:2	5109000000	1000000	
+p026-t364	2:1	957070		
+p026-t364	2:2	2739000000	1000000	
+p026-t364	3:1	169489		
+p026-t364	3:2	595000000	1000000	
+p026-t364	4:1	51655		
+p026-t364	4:2	173000000	1000000	
+p026-t364	5:1	7773070		
+p026-t364	5:2	12229000000	1000000	
+p033-t198	*			unite:euro
 p033-t198	*:1			etape:execution exercice:2013
 p033-t198	*:2			etape:lfr exercice:2014
 p033-t198	*:3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -168,6 +225,7 @@ p033-t198	1:1	60625162000	1000
 p033-t198	1:2	58660000000	1000	
 p033-t198	1:3	55933000000	1000	
 p033-t198	1:8	55823000000	1000	
+p043-t198	*			unite:euro
 p043-t198	*:1			etape:execution exercice:2013
 p043-t198	*:2			etape:lfr exercice:2014
 p043-t198	*:3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -182,7 +240,7 @@ p043-t198	1:1	1289316000	1000
 p043-t198	1:2	1114000000	1000	
 p043-t198	1:3	1140000000	1000	
 p043-t198	1:8	1176000000	1000	
-p045-t212	*			ligne-recette:1501
+p045-t212	*			ligne-recette:1501 unite:euro
 p045-t212	*:1			etape:execution exercice:2013
 p045-t212	*:2			etape:lfr exercice:2014
 p045-t212	*:3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -195,6 +253,7 @@ p045-t212	1:1	13758938000	1000
 p045-t212	1:2	13554050000	1000	
 p045-t212	1:3	13396000000	1000	
 p045-t212	1:8	14573234000	1000	
+p048-t198	*			unite:euro
 p048-t198	*:1			etape:execution exercice:2013
 p048-t198	*:2			etape:lfr exercice:2014
 p048-t198	*:3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -209,6 +268,7 @@ p048-t198	1:1	185488038000	1000
 p048-t198	1:2	190198000000	1000	
 p048-t198	1:3	187823000000	1000	
 p048-t198	1:8	193235170000	1000	
+p053-t198	*			unite:euro
 p053-t198	*:1			etape:execution exercice:2013
 p053-t198	*:2			etape:lfr exercice:2014
 p053-t198	*:3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -223,6 +283,7 @@ p053-t198	1:1	4287286000	1000
 p053-t198	1:2	3019733000	1000	
 p053-t198	1:3	2828000000	1000	
 p053-t198	1:8	2947800000	1000	
+p055-t198	*			unite:euro
 p055-t198	*:1			etape:execution exercice:2013
 p055-t198	*:2			etape:lfr exercice:2014
 p055-t198	*:3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -317,6 +378,7 @@ p055-t198	17:1	4027926000	1000
 p055-t198	17:2	3859000000	1000	
 p055-t198	17:3	3752000000	1000	
 p055-t198	17:8	4162683000	1000	
+p063-t212	*			unite:euro
 p063-t212	*:1			etape:execution exercice:2013
 p063-t212	*:2			etape:lfr exercice:2014
 p063-t212	*:3			edition:2015 exercice:2014 publication:plf statut:prevision

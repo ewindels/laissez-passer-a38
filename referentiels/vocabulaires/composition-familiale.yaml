@@ -20,3 +20,16 @@ valeurs:
     nom: En couple avec deux enfants
   en-couple-avec-trois-enfants:
     nom: En couple avec trois enfants
+  un-enfant:
+    nom: Un enfant à charge
+    # quelle que soit la situation du ou des parents
+  deux-enfants:
+    nom: Deux enfants à charge
+  trois-enfants:
+    nom: Trois enfants à charge
+  quatre-enfants:
+    nom: Quatre enfants à charge
+  plus-de-quatre-enfants:
+    nom: Plus de quatre enfants à charge
+  trois-enfants-ou-plus:
+    nom: Trois enfants à charge ou plus

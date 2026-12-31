@@ -1,0 +1,7 @@
+lieu	position	valeur	facteur	tags
+p006-t137	*			grandeur:cout impot:impot-sur-le-revenu statut:realisation unite:euro
+p006-t137	*:1			exercice:2008
+p006-t137	9:*			dispositif:quotient-familial
+p006-t137	9:1	13100000000	1000000000	
+p006-t137	9:4	11000000000	1000000000	exercice:2005
+p006-t137	10:1	7800000000	1000000000	dispositif:quotient-conjugal

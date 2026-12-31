@@ -10,3 +10,16 @@ p168	*			grandeur:montant-verse unite:euro
 p168	en 2021, [5,3 Md€] en 2022 et en 2023)	5300000000	1000000000	dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur exercice:2022
 p168	les plus volatils ([1,9 Md€] en 2021	1900000000	1000000000	dispositif:prime-exceptionnelle-de-pouvoir-d-achat exercice:2021
 p169	l’exemption de la prime de partage de la valeur ([1,1 Md€])	1100000000	1000000000	administration:securite-sociale dispositif:prime-de-partage-de-la-valeur exercice:2022 grandeur:cout unite:euro
+p431	*			dispositif:quotient-familial exercice:2020 grandeur:cout-par-annee-de-revenus impot:impot-sur-le-revenu unite:euro
+p431	(soit [2,65 Md€])	2650000000	1000000000	composition-familiale:trois-enfants-ou-plus
+p431	avantage moyen de [3 581 €]	3581		calcul:moyenne composition-familiale:trois-enfants-ou-plus
+p431	contre [1 989 €] en moyenne	1989		calcul:moyenne composition-familiale:deux-enfants
+p431	et [1 021 €] pour	1021		calcul:moyenne composition-familiale:un-enfant
+p431	évalué à [7,88 Md€] en 2021	7880000000	1000000000	
+p435	*			dispositif:plafonnement-du-quotient-familial exercice:2021 impot:impot-sur-le-revenu
+p435	DGFiP estime à [4,5 Md€]	4500000000	1000000000	grandeur:recette unite:euro
+p435	des [200 000] familles nombreuses	200000		composition-familiale:trois-enfants-ou-plus grandeur:redevables unite:foyer-fiscal
+p435	dont [1,23 Md€] à la charge	1230000000	1000000000	composition-familiale:trois-enfants-ou-plus grandeur:recette unite:euro
+p439	*			dispositif:quotient-familial grandeur:cout impot:impot-sur-le-revenu unite:euro
+p439	décru ([8,05 Md€] en 2011	8050000000.000001	1000000000	exercice:2011
+p439	et [7,88 Md€] en 2021	7880000000	1000000000	exercice:2021

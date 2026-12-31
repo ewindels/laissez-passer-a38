@@ -1,0 +1,6 @@
+lieu	position	valeur	facteur	tags
+p330	*			exercice:2005 grandeur:cout-par-annee-de-revenus impot:impot-sur-le-revenu statut:realisation unite:euro
+p330	dont [8,8 Md€] au titre de la demi-part	8800000000	1000000000	dispositif:quotient-familial-de-droit-commun
+p330	estimé à [23,9 Md€]	23900000000	1000000000	dispositif:quotient-conjugal
+p330	et [4,3 Md€] au titre des demi-parts dérogatoires	4300000000	1000000000	dispositif:demi-parts-derogatoires-du-quotient-familial
+p330	quotient familial s’élève à [13,1 Md€]	13100000000	1000000000	dispositif:quotient-familial
