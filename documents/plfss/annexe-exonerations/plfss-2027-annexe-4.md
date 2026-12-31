@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 52
+    tableau: p052-t125
+    cellule: ["ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX", "Total ROBSS"]
+    imprime: "54 954"
+    motif: "le tableau 13 (p. 44) donne 58 361 pour le même coût spontané 2026 des régimes de base ; le tableau 22 reprend les valeurs du tableau 2026 de l'annexe 4 du PLFSS 2026 (p. 53)"
 ---
 
 <!-- p. 1 -->
