@@ -192,3 +192,6 @@ valeurs:
     # pour la vidéoprotection, les caméras qui filment la voie publique (hors bâtiments et sites ouverts au public)
   credits-du-plan-de-relance:
     nom: "Crédits du plan de relance"
+  hors-frais-de-gestion:
+    nom: "Hors frais de gestion"
+    # toute la dépense, sauf ce que les organismes gestionnaires gardent pour leurs frais

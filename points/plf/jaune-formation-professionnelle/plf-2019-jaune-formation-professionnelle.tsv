@@ -3,7 +3,7 @@ lieu	position	valeur	facteur	tags
 p026-t399	*			grandeur:depense unite:euro
 p026-t399	*:1			exercice:2015
 p026-t399	*:2			exercice:2016
-p026-t399	6:*			financeur:opca-et-opco situation:non-inscrits-a-france-travail
+p026-t399	6:*			financeur:opca-et-opco poste:hors-frais-de-gestion situation:non-inscrits-a-france-travail
 p026-t399	14:*			financeur:fpspp situation:inscrits-a-france-travail
 p026-t399	6:1	172000000	1000000	
 p026-t399	6:2	383000000	1000000	

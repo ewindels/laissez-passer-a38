@@ -698,7 +698,7 @@ Les dépenses de formation ciblées sur les jeunes diminuent nettement en 2020 (
 | Pour les dispositifs ciblés sur les jeunes | 91 | 285 | 105 | 2,6 | -63,3 |
 | Dont : alternance | 91 | 285 | 105 | 2,6 | -63,3 |
 | Pour les personnes en recherche d'emploi | 2 250 | 2 884 | 3 385 | 84,2 | 17,4 |
-| Dont : dépenses personnel de formation (CPF) pédagogiques au titre du Compte | 0 | 17 | 243 | 6,0 | - |
+| Dont : dépenses pédagogiques au titre du Compte personnel de formation (CPF) | 0 | 17 | 243 | 6,0 | - |
 | autres dépenses de fonctionnement | 642 | 1 029 | 977 | 24,3 | -5,0 |
 | rémunération (AREF, RFPE, R2F, CSP) | 1 608 | 1 837 | 2 165 | 53,8 | 17,8 |
 | Pour les actifs occupés du secteur privé | 35 | 77 | 470 | 11,7 | - |

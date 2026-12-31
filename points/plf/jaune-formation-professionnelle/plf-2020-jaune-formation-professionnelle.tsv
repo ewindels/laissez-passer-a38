@@ -3,7 +3,7 @@ lieu	position	valeur	facteur	tags
 p030-t152	*			grandeur:depense unite:euro
 p030-t152	*:1			exercice:2016
 p030-t152	*:2			exercice:2017
-p030-t152	6:*			financeur:opca-et-opco situation:non-inscrits-a-france-travail
+p030-t152	6:*			financeur:opca-et-opco poste:hors-frais-de-gestion situation:non-inscrits-a-france-travail
 p030-t152	14:*			financeur:fpspp situation:inscrits-a-france-travail
 p030-t152	6:1	383000000	1000000	
 p030-t152	6:2	650000000	1000000	
