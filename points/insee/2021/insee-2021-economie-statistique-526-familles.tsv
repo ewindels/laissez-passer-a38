@@ -1,0 +1,15 @@
+lieu	position	valeur	facteur	tags
+*	*			exercice:2017 impot:impot-sur-le-revenu methode:microsimulation statut:realisation territoire:france-metropolitaine
+p009	diminution d’impôt de [27.7 milliards d’euros]	27700000000	1000000000	dispositif:conjugalisation-et-familialisation-de-l-impot-sur-le-revenu grandeur:cout unite:euro
+p010-t686	*			unite:menage
+p010-t686	*:1			grandeur:gagnants
+p010-t686	*:2			grandeur:perdants
+p010-t686	0:*			dispositif:conjugalisation-de-l-impot-sur-le-revenu
+p010-t686	1:*			dispositif:familialisation-de-l-impot-sur-le-revenu
+p010-t686	2:*			dispositif:conjugalisation-et-familialisation-de-l-impot-sur-le-revenu
+p010-t686	0:1	7054000	1000	
+p010-t686	0:2	2531000	1000	
+p010-t686	1:1	9333000	1000	
+p010-t686	1:2	29000	1000	
+p010-t686	2:1	13015000	1000	
+p010-t686	2:2	1140000	1000	

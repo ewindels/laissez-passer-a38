@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p023	*			dispositif:plafonnement-du-quotient-familial exercice:2011 impot:impot-sur-le-revenu statut:realisation
+p023	(imposition des revenus 2010), [772 000] foyers	772000		grandeur:redevables unite:foyer-fiscal
+p023	de l’ordre de [1,3 Md€]	1300000000	1000000000	grandeur:recette unite:euro

@@ -1,2 +1,13 @@
 lieu	position	valeur	facteur	tags
-p027-t126	14:1	12800000000	1000000000	dispositif:quotient-familial exercice:2017 grandeur:cout impot:impot-sur-le-revenu methode:microsimulation statut:realisation unite:euro
+*	*			grandeur:cout impot:impot-sur-le-revenu methode:microsimulation statut:realisation unite:euro
+p025	par rapport à 2012 ([14 Md€])	14000000000	1000000000	dispositif:quotient-familial exercice:2012
+p027-t126	14:1	12800000000	1000000000	dispositif:quotient-familial exercice:2017
+p219-t126	*			prix:constants-2017
+p219-t126	*:2			exercice:2012
+p219-t126	*:3			exercice:2017
+p219-t126	5:*			dispositif:quotient-familial
+p219-t126	6:*			depense-fiscale:110110
+p219-t126	5:2	14370000000	1000000	
+p219-t126	5:3	12800000000	1000000	
+p219-t126	6:2	441100000	1000000	
+p219-t126	6:3	599700000	1000000	

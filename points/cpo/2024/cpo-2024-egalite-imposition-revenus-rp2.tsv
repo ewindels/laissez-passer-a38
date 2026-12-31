@@ -1,0 +1,6 @@
+lieu	position	valeur	facteur	tags
+*	*			exercice:2023 grandeur:cout-par-annee-de-revenus impot:impot-sur-le-revenu methode:microsimulation statut:realisation unite:euro
+p045	*			dispositif:quotient-conjugal
+p045	compris entre [10,6 Md€] (méthode A2)	10600000000	1000000000	scenario:estimation-basse
+p045	et [13,5 Md€] (méthode B1)	13500000000	1000000000	scenario:estimation-haute
+p053-t108	2:13	17100000000.000002	1000000000	dispositif:quotient-familial

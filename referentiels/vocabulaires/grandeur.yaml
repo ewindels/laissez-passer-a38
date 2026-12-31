@@ -36,6 +36,9 @@ valeurs:
   cout-par-annee-de-revenus:
     nom: Coût d'une dépense fiscale, par année de revenus
     # les Voies et moyens (grandeur `cout`) donnent le coût par année budgétaire
+  beneficiaires-par-annee-de-revenus:
+    nom: Bénéficiaires d'un avantage fiscal, par année de revenus
+    # `exercice` est l'année des revenus, comme pour `cout-par-annee-de-revenus` ; l'impôt est émis l'année suivante
   impot-emis-par-annee-de-revenus:
     nom: Impôt émis, par année de revenus
     # ce que disent les avis d'imposition : `exercice` est l'année des revenus. L'impôt est émis surtout l'année
@@ -103,6 +106,11 @@ valeurs:
   redevables:
     nom: Redevables
     # ceux qui paient l'impôt : l'unité dit s'ils se comptent en foyers fiscaux, en successions…
+  gagnants:
+    nom: Gagnants
+    # ceux qui paient moins d'impôt avec le dispositif que sans lui
+  perdants:
+    nom: Perdants
   personnes-couvertes:
     nom: Personnes couvertes
     # l'allocataire, son conjoint et les personnes à charge

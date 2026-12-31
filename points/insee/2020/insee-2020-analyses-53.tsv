@@ -1,0 +1,17 @@
+lieu	position	valeur	facteur	tags
+*	*			exercice:2018 impot:impot-sur-le-revenu methode:microsimulation statut:realisation territoire:france-metropolitaine
+p002-t395	*:1			grandeur:cout unite:euro
+p002-t395	*:3			grandeur:gagnants unite:menage
+p002-t395	*:4			grandeur:perdants unite:menage
+p002-t395	0:*			dispositif:conjugalisation-de-l-impot-sur-le-revenu
+p002-t395	1:*			dispositif:familialisation-de-l-impot-sur-le-revenu
+p002-t395	2:*			dispositif:conjugalisation-et-familialisation-de-l-impot-sur-le-revenu
+p002-t395	0:1	10800000000	1000000000	
+p002-t395	0:3	6800000	1000000	
+p002-t395	0:4	2400000	1000000	
+p002-t395	1:1	19000000000	1000000000	
+p002-t395	1:3	12100000	1000000	
+p002-t395	2:1	29700000000	1000000000	
+p002-t395	2:3	15100000	1000000	
+p002-t395	2:4	1100000	1000000	
+p003	familial concerne [1,7] million de ménages	1700000	1000000	dispositif:plafonnement-du-quotient-familial grandeur:redevables unite:menage
