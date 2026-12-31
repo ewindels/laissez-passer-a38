@@ -97,11 +97,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Action extérieure de l’État
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| ACTION EXTÉRIEURE DE L’ÉTAT Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 14 |
-<!-- /tableau -->
+## MISSION
+
+## ACTION EXTÉRIEURE DE L’ÉTAT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Action extérieure de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2013 -->

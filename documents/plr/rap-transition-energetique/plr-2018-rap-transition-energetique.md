@@ -677,15 +677,15 @@ Dans sa délibération du 13 juillet 2017, la Commission de régulation de l’�
 
 # Engagements financiers liés à la transition énergétique
 
-<!-- tableau id=p031-t289 pages=31 -->
-- **Titre** : PROGRAMME 765
+## PROGRAMME 765
 
-| ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 32 |
-| Présentation des crédits et des dépenses fiscales | 34 |
-| Justification au premier euro | 38 |
-<!-- /tableau -->
+## ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 34
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

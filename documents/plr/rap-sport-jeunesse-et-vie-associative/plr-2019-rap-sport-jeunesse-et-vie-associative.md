@@ -113,14 +113,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Sport jeunesse et vie associative
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| SPORT, JEUNESSE ET VIE ASSOCIATIVE |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 17 |
-<!-- /tableau -->
+## SPORT, JEUNESSE ET VIE ASSOCIATIVE
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 17
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Sport jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

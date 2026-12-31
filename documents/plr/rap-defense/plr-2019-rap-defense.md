@@ -118,11 +118,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Défense
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| DÉFENSE Bilan de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 11 |
-<!-- /tableau -->
+## MISSION
+
+## DÉFENSE
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Défense Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

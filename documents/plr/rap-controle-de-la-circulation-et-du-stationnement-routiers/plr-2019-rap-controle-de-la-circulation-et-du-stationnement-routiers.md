@@ -111,15 +111,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Contrôle de la circulation et du stationnement routiers
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Équilibre du compte et recettes | 11 |
-| Récapitulation des crédits et des emplois | 14 |
-<!-- /tableau -->
+## CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et recettes — p. 11
+- Récapitulation des crédits et des emplois — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2019 -->

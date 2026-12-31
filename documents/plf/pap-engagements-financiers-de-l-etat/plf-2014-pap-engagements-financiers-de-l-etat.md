@@ -106,11 +106,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Engagements financiers de l’État
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| ENGAGEMENTS FINANCIERS DE L’ÉTAT Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 10 |
-<!-- /tableau -->
+## MISSION
+
+## ENGAGEMENTS FINANCIERS DE L’ÉTAT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Engagements financiers de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
@@ -3759,15 +3762,15 @@ Le montant des crédits de paiement demandés en 2014 correspond au versement de
 
 # Augmentation de capital de la Banque européenne d’investissement
 
-<!-- tableau id=p125-t289 pages=125 -->
-- **Titre** : PROGRAMME 338
+## PROGRAMME 338
 
-| AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 126 |
-| Présentation des crédits et des dépenses fiscales | 127 |
-| Justification au premier euro | 130 |
-<!-- /tableau -->
+## AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 126
+- Présentation des crédits et des dépenses fiscales — p. 127
+- Justification au premier euro — p. 130
+<!-- /sommaire -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Augmentation de capital de la Banque européenne d’investissement Programme n° 338 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->

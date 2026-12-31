@@ -95,14 +95,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION |  |
-| --- | --- |
-| PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS |  |
-| › Présentation du compte | 8 |
-| › Équilibre du compte et évaluation des recettes | 9 |
-| › Récapitulation des crédits | 11 |
-<!-- /tableau -->
+## MISSION
+
+## PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et évaluation des recettes — p. 9
+- Récapitulation des crédits — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLF 2020 -->

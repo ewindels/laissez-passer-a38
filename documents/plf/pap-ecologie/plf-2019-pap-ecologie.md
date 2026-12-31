@@ -136,11 +136,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Écologie, développement et mobilité durables
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 14 |
-<!-- /tableau -->
+## MISSION
+
+## ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Écologie, développement et mobilité durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->

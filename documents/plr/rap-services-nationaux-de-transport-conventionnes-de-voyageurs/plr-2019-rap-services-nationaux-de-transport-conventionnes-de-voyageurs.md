@@ -103,16 +103,16 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Services nationaux de transport conventionnés de voyageurs
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Bilan de la programmation pluriannuelle | 9 |
-| Équilibre du compte et recettes | 10 |
-| Récapitulation des crédits et des emplois | 12 |
-<!-- /tableau -->
+## SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Bilan de la programmation pluriannuelle — p. 9
+- Équilibre du compte et recettes — p. 10
+- Récapitulation des crédits et des emplois — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2019 -->

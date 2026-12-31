@@ -108,11 +108,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Relations avec les collectivités territoriales
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Bilan de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 12 |
-<!-- /tableau -->
+## MISSION
+
+## RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

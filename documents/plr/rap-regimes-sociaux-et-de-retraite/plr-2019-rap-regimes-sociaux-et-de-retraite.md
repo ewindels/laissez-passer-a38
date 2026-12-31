@@ -111,14 +111,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Régimes sociaux et de retraite
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| RÉGIMES SOCIAUX ET DE RETRAITE |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 10 |
-<!-- /tableau -->
+## RÉGIMES SOCIAUX ET DE RETRAITE
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

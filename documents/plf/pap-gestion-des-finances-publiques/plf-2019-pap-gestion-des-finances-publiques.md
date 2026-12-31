@@ -107,11 +107,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Gestion des finances publiques et des ressources humaines
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 13 |
-<!-- /tableau -->
+## MISSION
+
+## GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->

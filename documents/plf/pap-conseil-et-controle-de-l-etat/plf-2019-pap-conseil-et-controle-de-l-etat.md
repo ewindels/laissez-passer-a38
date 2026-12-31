@@ -104,14 +104,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Conseil et contrôle de l'État
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| CONSEIL ET CONTRÔLE DE L'ÉTAT |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 15 |
-<!-- /tableau -->
+## CONSEIL ET CONTRÔLE DE L'ÉTAT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->

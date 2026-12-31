@@ -100,14 +100,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Anciens combattants, mémoire et liens avec la nation
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 10 |
-<!-- /tableau -->
+## ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->

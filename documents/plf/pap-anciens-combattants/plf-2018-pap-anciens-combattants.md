@@ -101,15 +101,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Anciens combattants, mémoire et liens avec la nation
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-| Analyse des coûts | 14 |
-<!-- /tableau -->
+## ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->

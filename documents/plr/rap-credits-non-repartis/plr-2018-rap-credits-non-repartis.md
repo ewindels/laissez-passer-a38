@@ -110,11 +110,14 @@ Récapitulation des crédits 8
 
 # Provision relative aux rémunérations publiques
 
-<!-- tableau id=p009-t275 pages=9 -->
-| PROGRAMME 551 | PROGRAMME 551 |
-| --- | --- |
-| PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES Bilan stratégique du rapport annuel de performances Justification au premier euro | 10 14 |
-<!-- /tableau -->
+## PROGRAMME 551
+
+## PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 10
+- Justification au premier euro — p. 14
+<!-- /sommaire -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Provision relative aux rémunérations publiques Programme n° 551 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

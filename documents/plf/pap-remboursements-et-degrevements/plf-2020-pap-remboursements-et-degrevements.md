@@ -99,11 +99,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Remboursements et dégrèvements
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| REMBOURSEMENTS ET DÉGRÈVEMENTS Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 9 |
-<!-- /tableau -->
+## MISSION
+
+## REMBOURSEMENTS ET DÉGRÈVEMENTS
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 9
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Remboursements et dégrèvements Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
@@ -207,16 +210,18 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 
 # Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
-<!-- tableau id=p011-t327 pages=11 -->
-| PROGRAMME 200 |  |
-| --- | --- |
-| REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS) |  |
-| › MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS |  |
-| › Présentation stratégique du projet annuel de performances | 12 |
-| › Objectifs et indicateurs de performance | 14 |
-| › Présentation des crédits et des dépenses fiscales | 18 |
-| › Justification au premier euro | 24 |
-<!-- /tableau -->
+## PROGRAMME 200
+
+## REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
+
+## MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 12
+- Objectifs et indicateurs de performance — p. 14
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

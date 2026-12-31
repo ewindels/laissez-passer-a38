@@ -253,14 +253,15 @@ Les recettes de la ligne 7 « Prêts à la filière automobile » perçues en 20
 
 # Prêts et avances pour le logement des agents de l'État
 
-<!-- tableau id=p015-t275 pages=15 -->
-| PROGRAMME 861 |  |
-| --- | --- |
-| PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L'ÉTAT |  |
-| › Bilan stratégique du rapport annuel de performances | 16 |
-| › Présentation des crédits et des dépenses fiscales | 17 |
-| › Justification au premier euro | 20 |
-<!-- /tableau -->
+## PROGRAMME 861
+
+## PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -467,16 +468,16 @@ L’écart entre la budgétisation et l’exécution s’explique par le caract�
 
 # Prêts pour le développement économique et social
 
-<!-- tableau id=p023-t289 pages=23 -->
-- **Titre** : PROGRAMME 862
+## PROGRAMME 862
 
-| PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 24 |
-| Objectifs et indicateurs de performance | 25 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 30 |
-<!-- /tableau -->
+## PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 24
+- Objectifs et indicateurs de performance — p. 25
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 30
+<!-- /sommaire -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -740,14 +741,15 @@ En LFI 2017, le montant des autorisations d’engagement (AE) et des crédits de
 
 # Prêts à la filière automobile
 
-<!-- tableau id=p035-t275 pages=35 -->
-| PROGRAMME 863 |  |
-| --- | --- |
-| PRÊTS À LA FILIÈRE AUTOMOBILE |  |
-| › Bilan stratégique du rapport annuel de performances | 36 |
-| › Présentation des crédits et des dépenses fiscales | 37 |
-| › Justification au premier euro | 40 |
-<!-- /tableau -->
+## PROGRAMME 863
+
+## PRÊTS À LA FILIÈRE AUTOMOBILE
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

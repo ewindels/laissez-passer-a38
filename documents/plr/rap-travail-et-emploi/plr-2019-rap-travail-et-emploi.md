@@ -119,11 +119,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Travail et emploi
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| TRAVAIL ET EMPLOI Bilan de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 14 |
-<!-- /tableau -->
+## MISSION
+
+## TRAVAIL ET EMPLOI
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

@@ -101,15 +101,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Avances aux collectivités territoriales
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| AVANCES AUX COLLECTIVITÉS TERRITORIALES |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Équilibre du compte et recettes | 9 |
-| Récapitulation des crédits et des emplois | 11 |
-<!-- /tableau -->
+## AVANCES AUX COLLECTIVITÉS TERRITORIALES
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et recettes — p. 9
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2019 -->

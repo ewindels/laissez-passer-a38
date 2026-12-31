@@ -110,15 +110,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Conseil et contrôle de l'État
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| CONSEIL ET CONTRÔLE DE L'ÉTAT |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-| Analyse des coûts | 16 |
-<!-- /tableau -->
+## CONSEIL ET CONTRÔLE DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+- Analyse des coûts — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->

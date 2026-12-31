@@ -102,11 +102,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Régimes sociaux et de retraite
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| RÉGIMES SOCIAUX ET DE RETRAITE Bilan de la deuxième année de la programmation pluriannuelle Récapitulation des crédits | 8 9 |
-<!-- /tableau -->
+## MISSION
+
+## RÉGIMES SOCIAUX ET DE RETRAITE
+
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 9
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->

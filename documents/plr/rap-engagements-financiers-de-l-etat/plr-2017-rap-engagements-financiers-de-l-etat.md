@@ -472,16 +472,16 @@ En 2017, le paiement aux collectivités de l’annuité d’aide due au titre de
 
 # Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
-<!-- tableau id=p019-t289 pages=19 -->
-- **Titre** : PROGRAMME 117
+## PROGRAMME 117
 
-| CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS) |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 22 |
-| Présentation des crédits et des dépenses fiscales | 27 |
-| Justification au premier euro | 31 |
-<!-- /tableau -->
+## CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 22
+- Présentation des crédits et des dépenses fiscales — p. 27
+- Justification au premier euro — p. 31
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
@@ -3218,14 +3218,15 @@ Cette dépense correspond à la rétrocession au Mécanisme européen de stabili
 
 # Augmentation de capital de la Banque européenne d'investissement
 
-<!-- tableau id=p117-t275 pages=117 -->
-| PROGRAMME 338 |  |
-| --- | --- |
-| AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT |  |
-| › Bilan stratégique du rapport annuel de performances | 118 |
-| › Présentation des crédits et des dépenses fiscales | 119 |
-| › Justification au premier euro | 122 |
-<!-- /tableau -->
+## PROGRAMME 338
+
+## AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 118
+- Présentation des crédits et des dépenses fiscales — p. 119
+- Justification au premier euro — p. 122
+<!-- /sommaire -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

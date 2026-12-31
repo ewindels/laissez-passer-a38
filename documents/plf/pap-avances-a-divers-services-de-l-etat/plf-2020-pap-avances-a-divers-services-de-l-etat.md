@@ -97,16 +97,16 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Avances à divers services de l'État ou organismes gérant des services publics
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Présentation de la programmation pluriannuelle | 9 |
-| Équilibre du compte et évaluation des recettes | 12 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+## AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Présentation de la programmation pluriannuelle — p. 9
+- Équilibre du compte et évaluation des recettes — p. 12
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLF 2020 -->

@@ -135,11 +135,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Justice
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| JUSTICE Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 14 |
-<!-- /tableau -->
+## MISSION
+
+## JUSTICE
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Justice Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->

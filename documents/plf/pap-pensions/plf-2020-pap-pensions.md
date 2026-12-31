@@ -1931,16 +1931,18 @@ Pour 2020, le montant total de la dépense est prévu à 53 508 944 €, dont 52
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
-<!-- tableau id=p067-t327 pages=67 -->
-| PROGRAMME 743 |  |
-| --- | --- |
-| PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS |  |
-| › MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS |  |
-| › Présentation stratégique du projet annuel de performances | 68 |
-| › Objectifs et indicateurs de performance | 70 |
-| › Présentation des crédits et des dépenses fiscales | 71 |
-| › Justification au premier euro | 74 |
-<!-- /tableau -->
+## PROGRAMME 743
+
+## PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+
+## MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 68
+- Objectifs et indicateurs de performance — p. 70
+- Présentation des crédits et des dépenses fiscales — p. 71
+- Justification au premier euro — p. 74
+<!-- /sommaire -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

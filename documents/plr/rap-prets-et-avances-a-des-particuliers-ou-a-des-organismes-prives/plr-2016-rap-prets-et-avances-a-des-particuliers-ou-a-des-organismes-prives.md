@@ -255,15 +255,15 @@ Concernant les prêts pour le développement économique et social, l’écart e
 
 # Prêts et avances pour le logement des agents de l'État
 
-<!-- tableau id=p015-t289 pages=15 -->
-- **Titre** : PROGRAMME 861
+## PROGRAMME 861
 
-| PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L'ÉTAT |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Justification au premier euro | 21 |
-<!-- /tableau -->
+## PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

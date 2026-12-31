@@ -4862,15 +4862,15 @@ Solde budgétaire (déficit)       (D2 = B - C)
 
 # Conduite et pilotage des politiques du logement et de l'habitat durable
 
-<!-- tableau id=p153-t291 pages=153 -->
-- **Titre** : PROGRAMME 337
+## PROGRAMME 337
 
-| CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L'HABITAT DURABLE |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 154 |
-| Présentation des crédits et des dépenses fiscales | 155 |
-| Justification au premier euro | 159 |
-<!-- /tableau -->
+## CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L'HABITAT DURABLE
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 154
+- Présentation des crédits et des dépenses fiscales — p. 155
+- Justification au premier euro — p. 159
+<!-- /sommaire -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Conduite et pilotage des politiques du logement et de l'habitat durable Programme n° 337 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

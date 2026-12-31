@@ -6958,16 +6958,15 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- p. 289 -->
 <!-- entete-page: PLF 2008 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 289 -->
 
-<!-- tableau id=p289-t157 pages=289 -->
-- **Titre** : PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+## PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
-| MINISTRE CONCERNÉ : |  |
-| --- | --- |
-| ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE |  |
-| Présentation des crédits et des dépenses fiscales | 290 |
-| Présentation du programme et des actions | 294 |
-| Justification au premier euro | 301 |
-<!-- /tableau -->
+## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 290
+- Présentation du programme et des actions — p. 294
+- Justification au premier euro — p. 301
+<!-- /sommaire -->
 
 <!-- p. 290 -->
 <!-- entete-page: 290 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLF 2008 -->
@@ -12167,7 +12166,7 @@ La provision inscrite en 2007 est reconduite en 2008, afin de pouvoir donner sat
 <!-- p. 521 -->
 <!-- entete-page: PLF 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 521 -->
 
-PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
+## PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
 ## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 

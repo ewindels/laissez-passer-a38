@@ -109,14 +109,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Relations avec les collectivités territoriales
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES |  |
-| --- | --- |
-| Bilan de la deuxième année de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-<!-- /tableau -->
+## RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
+
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
@@ -830,15 +830,17 @@ La consommation des crédits s’est élevée pour l’année 2012 à 0,46 M€ 
 
 # Concours financiers aux départements
 
-<!-- tableau id=p033-t275 pages=33 -->
-| PROGRAMME 120 |  |
-| --- | --- |
-| CONCOURS FINANCIERS AUX DÉPARTEMENTS |  |
-| › MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE |  |
-| › Bilan stratégique du rapport annuel de performances | 34 |
-| › Présentation des crédits et des dépenses fiscales | 35 |
-| › Justification au premier euro | 39 |
-<!-- /tableau -->
+## PROGRAMME 120
+
+## CONCOURS FINANCIERS AUX DÉPARTEMENTS
+
+## MINISTRE CONCERNÉE : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits et des dépenses fiscales — p. 35
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

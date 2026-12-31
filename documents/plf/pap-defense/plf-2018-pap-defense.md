@@ -108,14 +108,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Défense
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION |  |
-| --- | --- |
-| DÉFENSE |  |
-| › Présentation de la programmation pluriannuelle | 8 |
-| › Récapitulation des crédits | 11 |
-| › Analyse des coûts | 15 |
-<!-- /tableau -->
+## MISSION
+
+## DÉFENSE
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Défense Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->

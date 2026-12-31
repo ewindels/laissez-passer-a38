@@ -3413,15 +3413,15 @@ Comme prévu dans le PAP 2016 et lors du débat parlementaire relatif à l’ado
 
 # Augmentation de capital de la Banque européenne d'investissement
 
-<!-- tableau id=p119-t289 pages=119 -->
-- **Titre** : PROGRAMME 338
+## PROGRAMME 338
 
-| AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 120 |
-| Présentation des crédits et des dépenses fiscales | 121 |
-| Justification au premier euro | 124 |
-<!-- /tableau -->
+## AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 120
+- Présentation des crédits et des dépenses fiscales — p. 121
+- Justification au premier euro — p. 124
+<!-- /sommaire -->
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

@@ -221,17 +221,17 @@ Toutefois, l’État assurera directement la compensation aux collectivités loc
 <!-- p. 15 -->
 <!-- entete-page: PLF 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 15 -->
 
-<!-- tableau id=p015-t131 pages=15 -->
-- **Titre** : PROGRAMME 832
+## PROGRAMME 832
 
-| AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE |  |
-| --- | --- |
-| MINISTRE CONCERNÉ : |  |
-| CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI |  |
-| Présentation des crédits et des dépenses fiscales | 17 |
-| Présentation du programme et des actions | 20 |
-| Justification au premier euro | 24 |
-<!-- /tableau -->
+## AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE
+
+## MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Présentation du programme et des actions — p. 20
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->

@@ -109,14 +109,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Action et transformation publiques
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ACTION ET TRANSFORMATION PUBLIQUES |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-<!-- /tableau -->
+## ACTION ET TRANSFORMATION PUBLIQUES
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Action et transformation publiques Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
@@ -1205,16 +1205,18 @@ En 2020, 20 M€ de crédits de paiement seront réalloués du FTAP au bénéfic
 
 # Fonds d'accompagnement interministériel Ressources humaines
 
-<!-- tableau id=p047-t327 pages=47 -->
-| PROGRAMME 351 |  |
-| --- | --- |
-| FONDS D'ACCOMPAGNEMENT INTERMINISTÉRIEL RESSOURCES HUMAINES |  |
-| › MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS |  |
-| › Présentation stratégique du projet annuel de performances | 48 |
-| › Objectifs et indicateurs de performance | 49 |
-| › Présentation des crédits et des dépenses fiscales | 50 |
-| › Justification au premier euro | 53 |
-<!-- /tableau -->
+## PROGRAMME 351
+
+## FONDS D'ACCOMPAGNEMENT INTERMINISTÉRIEL RESSOURCES HUMAINES
+
+## MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 48
+- Objectifs et indicateurs de performance — p. 49
+- Présentation des crédits et des dépenses fiscales — p. 50
+- Justification au premier euro — p. 53
+<!-- /sommaire -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

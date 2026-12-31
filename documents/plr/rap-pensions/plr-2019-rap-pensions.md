@@ -1970,14 +1970,15 @@ Les dépenses du Titre 3 visent les coûts de gestion du fonds RATOCEM par la Ca
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
-<!-- tableau id=p061-t327 pages=61 -->
-| PROGRAMME 743 |  |
-| --- | --- |
-| PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS |  |
-| › Bilan stratégique du rapport annuel de performances | 62 |
-| › Présentation des crédits | 64 |
-| › Justification au premier euro | 68 |
-<!-- /tableau -->
+## PROGRAMME 743
+
+## PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 62
+- Présentation des crédits — p. 64
+- Justification au premier euro — p. 68
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 BILAN STRATÉGIQUE PLR 2019 -->

@@ -112,14 +112,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Égalité des territoires, logement et ville
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ÉGALITÉ DES TERRITOIRES, LOGEMENT ET VILLE |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-<!-- /tableau -->
+## ÉGALITÉ DES TERRITOIRES, LOGEMENT ET VILLE
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Égalité des territoires, logement et ville Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->

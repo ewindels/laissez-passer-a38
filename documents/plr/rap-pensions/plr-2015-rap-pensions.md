@@ -1851,15 +1851,16 @@ Les crédits consommés correspondent aux frais de gestion engagés par la Caiss
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
-<!-- tableau id=p061-t289 pages=61 -->
-- **Titre** : PROGRAMME 743
+## PROGRAMME 743
 
-| PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS |  |
-| --- | --- |
-| MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS |  |
-| Présentation des crédits et des dépenses fiscales | 64 |
-| Justification au premier euro | 69 |
-<!-- /tableau -->
+## PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+
+## MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 64
+- Justification au premier euro — p. 69
+<!-- /sommaire -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->

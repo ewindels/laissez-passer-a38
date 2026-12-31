@@ -113,11 +113,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Agriculture, pêche, alimentation, forêt et affaires rurales
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| AGRICULTURE, PÊCHE, ALIMENTATION, FORÊT ET AFFAIRES RURALES Bilan de la deuxième année de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 11 |
-<!-- /tableau -->
+## MISSION
+
+## AGRICULTURE, PÊCHE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
+
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, pêche, alimentation, forêt et affaires rurales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->

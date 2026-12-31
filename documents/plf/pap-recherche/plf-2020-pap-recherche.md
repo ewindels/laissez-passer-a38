@@ -147,14 +147,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Recherche et enseignement supérieur
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 24 |
-<!-- /tableau -->
+## RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 24
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

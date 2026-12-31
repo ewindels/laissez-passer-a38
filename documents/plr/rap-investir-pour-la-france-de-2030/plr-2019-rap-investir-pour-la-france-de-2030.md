@@ -110,14 +110,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Investissements d'avenir
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| INVESTISSEMENTS D'AVENIR |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-<!-- /tableau -->
+## INVESTISSEMENTS D'AVENIR
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Investissements d'avenir Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

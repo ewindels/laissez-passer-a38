@@ -110,15 +110,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Prêts à des États étrangers
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| PRÊTS À DES ÉTATS ÉTRANGERS |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Équilibre du compte et recettes | 9 |
-| Récapitulation des crédits et des emplois | 12 |
-<!-- /tableau -->
+## PRÊTS À DES ÉTATS ÉTRANGERS
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et recettes — p. 9
+- Récapitulation des crédits et des emplois — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -1172,14 +1172,15 @@ L’écart entre les CP prévus en LFI et l’exécution provient d’un moindre
 
 # Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
-<!-- tableau id=p045-t327 pages=45 -->
-| PROGRAMME 854 |  |
-| --- | --- |
-| PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO |  |
-| › Bilan stratégique du rapport annuel de performances | 46 |
-| › Présentation des crédits | 47 |
-| › Justification au premier euro | 49 |
-<!-- /tableau -->
+## PROGRAMME 854
+
+## PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Présentation des crédits — p. 47
+- Justification au premier euro — p. 49
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 BILAN STRATÉGIQUE PLR 2019 -->

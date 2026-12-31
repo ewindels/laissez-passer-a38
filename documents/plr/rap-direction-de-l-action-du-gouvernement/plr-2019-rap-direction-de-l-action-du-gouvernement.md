@@ -111,14 +111,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Direction de l'action du Gouvernement
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| DIRECTION DE L'ACTION DU GOUVERNEMENT |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-<!-- /tableau -->
+## DIRECTION DE L'ACTION DU GOUVERNEMENT
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

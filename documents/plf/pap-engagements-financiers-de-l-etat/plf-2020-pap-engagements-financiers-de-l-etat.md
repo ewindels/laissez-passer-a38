@@ -117,14 +117,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Engagements financiers de l'État
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ENGAGEMENTS FINANCIERS DE L'ÉTAT |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-<!-- /tableau -->
+## ENGAGEMENTS FINANCIERS DE L'ÉTAT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Engagements financiers de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

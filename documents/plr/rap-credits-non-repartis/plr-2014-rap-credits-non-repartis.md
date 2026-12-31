@@ -109,14 +109,16 @@ Récapitulation des crédits 8
 
 # Provision relative aux rémunérations publiques
 
-<!-- tableau id=p009-t275 pages=9 -->
-| PROGRAMME 551 |  |
-| --- | --- |
-| PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES |  |
-| › MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS |  |
-| › Bilan stratégique du rapport annuel de performances | 10 |
-| › Justification au premier euro | 11 |
-<!-- /tableau -->
+## PROGRAMME 551
+
+## PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
+
+## MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 10
+- Justification au premier euro — p. 11
+<!-- /sommaire -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Provision relative aux rémunérations publiques Programme n° 551 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

@@ -102,14 +102,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Agriculture, alimentation, forêt et affaires rurales
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-<!-- /tableau -->
+## AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->

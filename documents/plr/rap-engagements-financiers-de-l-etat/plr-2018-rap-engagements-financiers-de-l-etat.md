@@ -334,16 +334,16 @@ Le programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 
 # Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
-<!-- tableau id=p013-t289 pages=13 -->
-- **Titre** : PROGRAMME 117
+## PROGRAMME 117
 
-| CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS) |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 14 |
-| Objectifs et indicateurs de performance | 16 |
-| Présentation des crédits et des dépenses fiscales | 21 |
-| Justification au premier euro | 25 |
-<!-- /tableau -->
+## CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 25
+<!-- /sommaire -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -2776,14 +2776,15 @@ Tous les paiements intervenus en 2018 sont relatifs aux charges dues au titre de
 
 # Dotation en capital du Mécanisme européen de stabilité
 
-<!-- tableau id=p095-t275 pages=95 -->
-| PROGRAMME 336 |  |
-| --- | --- |
-| DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ |  |
-| › Bilan stratégique du rapport annuel de performances | 96 |
-| › Présentation des crédits et des dépenses fiscales | 100 |
-| › Justification au premier euro | 104 |
-<!-- /tableau -->
+## PROGRAMME 336
+
+## DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 96
+- Présentation des crédits et des dépenses fiscales — p. 100
+- Justification au premier euro — p. 104
+<!-- /sommaire -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3082,14 +3083,15 @@ Cette dépense a été effectuée au titre de la rétrocession des intérêts au
 
 # Augmentation de capital de la Banque européenne d'investissement
 
-<!-- tableau id=p107-t275 pages=107 -->
-| PROGRAMME 338 |  |
-| --- | --- |
-| AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT |  |
-| › Bilan stratégique du rapport annuel de performances | 108 |
-| › Présentation des crédits et des dépenses fiscales | 109 |
-| › Justification au premier euro | 112 |
-<!-- /tableau -->
+## PROGRAMME 338
+
+## AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 108
+- Présentation des crédits et des dépenses fiscales — p. 109
+- Justification au premier euro — p. 112
+<!-- /sommaire -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -3278,16 +3280,16 @@ Ce programme n’a pas été doté de crédits en LFI 2018 et aucune dépense n�
 
 # Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
-<!-- tableau id=p115-t289 pages=115 -->
-- **Titre** : PROGRAMME 344
+## PROGRAMME 344
 
-| FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 116 |
-| Objectifs et indicateurs de performance | 119 |
-| Présentation des crédits et des dépenses fiscales | 120 |
-| Justification au premier euro | 124 |
-<!-- /tableau -->
+## FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 116
+- Objectifs et indicateurs de performance — p. 119
+- Présentation des crédits et des dépenses fiscales — p. 120
+- Justification au premier euro — p. 124
+<!-- /sommaire -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

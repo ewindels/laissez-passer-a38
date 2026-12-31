@@ -155,14 +155,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Écologie, développement et mobilité durables
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-<!-- /tableau -->
+## ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Écologie, développement et mobilité durables Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->

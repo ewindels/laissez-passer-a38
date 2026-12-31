@@ -407,15 +407,17 @@ Par ailleurs, au 20 août 2019, 19 dossiers de cessions à l'euro symbolique (ce
 
 # Contribution des cessions immobilières au désendettement de l'État
 
-<!-- tableau id=p019-t327 pages=19 -->
-| PROGRAMME 721 |  |
-| --- | --- |
-| CONTRIBUTION DES CESSIONS IMMOBILIÈRES AU DÉSENDETTEMENT DE L'ÉTAT |  |
-| › MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS |  |
-| › Présentation stratégique du projet annuel de performances | 20 |
-| › Présentation des crédits et des dépenses fiscales | 21 |
-| › Justification au premier euro | 24 |
-<!-- /tableau -->
+## PROGRAMME 721
+
+## CONTRIBUTION DES CESSIONS IMMOBILIÈRES AU DÉSENDETTEMENT DE L'ÉTAT
+
+## MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L'ACTION ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 20
+- Présentation des crédits et des dépenses fiscales — p. 21
+- Justification au premier euro — p. 24
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PRÉSENTATION STRATÉGIQUE PLF 2020 -->

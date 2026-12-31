@@ -123,14 +123,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Engagements financiers de l'État
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ENGAGEMENTS FINANCIERS DE L'ÉTAT |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 10 |
-<!-- /tableau -->
+## ENGAGEMENTS FINANCIERS DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Engagements financiers de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
@@ -2900,14 +2900,15 @@ Après notification par le MES des intérêts définitifs payés en 2018 sur son
 
 # Augmentation de capital de la Banque européenne d'investissement
 
-<!-- tableau id=p093-t327 pages=93 -->
-| PROGRAMME 338 |  |
-| --- | --- |
-| AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT |  |
-| › Bilan stratégique du rapport annuel de performances | 94 |
-| › Présentation des crédits | 95 |
-| › Justification au premier euro | 97 |
-<!-- /tableau -->
+## PROGRAMME 338
+
+## AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 94
+- Présentation des crédits — p. 95
+- Justification au premier euro — p. 97
+<!-- /sommaire -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 BILAN STRATÉGIQUE PLR 2019 -->

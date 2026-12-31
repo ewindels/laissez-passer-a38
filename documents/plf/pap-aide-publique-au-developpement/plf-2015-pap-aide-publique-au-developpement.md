@@ -88,11 +88,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Aide publique au développement
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| AIDE PUBLIQUE AU DÉVELOPPEMENT Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 11 |
-<!-- /tableau -->
+## MISSION
+
+## AIDE PUBLIQUE AU DÉVELOPPEMENT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Aide publique au développement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->

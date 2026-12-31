@@ -2606,15 +2606,17 @@ Aujourd’hui, le MES est engagé dans le financement de trois programmes d’as
 
 # Augmentation de capital de la Banque européenne d'investissement
 
-<!-- tableau id=p101-t279 pages=101 -->
-| PROGRAMME 338 |  |
-| --- | --- |
-| AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT |  |
-| › MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES |  |
-| › Présentation stratégique du projet annuel de performances | 102 |
-| › Présentation des crédits et des dépenses fiscales | 104 |
-| › Justification au premier euro | 107 |
-<!-- /tableau -->
+## PROGRAMME 338
+
+## AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT
+
+## MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 102
+- Présentation des crédits et des dépenses fiscales — p. 104
+- Justification au premier euro — p. 107
+<!-- /sommaire -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
