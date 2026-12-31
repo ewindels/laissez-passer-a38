@@ -12,6 +12,9 @@ valeurs:
     nom: Complémentaire santé solidaire
   administrations-publiques:
     nom: Administrations publiques centrales et locales
+  etat:
+    nom: État
+    # seul, sans les collectivités locales
   organismes-complementaires:
     nom: Organismes complémentaires
   menages:

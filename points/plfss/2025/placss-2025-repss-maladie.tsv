@@ -1,5 +1,82 @@
 lieu	position	valeur	facteur	tags
 *	*			statut:realisation
+p121-t324	*			grandeur:beneficiaires
+p121-t324	*:1			panier:100-pour-cent-sante soin:audioprotheses unite:personne
+p121-t324	*:2			soin:audioprotheses unite:personne
+p121-t324	*:3			calcul:part panier:100-pour-cent-sante soin:audioprotheses
+p121-t324	*:4			panier:100-pour-cent-sante soin:equipements-d-optique unite:personne
+p121-t324	*:5			soin:equipements-d-optique unite:personne
+p121-t324	*:6			calcul:part panier:100-pour-cent-sante soin:equipements-d-optique
+p121-t324	*:7			panier:100-pour-cent-sante soin:protheses-dentaires unite:personne
+p121-t324	*:8			soin:protheses-dentaires unite:personne
+p121-t324	*:9			calcul:part panier:100-pour-cent-sante soin:protheses-dentaires
+p121-t324	0:*			exercice:2019
+p121-t324	1:*			exercice:2020
+p121-t324	2:*			exercice:2021
+p121-t324	3:*			exercice:2022
+p121-t324	4:*			exercice:2023
+p121-t324	5:*			exercice:2024
+p121-t324	6:*			exercice:2025
+p121-t324	0:1	58000		
+p121-t324	0:2	440000		
+p121-t324	0:3	13		
+p121-t324	0:7	1927000		
+p121-t324	0:8	5121000		
+p121-t324	0:9	38		
+p121-t324	1:1	56000		
+p121-t324	1:2	444000		
+p121-t324	1:3	13		
+p121-t324	1:4	2022000		
+p121-t324	1:5	13371000		
+p121-t324	1:6	15		
+p121-t324	1:7	2614000		
+p121-t324	1:8	4813000		
+p121-t324	1:9	54		
+p121-t324	2:1	299000		
+p121-t324	2:2	769000		
+p121-t324	2:3	39		
+p121-t324	2:4	2522000		
+p121-t324	2:5	15305000		
+p121-t324	2:6	16		
+p121-t324	2:7	3186000		
+p121-t324	2:8	5664000		
+p121-t324	2:9	56		
+p121-t324	3:1	302000		
+p121-t324	3:2	777000		
+p121-t324	3:3	39		
+p121-t324	3:4	2714000		
+p121-t324	3:5	15289000		
+p121-t324	3:6	18		
+p121-t324	3:7	3179000		
+p121-t324	3:8	5687000		
+p121-t324	3:9	56		
+p121-t324	4:1	286000		
+p121-t324	4:2	758000		
+p121-t324	4:3	38		
+p121-t324	4:4	3009000		
+p121-t324	4:5	16013000		
+p121-t324	4:6	19		
+p121-t324	4:7	3195000		
+p121-t324	4:8	5784000		
+p121-t324	4:9	55		
+p121-t324	5:1	253000		
+p121-t324	5:2	740000		
+p121-t324	5:3	34		
+p121-t324	5:4	3230000		
+p121-t324	5:5	16352000		
+p121-t324	5:6	20		
+p121-t324	5:7	3177000		
+p121-t324	5:8	5806000		
+p121-t324	5:9	55		
+p121-t324	6:1	292000		
+p121-t324	6:2	740000		
+p121-t324	6:3	39		
+p121-t324	6:4	3364000		
+p121-t324	6:5	16222000		
+p121-t324	6:6	21		
+p121-t324	6:7	3127000		
+p121-t324	6:8	5786000		
+p121-t324	6:9	54		
 p134-t577	*:1			exercice:2015
 p134-t577	*:2			exercice:2016
 p134-t577	*:3			exercice:2017
