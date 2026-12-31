@@ -1909,18 +1909,16 @@ Cette présentation ne permet toutefois pas de tirer de ces différences région
 Indicateur n° 1-2 : Financement des dépenses de santé et reste à charge des ménages 1er sous-indicateur : part de la consommation de soins et de biens médicaux prise en charge par les administrations publiques Finalité : les régimes obligatoires d’assurance maladie et, pour une contribution plus modeste, le budget de l’État, le Fonds CMU et les collectivités locales, concourent de façon décisive à la prise en charge des dépenses de santé au moyen d’une mutualisation complète des risques individuels de maladie. L’évolution de leur contribution au financement de l’ensemble des dépenses de santé fournit donc un indicateur agrégé des conditions de l’accès aux soins de l’ensemble de la population, même s’il ne rend pas compte des inégalités qui peuvent exister entre individus selon les niveaux de revenu. Résultats : la répartition du financement de la consommation de soins et de biens médicaux entre les régimes obligatoires et complémentaires, l’Etat et les ménages évolue de la manière suivante :
 
 <!-- tableau id=p076-t299 pages=76 -->
-|  | 1995 2000 | 2005 | 2006 | 2007 | 2008 | 2009 | Objectif 2012 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Part de la consommation de soins et de biens médicaux financée par des administrations publiques |  |  |  |  |  |  |  |
-| - Régimes obligatoires d’assurance maladie (1) | 77,1 77,1 | 77,0 | 76,3 | 76,2 | 75,5 | 75,5 |  |
-| - État, le Fonds CMU, les collectivités locales (2) | 1,1 1,2 | 1,3 | 1,4 | 1,4 | 1,3 | 1,3 |  |
-|  |  |  |  |  |  |  | Pas de |
-| Ensemble des administrations publiques (1) + (2) | 78,2 78,3 | 78,4 | 77,7 | 77,6 | 76,8 | 76,8 |  |
-|  |  |  |  |  |  |  | diminution |
-| Part de la consommation de soins et de biens médicaux financée par des acteurs privés |  |  |  |  |  |  |  |
-| - Opérateurs de couvertures maladie complémentaires | 12,2 12,8 | 13,2 | 13,4 | 13,5 | 13,7 | 13,8 |  |
-| - Ménages (reste à charge) | 9,6 9,0 | 8,4 | 8,9 | 8,9 | 9,5 | 9,4 |  |
-| Ensemble | 100,0 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |  |
+|  | 1995 | 2000 | 2005 | 2006 | 2007 | 2008 | 2009 | Objectif 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Part de la consommation de soins et de biens médicaux financée par des administrations publiques |  |  |  |  |  |  |  |  |
+| - Régimes obligatoires d’assurance maladie (1) | 77,1 | 77,1 | 77,0 | 76,3 | 76,2 | 75,5 | 75,5 |  |
+| - État, le Fonds CMU, les collectivités locales (2) | 1,1 | 1,2 | 1,3 | 1,4 | 1,4 | 1,3 | 1,3 |  |
+| Ensemble des administrations publiques (1) + (2) | 78,2 | 78,3 | 78,4 | 77,7 | 77,6 | 76,8 | 76,8 | Pas de diminution |
+| Part de la consommation de soins et de biens médicaux financée par des acteurs privés |  |  |  |  |  |  |  |  |
+| - Opérateurs de couvertures maladie complémentaires | 12,2 | 12,8 | 13,2 | 13,4 | 13,5 | 13,7 | 13,8 |  |
+| - Ménages (reste à charge) | 9,6 | 9,0 | 8,4 | 8,9 | 8,9 | 9,5 | 9,4 |  |
+| Ensemble | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |  |
 
 - **Source** : DREES, comptes nationaux de la santé.
 <!-- /tableau -->

@@ -216,6 +216,8 @@ valeurs:
   part-du-pib:
     nom: Part du PIB
     # la dépense, rapportée au produit intérieur brut
+  depenses-de-l-ondam:
+    nom: "Dépenses dans le champ de l'Ondam"
   part-de-l-ondam:
     nom: Part de l'Ondam
   part-ayant-modifie-ses-achats-de-medicaments:

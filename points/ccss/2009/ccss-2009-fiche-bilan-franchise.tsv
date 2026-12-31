@@ -1,0 +1,24 @@
+lieu	position	valeur	facteur	tags
+p001	*			dispositif:franchises-medicales exercice:2008 grandeur:economie unite:euro
+p001	Près de [625 M€] sont liés aux franchises	625000000	1000000	administration:assurance-maladie-du-regime-general edition:2009 publication:ccss soin:medicaments statut:realisation
+p001	actes d’auxiliaires s’élèvent à [102 M€],	102000000	1000000	administration:assurance-maladie-du-regime-general edition:2009 publication:ccss soin:actes-d-auxiliaires-medicaux statut:realisation
+p001	de l’ordre de [17 M€].	17000000	1000000	administration:assurance-maladie-du-regime-general edition:2009 publication:ccss soin:transports-sanitaires statut:realisation
+p001	régime général approcherait les [750 M€]1	750000000	1000000	administration:assurance-maladie-du-regime-general edition:2009 publication:ccss statut:realisation
+p001	supérieur aux [850 M€] initialement prévus	850000000	1000000	edition:2008 publication:plfss statut:prevision
+p001	tous régimes de l’ordre de [890 M€] pour 2008	890000000	1000000	edition:2009 methode:extrapolation-a-partir-du-regime-general publication:ccss statut:realisation
+p002-t361	*			administration:assurance-maladie-du-regime-general calcul:evolution grandeur:volume statut:realisation
+p002-t361	*:1			soin:actes-infirmiers
+p002-t361	*:2			soin:actes-de-masso-kinesitherapie
+p002-t361	*:3			soin:medicaments
+p002-t361	0:*			exercice:2006
+p002-t361	1:*			exercice:2007
+p002-t361	2:*			exercice:2008
+p002-t361	0:1	7.1		
+p002-t361	0:2	4.5		
+p002-t361	0:3	3.5		
+p002-t361	1:1	7.8		
+p002-t361	1:2	4.5		
+p002-t361	1:3	5.8		
+p002-t361	2:1	6.2		
+p002-t361	2:2	3		
+p002-t361	2:3	2.9		

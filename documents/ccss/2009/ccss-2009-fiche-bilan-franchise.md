@@ -66,7 +66,7 @@ Source : CNAM, dépenses CVSV en date de soins ; champ : métropole, régime gé
 <!-- tableau id=p002-t361 pages=2 -->
 - **Titre** : Tableau 1. Taux d’évolution de la dépense remboursable en volume par poste
 
-|  | Infirmiers | Masseurs-kinésithérapeutes Médicaments |  |
+|  | Infirmiers | Masseurs-kinésithérapeutes | Médicaments |
 | --- | --- | --- | --- |
 | 2005-2006 | 7,1% | 4,5% | 3,5% |
 | 2006-2007 | 7,8% | 4,5% | 5,8% |
@@ -80,16 +80,16 @@ Source : CNAM, dépenses CVSV en date de soins ; champ : métropole, régime gé
 
 2 400 000
 
+2 000 000
+
+1 600 000
+
+1 200 000
+
+800 000
+
+400 000
+
 0
 
 janv-06 juil-06 janv-07 juil-07 janv-08 juil-08 Source : GERS; champ : métropole, ensemble des médicaments remboursables ; les grands conditionnements ne concernent que certaines classes pharmaceutiques liées au traitement de certaines maladies chroniques (diabète, maladies cardio-vasculaires, ostéoporose,…).
-
-[^2]: 2 000 000
-
-[^1]: 1 600 000
-
-[^1]: 1 200 000
-
-[^800]: 800 000
-
-[^400]: 400 000

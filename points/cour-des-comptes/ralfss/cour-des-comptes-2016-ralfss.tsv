@@ -1,0 +1,39 @@
+lieu	position	valeur	facteur	tags
+p172-t220	*			calcul:variation edition:2016 grandeur:economie publication:rapport statut:realisation unite:euro
+p172-t220	*:1			exercice:2004
+p172-t220	*:2			exercice:2005
+p172-t220	*:3			exercice:2006
+p172-t220	*:4			exercice:2007
+p172-t220	*:5			exercice:2008
+p172-t220	*:6			exercice:2009
+p172-t220	*:7			exercice:2010
+p172-t220	*:8			exercice:2011
+p172-t220	3:*			dispositif:forfait-journalier-hospitalier
+p172-t220	5:*			dispositif:participations-forfaitaires
+p172-t220	6:*			dispositif:participation-forfaitaire-de-18-euros
+p172-t220	13:*			dispositif:hausses-de-la-participation-des-assures
+p172-t220	0:1	180000000	1000000	dispositif:forfait-journalier-hospitalier
+p172-t220	1:1	200000000	1000000	dispositif:ticket-moderateur-des-transports-et-soins-paramedicaux-apres-un-acte-lourd
+p172-t220	2:2	430000000	1000000	dispositif:participations-forfaitaires
+p172-t220	3:2	120000000	1000000	
+p172-t220	3:3	120000000	1000000	
+p172-t220	3:4	120000000	1000000	
+p172-t220	4:3	100000000	1000000	dispositif:majoration-du-ticket-moderateur-hors-parcours-de-soins
+p172-t220	5:4	50000000	1000000	
+p172-t220	5:5	100000000	1000000	
+p172-t220	6:4	50000000	1000000	
+p172-t220	6:5	100000000	1000000	
+p172-t220	7:5	150000000	1000000	dispositif:majoration-du-ticket-moderateur-hors-parcours-de-soins
+p172-t220	8:5	900000000	1000000	dispositif:franchises-medicales
+p172-t220	9:6	150000000	1000000	dispositif:majoration-du-ticket-moderateur-hors-parcours-de-soins
+p172-t220	10:7	160000000	1000000	dispositif:forfait-journalier-hospitalier
+p172-t220	11:8	100000000	1000000	dispositif:ticket-moderateur-des-dispositifs-medicaux
+p172-t220	12:8	100000000	1000000	dispositif:participation-forfaitaire-de-18-euros
+p172-t220	13:1	380000000	1000000	
+p172-t220	13:2	550000000	1000000	
+p172-t220	13:3	220000000	1000000	
+p172-t220	13:4	220000000	1000000	
+p172-t220	13:5	1250000000	1000000	
+p172-t220	13:6	150000000	1000000	
+p172-t220	13:7	160000000	1000000	
+p172-t220	13:8	200000000	1000000	

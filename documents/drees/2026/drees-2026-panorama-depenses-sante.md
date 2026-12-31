@@ -16,7 +16,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 63
+    imprime: "288 euros par habitant"
+    correct: "286 euros par habitant"
+    motif: "le graphique 2 de la même page et son tableur donnent 286, somme de ses six composantes (15 + 25 + 112 + 15 + 67 + 52)"
 ---
 
 <!-- p. 1 -->

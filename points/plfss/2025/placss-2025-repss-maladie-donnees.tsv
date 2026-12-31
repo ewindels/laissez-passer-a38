@@ -1,6 +1,5 @@
 lieu	position	valeur	facteur	tags
-*	*			statut:realisation
-p065-t007	*			grandeur:quantite unite:litre-d-alcool-pur-par-habitant
+p065-t007	*			grandeur:quantite statut:realisation unite:litre-d-alcool-pur-par-habitant
 p065-t007	*:1			produit:vins
 p065-t007	*:2			produit:bieres
 p065-t007	*:3			produit:spiritueux
@@ -156,7 +155,147 @@ p065-t007	24:2	2.49
 p065-t007	24:3	2.07		
 p065-t007	24:4	0.14		
 p065-t007	24:5	9.75		
-p149-t007	*			grandeur:volume panier:100-pour-cent-sante
+p114-t032	*:1			exercice:2009
+p114-t032	*:2			exercice:2010
+p114-t032	*:3			exercice:2011
+p114-t032	*:4			exercice:2012
+p114-t032	*:5			exercice:2013
+p114-t032	*:6			exercice:2014
+p114-t032	*:7			exercice:2015
+p114-t032	*:8			exercice:2016
+p114-t032	*:9			exercice:2017
+p114-t032	*:10			exercice:2018
+p114-t032	*:11			exercice:2019
+p114-t032	*:12			exercice:2020
+p114-t032	*:13			exercice:2021
+p114-t032	*:14			exercice:2022
+p114-t032	*:15			exercice:2023
+p114-t032	*:16			exercice:2024
+p114-t032	*:17			exercice:2025
+p114-t032	1:*			dispositif:participations-forfaitaires grandeur:montant-du unite:euro
+p114-t032	2:*			dispositif:franchises-medicales grandeur:montant-du unite:euro
+p114-t032	3:*			dispositif:franchises-et-participations-forfaitaires grandeur:part-de-l-ondam unite:pourcentage
+p114-t032	4:*			grandeur:depenses-de-l-ondam unite:euro
+p114-t032	1:1	602000000	1000000	
+p114-t032	1:2	607000000	1000000	
+p114-t032	1:3	618000000	1000000	
+p114-t032	1:4	623000000	1000000	
+p114-t032	1:5	622000000	1000000	
+p114-t032	1:6	627000000	1000000	
+p114-t032	1:7	628000000	1000000	
+p114-t032	1:8	632000000	1000000	
+p114-t032	1:9	639000000	1000000	
+p114-t032	1:10	640000000	1000000	
+p114-t032	1:11	647000000	1000000	
+p114-t032	1:12	659000000	1000000	
+p114-t032	1:13	759000000	1000000	
+p114-t032	1:14	727000000	1000000	
+p114-t032	1:15	692000000	1000000	
+p114-t032	1:16	1019000000	1000000	
+p114-t032	1:17	1215000000	1000000	
+p114-t032	2:1	877000000	1000000	
+p114-t032	2:2	860000000	1000000	
+p114-t032	2:3	852000000	1000000	
+p114-t032	2:4	858000000	1000000	
+p114-t032	2:5	861000000	1000000	
+p114-t032	2:6	869000000	1000000	
+p114-t032	2:7	856000000	1000000	
+p114-t032	2:8	850000000	1000000	
+p114-t032	2:9	856000000	1000000	
+p114-t032	2:10	862000000	1000000	
+p114-t032	2:11	859000000	1000000	
+p114-t032	2:12	835000000	1000000	
+p114-t032	2:13	872000000	1000000	
+p114-t032	2:14	896000000	1000000	
+p114-t032	2:15	896000000	1000000	
+p114-t032	2:16	1214000000	1000000	
+p114-t032	2:17	1281000000	1000000	
+p114-t032	3:1	1		
+p114-t032	3:2	1		
+p114-t032	3:3	1		
+p114-t032	3:4	0.9		
+p114-t032	3:5	0.9		
+p114-t032	3:6	0.9		
+p114-t032	3:7	0.9		
+p114-t032	3:8	0.9		
+p114-t032	3:9	0.8		
+p114-t032	3:10	0.8		
+p114-t032	3:11	0.8		
+p114-t032	3:12	0.7		
+p114-t032	3:13	0.7		
+p114-t032	3:14	0.7		
+p114-t032	3:15	0.7		
+p114-t032	3:16	0.9		
+p114-t032	3:17	1		
+p114-t032	4:1	158173000000	1000000	
+p114-t032	4:2	161918000000	1000000	
+p114-t032	4:3	166293000000	1000000	
+p114-t032	4:4	169991000000	1000000	
+p114-t032	4:5	173665000000	1000000	
+p114-t032	4:6	177888000000	1000000	
+p114-t032	4:7	181839000000	1000000	
+p114-t032	4:8	185158000000	1000000	
+p114-t032	4:9	190700000000	1000000	
+p114-t032	4:10	195137000000	1000000	
+p114-t032	4:11	200268000000	1000000	
+p114-t032	4:12	219437000000	1000000	
+p114-t032	4:13	239785000000	1000000	
+p114-t032	4:14	246883000000	1000000	
+p114-t032	4:15	248365000000	1000000	
+p114-t032	4:16	256373000000	1000000	
+p114-t032	4:17	265408000000	1000000	
+p141-t006	*			edition:2025 exercice:2024 financeur:menages grandeur:depense publication:placss statut:realisation
+p141-t006	*:1			unite:euro-par-habitant
+p141-t006	*:2			calcul:part repartition:financeur
+p141-t006	1:*			soin:dispositifs-medicaux
+p141-t006	2:*			soin:medicaments-en-ambulatoire
+p141-t006	3:*			soin:soins-ambulatoires
+p141-t006	4:*			soin:soins-hospitaliers
+p141-t006	0:1	292		soin:consommation-de-soins-et-de-biens-medicaux
+p141-t006	1:1	55		
+p141-t006	1:2	17		
+p141-t006	2:1	63		
+p141-t006	2:2	13		
+p141-t006	3:1	133		
+p141-t006	3:2	12		
+p141-t006	4:1	40		
+p141-t006	4:2	2		
+p145-t006	*			calcul:part edition:2025 grandeur:depense publication:placss repartition:financeur soin:consommation-de-soins-et-de-biens-medicaux statut:realisation
+p145-t006	*:1			exercice:2014
+p145-t006	*:2			exercice:2020
+p145-t006	*:3			exercice:2021
+p145-t006	*:4			exercice:2022
+p145-t006	*:5			exercice:2023
+p145-t006	*:6			exercice:2024
+p145-t006	0:*			financeur:securite-sociale
+p145-t006	1:*			financeur:etat
+p145-t006	2:*			financeur:organismes-complementaires
+p145-t006	3:*			financeur:menages
+p145-t006	0:1	76		
+p145-t006	0:2	77.3		
+p145-t006	0:3	78.6		
+p145-t006	0:4	79		
+p145-t006	0:5	79.1		
+p145-t006	0:6	78.7		
+p145-t006	1:1	1.8		
+p145-t006	1:2	2.8		
+p145-t006	1:3	0.9		
+p145-t006	1:4	0.7		
+p145-t006	1:5	0.7		
+p145-t006	1:6	0.7		
+p145-t006	2:1	12.7		
+p145-t006	2:2	12		
+p145-t006	2:3	12.5		
+p145-t006	2:4	12.3		
+p145-t006	2:5	12.5		
+p145-t006	2:6	12.8		
+p145-t006	3:1	9.5		
+p145-t006	3:2	7.9		
+p145-t006	3:3	8		
+p145-t006	3:4	8		
+p145-t006	3:5	7.7		
+p145-t006	3:6	7.8		
+p149-t007	*			grandeur:volume panier:100-pour-cent-sante statut:realisation
 p149-t007	*:2			calcul:part soin:audioprotheses
 p149-t007	*:3			calcul:part soin:equipements-d-optique
 p149-t007	*:4			calcul:part soin:protheses-dentaires
@@ -286,7 +425,7 @@ p149-t007	26:4	55.7
 p149-t007	27:2	36.7		
 p149-t007	27:3	22.1		
 p149-t007	27:4	54.9		
-p151-t008	*			grandeur:beneficiaires
+p151-t008	*			grandeur:beneficiaires statut:realisation
 p151-t008	*:1			panier:100-pour-cent-sante soin:audioprotheses unite:personne
 p151-t008	*:2			soin:audioprotheses unite:personne
 p151-t008	*:3			calcul:part panier:100-pour-cent-sante soin:audioprotheses

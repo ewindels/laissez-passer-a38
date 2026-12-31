@@ -678,19 +678,19 @@ Elle dépend d’une part de l’évolution des dépenses brutes et d’autre pa
 <!-- tableau id=p026-t195 pages=26 -->
 - **Titre** : soins de ville remboursés par le régime général
 
-| En M€ (courants) | 02/01 | 03/02 | Évolutions 04/03 | annuelles TCAM 2003/1997 | Prévision 05/04 |
+| En M€ (courants) | Évolutions annuelles › 02/01 | Évolutions annuelles › 03/02 | Évolutions annuelles › 04/03 | Évolutions annuelles › TCAM 2003/1997 | Évolutions annuelles › Prévision 05/04 |
 | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 7,7% | 7,1% | 4,3% | 6,8% | 3,2% |
 | Dont |  |  |  |  |  |
-| › Honoraires privés | 5,3% | 6,4% | 2,8% | 4,0% | 3,3% |
-| ›› Honoraires paramédicaux | 9,6% | 8,1% | 4,1% | 6,9% | 4,4% |
-| ›› Laboratoires | 10,8% | 9,4% | 5,4% | 6,8% | 0,5% |
-| ›› Transports de malades | 9,4% | 8,2% | 8,0% | 8,9% | 6,0% |
-| ›› Médicaments | 6,6% | 6,7% | 6,4% | 7,9% | 3,7% |
-| ›› Dont remboursés à 100% | 11,7% | 11,4% | 11,5% | 11,3% | 6,5% |
-| ›› Dont remboursés à 35% et 65% | 1,5% | 1,5% | 0,1% | 4,7% | 0,1% |
-| ›› Indemnités journalières | 10,9% | 6,6% | -0,5% | 8,2% | -0,3% |
-| › Dispositifs médicaux | 11,8% | 9,9% | 11,6% | 15,9% | 8,1% |
+| Honoraires privés | 5,3% | 6,4% | 2,8% | 4,0% | 3,3% |
+| Honoraires paramédicaux | 9,6% | 8,1% | 4,1% | 6,9% | 4,4% |
+| Laboratoires | 10,8% | 9,4% | 5,4% | 6,8% | 0,5% |
+| Transports de malades | 9,4% | 8,2% | 8,0% | 8,9% | 6,0% |
+| Médicaments | 6,6% | 6,7% | 6,4% | 7,9% | 3,7% |
+| › Dont remboursés à 100% | 11,7% | 11,4% | 11,5% | 11,3% | 6,5% |
+| › Dont remboursés à 35% et 65% | 1,5% | 1,5% | 0,1% | 4,7% | 0,1% |
+| Indemnités journalières | 10,9% | 6,6% | -0,5% | 8,2% | -0,3% |
+| Dispositifs médicaux | 11,8% | 9,9% | 11,6% | 15,9% | 8,1% |
 
 - **Source** : Rapport de la Commission des Comptes (septembre 2005)
 <!-- /tableau -->
@@ -725,12 +725,9 @@ L’analyse, menée pour 2003 à partir d’un échantillon très représentatif
 
 Une grosse moitié des dépassements serait prise en charge par les OC. Les 4/5èmes de cette prise en charge concerneraient les prothèses dentaires et l’optique. S’agissant des honoraires médicaux, la part des OC représenterait environ 4% de leurs prestations et de l’ordre du tiers des dépassements d’honoraires.
 
-<!-- tableau id=p027-t536 pages=27 -->
-|  |
-| --- |
-| d) Dans ses avis du 24 février et du 27 octobre 2005, le Haut Conseil a fait une évaluation des charges de prestations des OC |
-| Résumé de l’avis du 24 février 2005 1. Le Haut Conseil montre tout d’abord que la réforme de l’été 2004 ne devrait se traduire que par des hausses modérées des charges  des complémentaires. Il y a sur les deux ou trois prochaines années une « marche d’escalier » de l’ordre de 4 points qui viendra alourdir les dépenses des complémentaires en plus de la tendance de la dépense de soins dont le Haut Conseil espère qu’elle connaîtra une inflexion significative. |
-<!-- /tableau -->
+d) Dans ses avis du 24 février et du 27 octobre 2005, le Haut Conseil a fait une évaluation des charges de prestations des OC
+
+Résumé de l’avis du 24 février 2005 1. Le Haut Conseil montre tout d’abord que la réforme de l’été 2004 ne devrait se traduire que par des hausses modérées des charges  des complémentaires. Il y a sur les deux ou trois prochaines années une « marche d’escalier » de l’ordre de 4 points qui viendra alourdir les dépenses des complémentaires en plus de la tendance de la dépense de soins dont le Haut Conseil espère qu’elle connaîtra une inflexion significative.
 
 [^31]: 31 les proportions indiquées sont relatives aux contrats qui prennent en charge l’intégralité du prix de la séance
 
@@ -1303,18 +1300,14 @@ Consultations hors parcours de soins (3)
 <!-- tableau id=p054-t415 pages=54 -->
 - **Titre** : c) La répartition des actes techniques et cliniques dans et hors parcours de soins
 
-|  | Nb Actes soumis à la Modulation du | Nb Actes soumis au Parcours de | Nb actes soumis au plafonnement de | % Actes soumis à la Modulation du | % Actes soumis au plafonnement de |
+|  | Nb Actes soumis à la Modulation du Ticket Modérateur | Nb Actes soumis au Parcours de Soins | Nb actes soumis au plafonnement de 2,50€ | % Actes soumis à la Modulation du Ticket Modérateur / Actes soumis au Parcours de Soins | % Actes soumis au plafonnement de 2,50€ / Actes soumis au MTM |
 | --- | --- | --- | --- | --- | --- |
-|  | Ticket Modérateur | Soins | 2,50€ | Ticket Modérateur | 2,50€ / Actes |
-|  |  |  |  | / Actes soumis au | soumis au MTM |
-|  |  |  |  | Parcours de Soins |  |
 | Janvier | 3 932 382 | 37 478 212 | 731 927 | 10,49% | 18,61% |
 | Février | 4 525 701 | 48 959 016 | 865 865 | 9,24% | 19,13% |
 | Mars | 5 294 403 | 66 954 734 | 1 011 481 | 7,91% | 19,10% |
 | Avril | 3 852 588 | 55 450 469 | 722 425 | 7,00% | 18,93% |
 | Mai | 3 425 273 | 53 439 743 | 619 503 | 6,41% | 18,09% |
-| Cumul depuis le | 21 030 347 | 262 282 174 | 3 951 201 | 8,02% | 18,79% |
-| 1er janvier 2006 |  |  |  |  |  |
+| Cumul depuis le 1er janvier 2006 | 21 030 347 | 262 282 174 | 3 951 201 | 8,02% | 18,79% |
 
 - **Source** : CNAMTS
 <!-- /tableau -->
@@ -1409,11 +1402,7 @@ Nombre et motif de saisines des conciliateurs
 
 1200
 
-<!-- tableau id=p058-t280 pages=58 -->
-|  |
-| --- |
-| mars-avr-05 mai-05 juin-05 juil-05 août-sept-oct-05 nov-05 déc-05 janv-06 févr-06 mars-avr-06 mai-06 05 05 05 06 |
-<!-- /tableau -->
+mars-avr-05 mai-05 juin-05 juil-05 août-sept-oct-05 nov-05 déc-05 janv-06 févr-06 mars-avr-06 mai-06
 
 1000
 

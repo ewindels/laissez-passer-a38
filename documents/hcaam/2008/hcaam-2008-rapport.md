@@ -1056,12 +1056,9 @@ Les OC qui cantonnent la tarification à l’âge - les apports de la loi Evin L
 
 *comme indiqué dans la section 1, le régime récemment adopté pour les fonctionnaires de l’état limite l’éventuel financement de l’employeur aux contrats solidaires. Une des conditions ainsi posées est que la cotisation des seniors ne doit pas être supérieure à trois fois celle des plus jeunes.
 
-<!-- tableau id=p040-t281 pages=40 -->
-|  |
-| --- |
-| b) Sur les ménages modestes puisqu’à la différence de l’AMO la tarification de la majorité des OC est indépendante du revenu |
-| Les OC qui tiennent compte du revenu dans la cotisation des ménages. C’est le cas - de certaines mutuelles de la fonction publique. C’est la règle retenue notamment à la MGEN (dont les cotisations sont fixées à 2,5% du traitement indiciaire brut pour les actifs avec un plafond à 4000€ bruts/mois et 2,9% sur les retraités avec le même plafond) : plus de 3M de personnes couvertes - d’une minorité de contrats collectifs en entreprise (31% selon l’enquête de l’IRDES) |
-<!-- /tableau -->
+b) Sur les ménages modestes puisqu’à la différence de l’AMO la tarification de la majorité des OC est indépendante du revenu
+
+Les OC qui tiennent compte du revenu dans la cotisation des ménages. C’est le cas - de certaines mutuelles de la fonction publique. C’est la règle retenue notamment à la MGEN (dont les cotisations sont fixées à 2,5% du traitement indiciaire brut pour les actifs avec un plafond à 4000€ bruts/mois et 2,9% sur les retraités avec le même plafond) : plus de 3M de personnes couvertes - d’une minorité de contrats collectifs en entreprise (31% selon l’enquête de l’IRDES)
 
 c) Sur les ménages sans couverture complémentaire qui auront à supporter directement l’augmentation du reste à charge (il s’agit largement de ménages modestes) : environ 5M de personnes.
 
@@ -2468,8 +2465,10 @@ Il permet un abaissement substantiel du coût des cotisations pour les acteurs i
 <!-- tableau id=p096-t125 pages=96 -->
 - **Titre** : ANNEXE 1 - LES EXONERATIONS DE COTISATIONS
 
-| (en Md€) Allégements généraux Exonérations heures supplémentaires | 2004 16,1 | 2005 16,5 | 2006 18,5 | 2007 20,6 0,6 | 2008 21,9 3,3 |
+| (en Md€) | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
+| Allégements généraux | 16,1 | 16,5 | 18,5 | 20,6 | 21,9 |
+| Exonérations heures supplémentaires |  |  |  | 0,6 | 3,3 |
 | Rachat de RTT |  |  |  |  | 0,4 |
 | Mesures ciblées compensées | 2,3 | 2,5 | 3,1 | 3,9 | 3,7 |
 | Total mesures compensées | 18,4 | 19,0 | 21,6 | 25,2 | 29,3 |
@@ -2484,23 +2483,31 @@ Il permet un abaissement substantiel du coût des cotisations pour les acteurs i
 # ANNEXE 2 - LES PRESTATIONS DU REGIME LOCAL D’ALSACE-MOSELLE
 
 <!-- tableau id=p098-t129 pages=98 -->
-| Dans les établissements de santé Hospitalisation pour actes thérapeutiques importants (actes > K50) ou séjours > 30 jours Hospitalisation pour actes < K50 ou séjours < 30 jours Soins externes : - honoraires des praticiens - honoraires des auxiliaires médicaux Transport - transfert Forfait journalier hospitalier | Régime général › 100% 80% 70% 60% 100% - | Régime local › Prise en charge du forfait de 18€ pour les actes > 91€ (hospitaliers ou ambulatoires) 100% 90% 90% 100% 100% |
+|  | Régime général | Régime local |
 | --- | --- | --- |
+| Dans les établissements de santé |  |  |
+| › Hospitalisation pour actes thérapeutiques importants (actes > K50) ou séjours > 30 jours | 100% | Prise en charge du forfait de 18€ pour les actes > 91€ (hospitaliers ou ambulatoires) |
+| › Hospitalisation pour actes < K50 ou séjours < 30 jours | 80% | 100% |
+| › Soins externes : |  |  |
+| ›› honoraires des praticiens | 70% | 90% |
+| ›› honoraires des auxiliaires médicaux | 60% | 90% |
+| › Transport - transfert | 100% | 100% |
+| › Forfait journalier hospitalier | - | 100% |
 | Hors établissements de santé |  |  |
 | › Honoraires des praticiens | 70% | 90% |
-| ›› Honoraires des auxiliaires médicaux | 60% | 90% |
-| ›› Médicaments à vignette blanche | 65% | 90% |
-| ›› Médicaments à vignette bleue | 35% | 80% |
+| › Honoraires des auxiliaires médicaux | 60% | 90% |
+| › Médicaments à vignette blanche | 65% | 90% |
+| › Médicaments à vignette bleue | 35% | 80% |
 | › Médicaments reconnus irremplaçables et particulièrement coûteux | 100% | 100% |
-| ›› Préparations magistrales et produits de la pharmacopée | 65% | 90% |
-| ›› Transport | 65% | 100% |
-| ›› Analyses et examens de biologie | 60% | 90% |
-| ›› Optique, prothèses auditives, pansements, accessoires, petit appareillage, orthopédie | 65% | 90% |
+| › Préparations magistrales et produits de la pharmacopée | 65% | 90% |
+| › Transport | 65% | 100% |
+| › Analyses et examens de biologie | 60% | 90% |
+| › Optique, prothèses auditives, pansements, accessoires, petit appareillage, orthopédie | 65% | 90% |
 | › Grand appareillage (orthèse, prothèse, VHP) | 100% | 100% |
-| Cures thermales – prestations légales |  |  |
-| › -forfait thermal | 65% | 90% |
-| ›› -honoraires prestations supplémentaires | 70% | 90% |
-| › -frais de transport et frais d’hébergement | 65% | 65% |
+| › Cures thermales – prestations légales |  |  |
+| ›› forfait thermal | 65% | 90% |
+| ›› honoraires prestations supplémentaires | 70% | 90% |
+| ›› frais de transport et frais d’hébergement | 65% | 65% |
 <!-- /tableau -->
 
 <!-- p. 100 -->

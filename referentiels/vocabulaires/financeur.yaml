@@ -47,3 +47,26 @@ valeurs:
   fonds-d-intervention-regional:
     nom: "Fonds d'intervention régional (FIR)"
     # le fonds que gèrent les agences régionales de santé
+  ensemble-des-administrations-publiques:
+    nom: "Ensemble des administrations publiques"
+    # sécurité sociale comprise
+  regimes-obligatoires-d-assurance-maladie:
+    nom: "Régimes obligatoires d'assurance maladie"
+    # sans la CMU complémentaire, comptée avec l'État dans les REPSS
+  etat-collectivites-locales-et-cmu-c:
+    nom: "État, collectivités locales et CMU complémentaire"
+    # fonds CMU, ou organismes de base au titre de la CMU-C
+  etat-et-collectivites-locales:
+    nom: "État et collectivités locales"
+  financeurs-prives:
+    nom: "Financeurs privés"
+    # organismes complémentaires et ménages
+  mutuelles:
+    nom: "Mutuelles"
+  societes-d-assurance:
+    nom: "Sociétés d'assurance"
+  institutions-de-prevoyance:
+    nom: "Institutions de prévoyance"
+  entreprises:
+    nom: "Entreprises"
+    # ce que les entreprises financent directement dans les comptes de la santé

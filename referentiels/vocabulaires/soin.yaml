@@ -89,3 +89,33 @@ valeurs:
     nom: "Consultations de médecins spécialistes"
   consultations-externes-et-aux-urgences:
     nom: "Consultations externes et aux urgences à l'hôpital"
+  consommation-de-soins-et-de-biens-medicaux:
+    nom: "Consommation de soins et de biens médicaux (CSBM)"
+    # comptes de la santé : hôpital, soins de ville, transports, médicaments et dispositifs médicaux ; sans les soins de longue durée ni la prévention
+  depense-courante-de-sante-au-sens-international:
+    nom: "Dépense courante de santé au sens international (DCSi)"
+    # la CSBM, les soins de longue durée, la prévention et la gestion du système de santé
+  soins-hospitaliers:
+    nom: "Soins hospitaliers"
+  soins-hospitaliers-publics:
+    nom: "Soins hospitaliers publics"
+  soins-hospitaliers-prives:
+    nom: "Soins hospitaliers privés"
+  soins-courants-en-ville:
+    nom: "Soins courants en ville"
+  activites-techniques-et-auxiliaires:
+    nom: "Activités techniques et auxiliaires"
+    # biologie, imagerie et transports sanitaires, dans les comptes de la santé
+  biens-medicaux:
+    nom: "Biens médicaux"
+  medicaments-en-ambulatoire:
+    nom: "Médicaments en ambulatoire"
+  soins-de-longue-duree:
+    nom: "Soins de longue durée"
+  prevention:
+    nom: "Prévention"
+  gestion-du-systeme-de-sante:
+    nom: "Gestion du système de santé"
+  soins-ambulatoires:
+    nom: "Soins ambulatoires"
+    # soins courants en ville, activités techniques et auxiliaires

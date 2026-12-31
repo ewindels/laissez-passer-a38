@@ -1937,8 +1937,7 @@ Indicateur n°1-2 : Financement des dépenses de santé et reste à charge des m
 | Part de la CSBM fiancée par les administrations publiques (en %) | 77,9 | 78,1 | 77,6 | 77,6 | 77,0 | 77,0 | 77,0 | 76,7 | Pas de diminution |
 | › - régimes obligatoires d’assurance maladie | 76,7 | 76,8 | 76,3 | 76,3 | 75,7 | 75,8 | 75,7 | 75,5 |  |
 | › - État, le Fonds CMU, les collectivités locales | 1,2 | 1,2 | 1,3 | 1,3 | 1,2 | 1,2 | 1,2 | 1,3 |  |
-| Part de la CSBM financée par |  |  |  |  |  |  |  |  |  |
-| des acteurs privés (en %) | 22,1 | 21,9 | 22,4 | 22,4 | 23,0 | 23,0 | 23,0 | 23,3 |  |
+| Part de la CSBM financée par des acteurs privés (en %) | 22,1 | 21,9 | 22,4 | 22,4 | 23,0 | 23,0 | 23,0 | 23,3 |  |
 | › - opérateurs de couvertures maladie complémentaires | 12,4 | 13,0 | 13,0 | 13,1 | 13,3 | 13,4 | 13,5 | 13,7 |  |
 | › - ménages (reste à charge) | 9,7 | 9,0 | 9,4 | 9,3 | 9,7 | 9,6 | 9,6 | 9,6 |  |
 | Ensemble | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |  |

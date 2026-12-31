@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p020	*			edition:2008 exercice:2008 grandeur:economie publication:rapport statut:prevision unite:euro
+p020	en moyenne de 16,4€/an ([600M€]/36,6M)	600000000	1000000	dispositif:participations-forfaitaires
+p020	en moyenne de 27€/an ([850M€]/31)	850000000	1000000	dispositif:franchises-medicales
+p020	les sommes en jeu sont évaluées à près de [1,5Md€]	1500000000	1000000000	dispositif:franchises-et-participations-forfaitaires
