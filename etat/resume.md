@@ -4,18 +4,18 @@
 
 ## Points
 
-- 594030 points dans 1279 documents ; 437263 valeurs distinctes, dont 111687 imprimées plus d'une fois.
+- 594030 points dans 1279 documents ; 437257 valeurs distinctes, dont 111693 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-127755 anomalies dans 3666 documents : 127752 à examiner, 3 venant de la source (`errata` sans `correct`).
+127753 anomalies dans 3665 documents : 127750 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
 | `action-en-texte` | 2306 | 0 | 189 |
 | `caractere-prive` | 160 | 0 | 68 |
-| `cascade-de-niveaux` | 497 | 0 | 268 |
+| `cascade-de-niveaux` | 496 | 0 | 267 |
 | `cellules-indiscernables` | 60 | 0 | 32 |
 | `chevron-seul` | 15997 | 0 | 2191 |
 | `contradiction` | 149 | 3 | 147 |
@@ -31,7 +31,7 @@
 | `pied-de-tableau-hors-bloc` | 751 | 0 | 561 |
 | `plusieurs-montants` | 4973 | 0 | 1206 |
 | `rangee-coupee` | 995 | 0 | 515 |
-| `saut-niveau-titre` | 49971 | 0 | 3347 |
+| `saut-niveau-titre` | 49970 | 0 | 3346 |
 | `sommaire-en-tableau` | 1 | 0 | 1 |
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |
