@@ -102,3 +102,7 @@ valeurs:
     nom: Hectare par million d'euros
   euro-par-heure:
     nom: Euro par heure
+  tonne-d-equivalent-co2:
+    nom: "Tonne d'équivalent CO2"
+  tonne-de-co2:
+    nom: Tonne de CO2

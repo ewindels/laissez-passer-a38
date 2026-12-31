@@ -1,0 +1,6 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:composante-carbone grandeur:tarif unite:euro-par-tonne-de-co2
+p015	*			scenario:trajectoire-de-la-loi-de-transition-energetique
+p015	/tonne CO2 en 2020 et [100 €] en 2030	100		exercice:2030
+p015	celle-ci devait atteindre [56 €]/tonne CO2 en 2020	56		exercice:2020
+p075	l’actuelle composante carbone ([44,6 €]/tCO2)	44.6		exercice:2024 statut:realisation

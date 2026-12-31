@@ -22,16 +22,9 @@ errata: []
 
 # 1
 
-Graphique 1 : émissions de CO2 liées à la combustion d’énergie en France entre 1990 et 2023
-
-En MtCO2 (données corrigées des variations climatiques sauf indication contraire)
-
-Note : les émissions liées à la consommation d’électricité ou de chaleur sont calculées en multipliant la consommation par un facteur d’émission calculé sur l’ensemble de la production d’électricité (voir méthodologie en annexe).
-
-Champ : France hors DROM.
-
 <!-- tableau id=p001-t029 feuille=1 plage=A29:AI39 -->
-- **Titre** : Source : calculs SDES
+- **Titre** : Graphique 1 : émissions de CO2 liées à la combustion d’énergie en France entre 1990 et 2023
+- **Unité** : En MtCO2 (données corrigées des variations climatiques sauf indication contraire)
 
 | Émissions directes par secteur | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -45,6 +38,10 @@ Champ : France hors DROM.
 | Total des émissions directes et induites | 330,8 | 341,2 | 336,7 | 322,0 | 323,3 | 325,9 | 329,7 | 331,6 | 347,4 | 346,5 | 347,5 | 351,8 | 352,1 | 348,7 | 348,5 | 354,2 | 347,9 | 342,9 | 333,5 | 318,8 | 315,8 | 312,2 | 311,1 | 309,0 | 291,3 | 292,1 | 290,3 | 296,4 | 284,4 | 278,0 | 251,8 | 269,4 | 267,2 | 242,7 |
 | Induites par l'électricité et la chaleur | 37,4 | 44,4 | 36,2 | 26,7 | 25,9 | 29,1 | 30,4 | 28,2 | 39,7 | 35,9 | 40,0 | 36,1 | 39,0 | 41,4 | 41,4 | 49,6 | 46,3 | 47,9 | 43,9 | 45,4 | 46,3 | 35,3 | 39,8 | 38,7 | 27,3 | 29,6 | 32,3 | 36,3 | 27,5 | 26,9 | 24,6 | 26,9 | 30,6 | 21,1 |
 | Complément branche énergie | 39,6 | 27,8 | 16,6 | 26,3 | 14,1 | 18,6 | 28,1 | 15,0 | 20,6 | 16,5 | 13,7 | 20,9 | 27,0 | 26,0 | 27,8 | 24,0 | 21,4 | 25,0 | 26,8 | 27,1 | 20,9 | 31,1 | 19,7 | 14,4 | 21,7 | 22,5 | 17,2 | 16,8 | 18,1 | 20,8 | 13,5 | 4,8 | 8,1 | 18,4 |
+
+- **Note** : Note : les émissions liées à la consommation d’électricité ou de chaleur sont calculées en multipliant la consommation par un facteur d’émission calculé sur l’ensemble de la production d’électricité (voir méthodologie en annexe).
+- **Note** : Champ : France hors DROM.
+- **Source** : calculs SDES
 <!-- /tableau -->
 
 # 2

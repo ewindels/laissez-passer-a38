@@ -130,6 +130,7 @@ p273-t071	2:1	11.8
 p273-t071	2:2	3040		
 p273-t071	3:1	100		
 p273-t071	3:2	5150		
+p297	qui est gelée depuis 2018 à [44,6 €]/tCO₂	44.6		dispositif:composante-carbone grandeur:tarif periode:2018-2025 unite:euro-par-tonne-de-co2
 p299-t519	*			dispositif:composante-carbone edition:2026 grandeur:recette-nette impot:accise-sur-les-energies publication:plf unite:euro
 p299-t519	0:1	1300000000	1000000000	exercice:2014
 p299-t519	0:2	2600000000	1000000000	exercice:2015

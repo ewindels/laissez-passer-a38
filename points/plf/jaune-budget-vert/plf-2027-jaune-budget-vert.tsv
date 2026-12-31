@@ -1,5 +1,6 @@
 lieu	position	valeur	facteur	tags
 *	*			statut:realisation
+p251	restées stables depuis lors, à [44,6 €]/tCO2	44.6		dispositif:composante-carbone exercice:2025 grandeur:tarif unite:euro-par-tonne-de-co2
 p266	*			dispositif:cheque-energie-campagne-annuelle exercice:2025
 p266	En 2025, [3,8] millions de ménages ont reçu automatiquement	3800000	1000000	grandeur:beneficiaires situation:attribution-automatique unite:menage
 p266	pour un montant total de chèques émis de [635 M€]	635000000	1000000	grandeur:montant-des-cheques-emis unite:euro
@@ -7,6 +8,7 @@ p267	*			dispositif:cheque-energie-campagne-annuelle edition:2027 exercice:2026 
 p267	En 2026, [4,46] millions de ménages ont reçu automatiquement	4460000	1000000	grandeur:beneficiaires situation:attribution-automatique unite:menage
 p267	pour un montant de chèques émis de [18 M€]	18000000	1000000	grandeur:montant-des-cheques-emis situation:attribution-sur-demande unite:euro
 p267	pour un montant de chèques émis de [682 M€]	682000000	1000000	grandeur:montant-des-cheques-emis situation:attribution-automatique unite:euro
+p300	qui est gelée depuis 2018 à [44,6 €]/tCO₂eq	44.6		dispositif:composante-carbone grandeur:tarif periode:2018-2026 unite:euro-par-tonne-de-co2
 p302-t490	*			dispositif:composante-carbone edition:2027 grandeur:recette-nette impot:accise-sur-les-energies publication:plf unite:euro
 p302-t490	0:1	1300000000	1000000000	exercice:2014
 p302-t490	0:2	2600000000	1000000000	exercice:2015

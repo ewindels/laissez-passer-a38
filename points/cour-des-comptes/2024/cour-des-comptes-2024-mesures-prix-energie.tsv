@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:composante-carbone grandeur:tarif statut:realisation unite:euro-par-tonne-de-co2
+p110	un prix du carbone de [44,6 €]/tCO2	44.6		periode:2018-2024
+p197	à hauteur actuellement de [44,6 €]/tCO2	44.6		exercice:2024
