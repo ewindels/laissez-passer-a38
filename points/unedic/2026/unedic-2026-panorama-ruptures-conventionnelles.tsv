@@ -1,0 +1,7 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2026 exercice:2024 publication:rapport statut:realisation
+p004	Environ [7 600] contrats étaient concernés	7600		dispositif:rupture-conventionnelle-collective grandeur:contrats-concernes unite:nombre
+p010	*			grandeur:ouvertures-de-droit prestation:allocations-d-assurance-chomage unite:nombre
+p010	En 2024, [375 000] droits en ARE	375000		dispositif:rupture-conventionnelle-individuelle
+p010	en 2024, [5 000] droits ont été ouverts	5000		dispositif:rupture-conventionnelle-collective
+p011	individuelles s’élèvent à [9,4 Md€], soit	9400000000	1000000000	dispositif:rupture-conventionnelle-individuelle grandeur:depense prestation:allocations-d-assurance-chomage unite:euro

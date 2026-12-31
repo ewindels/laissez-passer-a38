@@ -728,3 +728,10 @@ valeurs:
   mission-d-interet-general-du-service-national-universel:
     nom: Mission d'intérêt général du service national universel
     # la deuxième phase, après le séjour de cohésion
+  rupture-conventionnelle-individuelle:
+    nom: Rupture conventionnelle individuelle
+    # secteur privé, homologuée par l'administration, depuis août 2008 ; ni les ruptures conventionnelles
+    # collectives, ni celles de la fonction publique
+  rupture-conventionnelle-collective:
+    nom: Rupture conventionnelle collective
+    # par accord collectif validé par l'administration, depuis 2018
