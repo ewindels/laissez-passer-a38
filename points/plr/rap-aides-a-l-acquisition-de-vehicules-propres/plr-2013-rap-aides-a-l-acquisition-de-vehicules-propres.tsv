@@ -1,4 +1,10 @@
 lieu	position	valeur	facteur	tags
+p010	*			exercice:2013 produit:voitures-particulieres-neuves statut:realisation unite:vehicule
+p010	avec [1 746 260] voitures particulières immatriculées en 2013	1746260		grandeur:immatriculations
+p010	dont seulement [290 193] véhicules malussés	290193		grandeur:redevables impot:malus-automobile
+p010-t242	*			budget:comptes-speciaux exercice:2013 grandeur:recette impot:malus-automobile ligne-recette:01 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p010-t242	0:1	403600000		etape:lfi
+p010-t242	0:2	276612762		etape:execution
 p012-t242	*			budget:comptes-speciaux etape:execution mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p012-t242	*:1			exercice:2012 grandeur:ae maquette:2013
 p012-t242	*:2			exercice:2013 grandeur:ae

@@ -1,4 +1,7 @@
 lieu	position	valeur	facteur	tags
+p010-t242	*			budget:comptes-speciaux exercice:2012 grandeur:recette impot:malus-automobile ligne-recette:01 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p010-t242	0:1	234000000		etape:lfi
+p010-t242	0:2	236307632		etape:execution
 p012-t242	*			budget:comptes-speciaux etape:execution exercice:2012 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p012-t242	*:2			grandeur:ae
 p012-t242	*:4			grandeur:cp

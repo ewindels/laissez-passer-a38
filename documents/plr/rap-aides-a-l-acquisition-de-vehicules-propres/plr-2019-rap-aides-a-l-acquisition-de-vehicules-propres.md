@@ -185,7 +185,7 @@ Au cours de l’année 2019, le nombre de bonus écologiques versés a été sup
 | Total | 610 000 000 | 493 104 984 | -116 895 016 |
 <!-- /tableau -->
 
-Les recettes du malus automobile, qui sont difficiles à anticiper, se sont révélées nettement inférieures aux prévisions initiales. En 2019, 755 600 véhicules neufs immatriculés ont fait l’objet d’un malus, sur un total de 2  240 302 voitures particulières immatriculées, soit 33,7%.
+Les recettes du malus automobile, qui sont difficiles à anticiper, se sont révélées nettement inférieures aux prévisions initiales. En 2019, 755 600 véhicules neufs immatriculés ont fait l’objet d’un malus, sur un total de 2 240 302 voitures particulières immatriculées, soit 33,7%.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->

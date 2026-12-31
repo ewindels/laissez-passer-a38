@@ -1,4 +1,7 @@
 lieu	position	valeur	facteur	tags
+p010-t243	*			budget:comptes-speciaux exercice:2016 grandeur:recette impot:malus-automobile ligne-recette:01 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p010-t243	0:1	266000000		etape:lfi
+p010-t243	0:2	265580662		etape:execution
 p012-t243	*			budget:comptes-speciaux etape:execution mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p012-t243	*:1			exercice:2015 grandeur:ae maquette:2016
 p012-t243	*:2			exercice:2016 grandeur:ae

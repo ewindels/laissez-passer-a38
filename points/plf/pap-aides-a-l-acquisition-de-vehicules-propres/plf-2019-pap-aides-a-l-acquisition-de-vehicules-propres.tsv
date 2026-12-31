@@ -1,4 +1,24 @@
 lieu	position	valeur	facteur	tags
+p009-t500	*			budget:comptes-speciaux dispositif:grand-plan-d-investissement mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p009-t500	*:2			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin
+p009-t500	*:3			etape:plf exercice:2019
+p009-t500	4:*			grandeur:ae
+p009-t500	5:*			grandeur:cp
+p009-t500	4:2	115000000	1000000	
+p009-t500	4:3	306000000	1000000	
+p009-t500	5:2	115000000	1000000	
+p009-t500	5:3	306000000	1000000	
+p012-t248	*			budget:comptes-speciaux grandeur:recette mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p012-t248	*:1			etape:lfi exercice:2018
+p012-t248	*:2			etape:plf exercice:2019
+p012-t248	0:*			impot:malus-automobile ligne-recette:01
+p012-t248	1:*			ligne-recette:02
+p012-t248	0:1	388000000		
+p012-t248	0:2	570000000		
+p012-t248	1:1	0		
+p012-t248	1:2	0		
+p012-t248	2:1	388000000		
+p012-t248	2:2	570000000		
 p013-t243	*			budget:comptes-speciaux mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p013-t243	*:1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p013-t243	*:2			etape:plf exercice:2019 grandeur:ae
@@ -24,6 +44,31 @@ p013-t243	3:1	122000000
 p013-t243	3:2	306000000		
 p013-t243	3:4	122000000		
 p013-t243	3:5	306000000		
+p014-t243	*			budget:comptes-speciaux mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p014-t243	*:1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p014-t243	*:2			etape:plf exercice:2019 grandeur:ae
+p014-t243	*:4			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p014-t243	*:5			etape:plf exercice:2019 grandeur:cp
+p014-t243	0:*			programme:p791
+p014-t243	1:*			programme:p791 titre:t6
+p014-t243	2:*			programme:p792
+p014-t243	3:*			programme:p792 titre:t6
+p014-t243	0:1	266000000		
+p014-t243	0:2	264000000		
+p014-t243	0:4	266000000		
+p014-t243	0:5	264000000		
+p014-t243	1:1	266000000		
+p014-t243	1:2	264000000		
+p014-t243	1:4	266000000		
+p014-t243	1:5	264000000		
+p014-t243	2:1	122000000		
+p014-t243	2:2	306000000		
+p014-t243	2:4	122000000		
+p014-t243	2:5	306000000		
+p014-t243	3:1	122000000		
+p014-t243	3:2	306000000		
+p014-t243	3:4	122000000		
+p014-t243	3:5	306000000		
 p017-t540	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p791 publication:plf
 p017-t540	0:2	110.4		edition:2019 exercice:2016 statut:realisation
 p017-t540	0:3	110.9		edition:2019 exercice:2017 statut:realisation
@@ -43,6 +88,25 @@ p019-t259	1:1	266000000		programme:p791
 p019-t395	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:aides-a-l-acquisition-de-vehicules-propres titre:t6 unite:euro
 p019-t395	0:1	266000000		action:p791-01
 p019-t395	1:1	266000000		programme:p791
+p020-t237	*			budget:comptes-speciaux mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p020-t237	*:1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p020-t237	*:2			etape:plf exercice:2019 grandeur:ae
+p020-t237	*:3			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p020-t237	*:4			etape:plf exercice:2019 grandeur:cp
+p020-t237	0:*			titre:t6
+p020-t237	1:*			categorie-depense:transferts-aux-menages
+p020-t237	0:1	266000000		
+p020-t237	0:2	264000000		
+p020-t237	0:3	266000000		
+p020-t237	0:4	264000000		
+p020-t237	1:1	266000000		
+p020-t237	1:2	264000000		
+p020-t237	1:3	266000000		
+p020-t237	1:4	264000000		
+p020-t237	2:1	266000000		
+p020-t237	2:2	264000000		
+p020-t237	2:3	266000000		
+p020-t237	2:4	264000000		
 p021-t224	*			budget:comptes-speciaux etape:plf exercice:2019 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p021-t224	*:2			grandeur:ae titre:hors-t2
 p021-t224	*:3			grandeur:ae
@@ -58,6 +122,28 @@ p021-t224	1:2	264000000
 p021-t224	1:3	264000000		
 p021-t224	1:5	264000000		
 p021-t224	1:6	264000000		
+p022-t191	*			budget:comptes-speciaux grandeur:restes-a-payer mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 titre:hors-t2 unite:euro
+p022-t191	0:0	6728701		edition:2017 exercice:2017 publication:plr statut:realisation
+p022-t191	0:4	0		edition:2019 exercice:2018 publication:plf statut:prevision
+p023-t222	*			action:p791-01 budget:comptes-speciaux etape:plf exercice:2019 mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p023-t222	*:2			titre:hors-t2
+p023-t222	0:*			grandeur:ae
+p023-t222	1:*			grandeur:cp
+p023-t222	0:2	264000000		
+p023-t222	0:3	264000000		
+p023-t222	1:2	264000000		
+p023-t222	1:3	264000000		
+p023-t498	*			action:p791-01 budget:comptes-speciaux etape:plf exercice:2019 mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p023-t498	*:1			grandeur:ae
+p023-t498	*:2			grandeur:cp
+p023-t498	0:*			titre:t6
+p023-t498	1:*			categorie-depense:transferts-aux-menages
+p023-t498	0:1	264000000		
+p023-t498	0:2	264000000		
+p023-t498	1:1	264000000		
+p023-t498	1:2	264000000		
+p023-t498	2:1	264000000		
+p023-t498	2:2	264000000		
 p027-t260	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres titre:t6 unite:euro
 p027-t260	0:1	306000000		action:p792-01
 p027-t260	1:1	306000000		programme:p792
@@ -70,6 +156,25 @@ p028-t259	1:1	122000000		programme:p792
 p028-t395	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:aides-a-l-acquisition-de-vehicules-propres titre:t6 unite:euro
 p028-t395	0:1	122000000		action:p792-01
 p028-t395	1:1	122000000		programme:p792
+p029-t237	*			budget:comptes-speciaux mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p029-t237	*:1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p029-t237	*:2			etape:plf exercice:2019 grandeur:ae
+p029-t237	*:3			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p029-t237	*:4			etape:plf exercice:2019 grandeur:cp
+p029-t237	0:*			titre:t6
+p029-t237	1:*			categorie-depense:transferts-aux-menages
+p029-t237	0:1	122000000		
+p029-t237	0:2	306000000		
+p029-t237	0:3	122000000		
+p029-t237	0:4	306000000		
+p029-t237	1:1	122000000		
+p029-t237	1:2	306000000		
+p029-t237	1:3	122000000		
+p029-t237	1:4	306000000		
+p029-t237	2:1	122000000		
+p029-t237	2:2	306000000		
+p029-t237	2:3	122000000		
+p029-t237	2:4	306000000		
 p030-t224	*			budget:comptes-speciaux etape:plf exercice:2019 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p030-t224	*:2			grandeur:ae titre:hors-t2
 p030-t224	*:3			grandeur:ae
@@ -85,3 +190,37 @@ p030-t224	1:2	306000000
 p030-t224	1:3	306000000		
 p030-t224	1:5	306000000		
 p030-t224	1:6	306000000		
+p032-t222	*			action:p792-01 budget:comptes-speciaux etape:plf exercice:2019 mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p032-t222	*:2			titre:hors-t2
+p032-t222	0:*			grandeur:ae
+p032-t222	1:*			grandeur:cp
+p032-t222	0:2	306000000		
+p032-t222	0:3	306000000		
+p032-t222	1:2	306000000		
+p032-t222	1:3	306000000		
+p032-t397	*			action:p792-01 budget:comptes-speciaux etape:plf exercice:2019 mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p032-t397	*:1			grandeur:ae
+p032-t397	*:2			grandeur:cp
+p032-t397	0:*			titre:t6
+p032-t397	1:*			categorie-depense:transferts-aux-menages
+p032-t397	0:1	306000000		
+p032-t397	0:2	306000000		
+p032-t397	1:1	306000000		
+p032-t397	1:2	306000000		
+p032-t397	2:1	306000000		
+p032-t397	2:2	306000000		
+p032-t524	*			action:p792-01 budget:comptes-speciaux dispositif:grand-plan-d-investissement mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p032-t524	*:2			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin titre:hors-t2
+p032-t524	*:3			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin
+p032-t524	*:5			etape:plf exercice:2019 titre:hors-t2
+p032-t524	*:6			etape:plf exercice:2019
+p032-t524	0:*			grandeur:ae
+p032-t524	1:*			grandeur:cp
+p032-t524	0:2	115318754		
+p032-t524	0:3	115318754		
+p032-t524	0:5	306000000		
+p032-t524	0:6	306000000		
+p032-t524	1:2	115318754		
+p032-t524	1:3	115318754		
+p032-t524	1:5	306000000		
+p032-t524	1:6	306000000		

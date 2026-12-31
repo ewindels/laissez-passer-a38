@@ -1,5 +1,9 @@
 lieu	position	valeur	facteur	tags
-p004-t566	*			dispositif:bonus-ecologique edition:2024 grandeur:beneficiaires publication:rapport statut:realisation unite:vehicule
+*	*			statut:realisation
+p004	*			exercice:2023
+p004	[685 000] voitures particulières vendues	685000		grandeur:redevables impot:malus-automobile produit:voitures-particulieres-neuves unite:vehicule
+p004	soit [37,7 %] des immatriculations	37.7		indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales unite:pourcentage
+p004-t566	*			dispositif:bonus-ecologique edition:2024 grandeur:beneficiaires publication:rapport unite:vehicule
 p004-t566	*:1			exercice:2018
 p004-t566	*:2			exercice:2019
 p004-t566	*:3			exercice:2020

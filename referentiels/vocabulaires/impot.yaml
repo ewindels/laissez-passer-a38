@@ -132,6 +132,10 @@ valeurs:
     nom: "Taxe sur les titres de séjour et de voyage électroniques"
   taxe-pour-la-gestion-des-certificats-d-immatriculation-des-vehicules:
     nom: "Taxe pour la gestion des certificats d'immatriculation des véhicules"
+  malus-automobile:
+    nom: "Malus automobile"
+    # taxe additionnelle à la taxe sur les certificats d'immatriculation (ligne 1726) : malus CO2 depuis 2008,
+    # avec le malus sur la masse depuis 2022 (la ligne ne les distingue pas)
   droit-du-par-les-entreprises-ferroviaires-pour-l-autorite-de-regulation-des-activites-ferroviaires:
     nom: "Droit dû par les entreprises ferroviaires pour l'autorité de régulation des activités ferroviaires"
   taxe-sur-les-spectacles:

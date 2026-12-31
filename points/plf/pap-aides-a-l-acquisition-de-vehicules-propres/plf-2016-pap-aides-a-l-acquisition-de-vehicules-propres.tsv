@@ -1,4 +1,7 @@
 lieu	position	valeur	facteur	tags
+p010-t243	*			budget:comptes-speciaux grandeur:recette impot:malus-automobile ligne-recette:01 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p010-t243	1:1	0		etape:lfi exercice:2015
+p010-t243	1:2	0		etape:plf exercice:2016
 p011-t243	*			budget:comptes-speciaux mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p011-t243	*:1			etape:lfi exercice:2015 grandeur:ae maquette:2016
 p011-t243	*:2			etape:plf exercice:2016 grandeur:ae
@@ -24,6 +27,31 @@ p011-t243	3:1	28000000
 p011-t243	3:2	30000000		
 p011-t243	3:4	28000000		
 p011-t243	3:5	30000000		
+p012-t243	*			budget:comptes-speciaux mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p012-t243	*:1			etape:lfi exercice:2015 grandeur:ae maquette:2016
+p012-t243	*:2			etape:plf exercice:2016 grandeur:ae
+p012-t243	*:4			etape:lfi exercice:2015 grandeur:cp maquette:2016
+p012-t243	*:5			etape:plf exercice:2016 grandeur:cp
+p012-t243	0:*			programme:p791
+p012-t243	1:*			programme:p791 titre:t6
+p012-t243	2:*			programme:p792
+p012-t243	3:*			programme:p792 titre:t6
+p012-t243	0:1	214150000		
+p012-t243	0:2	236000000		
+p012-t243	0:4	214150000		
+p012-t243	0:5	236000000		
+p012-t243	1:1	214150000		
+p012-t243	1:2	236000000		
+p012-t243	1:4	214150000		
+p012-t243	1:5	236000000		
+p012-t243	2:1	28000000		
+p012-t243	2:2	30000000		
+p012-t243	2:4	28000000		
+p012-t243	2:5	30000000		
+p012-t243	3:1	28000000		
+p012-t243	3:2	30000000		
+p012-t243	3:4	28000000		
+p012-t243	3:5	30000000		
 p015-t415	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p791 publication:plf
 p015-t415	0:2	117		edition:2016 exercice:2013 statut:realisation
 p015-t415	0:3	114		edition:2016 exercice:2014 statut:realisation
@@ -43,6 +71,25 @@ p017-t255	1:1	214150000		programme:p791
 p017-t391	*			budget:comptes-speciaux etape:lfi exercice:2015 grandeur:cp maquette:2016 mission:aides-a-l-acquisition-de-vehicules-propres titre:t6 unite:euro
 p017-t391	0:1	214150000		action:p791-01
 p017-t391	1:1	214150000		programme:p791
+p018-t237	*			budget:comptes-speciaux mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p018-t237	*:1			etape:lfi exercice:2015 grandeur:ae maquette:2016
+p018-t237	*:2			etape:plf exercice:2016 grandeur:ae
+p018-t237	*:3			etape:lfi exercice:2015 grandeur:cp maquette:2016
+p018-t237	*:4			etape:plf exercice:2016 grandeur:cp
+p018-t237	0:*			titre:t6
+p018-t237	1:*			categorie-depense:transferts-aux-menages
+p018-t237	0:1	214150000		
+p018-t237	0:2	236000000		
+p018-t237	0:3	214150000		
+p018-t237	0:4	236000000		
+p018-t237	1:1	214150000		
+p018-t237	1:2	236000000		
+p018-t237	1:3	214150000		
+p018-t237	1:4	236000000		
+p018-t237	2:1	214150000		
+p018-t237	2:2	236000000		
+p018-t237	2:3	214150000		
+p018-t237	2:4	236000000		
 p019-t224	*			budget:comptes-speciaux etape:plf exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p019-t224	*:2			grandeur:ae titre:hors-t2
 p019-t224	*:3			grandeur:ae
@@ -58,6 +105,25 @@ p019-t224	1:2	236000000
 p019-t224	1:3	236000000		
 p019-t224	1:5	236000000		
 p019-t224	1:6	236000000		
+p021-t222	*			action:p791-01 budget:comptes-speciaux etape:plf exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p021-t222	*:2			titre:hors-t2
+p021-t222	0:*			grandeur:ae
+p021-t222	1:*			grandeur:cp
+p021-t222	0:2	236000000		
+p021-t222	0:3	236000000		
+p021-t222	1:2	236000000		
+p021-t222	1:3	236000000		
+p021-t502	*			action:p791-01 budget:comptes-speciaux etape:plf exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p021-t502	*:1			grandeur:ae
+p021-t502	*:2			grandeur:cp
+p021-t502	0:*			titre:t6
+p021-t502	1:*			categorie-depense:transferts-aux-menages
+p021-t502	0:1	236000000		
+p021-t502	0:2	236000000		
+p021-t502	1:1	236000000		
+p021-t502	1:2	236000000		
+p021-t502	2:1	236000000		
+p021-t502	2:2	236000000		
 p025-t255	*			budget:comptes-speciaux etape:plf exercice:2016 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres titre:t6 unite:euro
 p025-t255	0:1	30000000		action:p792-01
 p025-t255	1:1	30000000		programme:p792
@@ -70,6 +136,25 @@ p026-t255	1:1	28000000		programme:p792
 p026-t391	*			budget:comptes-speciaux etape:lfi exercice:2015 grandeur:cp maquette:2016 mission:aides-a-l-acquisition-de-vehicules-propres titre:t6 unite:euro
 p026-t391	0:1	28000000		action:p792-01
 p026-t391	1:1	28000000		programme:p792
+p027-t237	*			budget:comptes-speciaux mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p027-t237	*:1			etape:lfi exercice:2015 grandeur:ae maquette:2016
+p027-t237	*:2			etape:plf exercice:2016 grandeur:ae
+p027-t237	*:3			etape:lfi exercice:2015 grandeur:cp maquette:2016
+p027-t237	*:4			etape:plf exercice:2016 grandeur:cp
+p027-t237	0:*			titre:t6
+p027-t237	1:*			categorie-depense:transferts-aux-menages
+p027-t237	0:1	28000000		
+p027-t237	0:2	30000000		
+p027-t237	0:3	28000000		
+p027-t237	0:4	30000000		
+p027-t237	1:1	28000000		
+p027-t237	1:2	30000000		
+p027-t237	1:3	28000000		
+p027-t237	1:4	30000000		
+p027-t237	2:1	28000000		
+p027-t237	2:2	30000000		
+p027-t237	2:3	28000000		
+p027-t237	2:4	30000000		
 p028-t224	*			budget:comptes-speciaux etape:plf exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
 p028-t224	*:2			grandeur:ae titre:hors-t2
 p028-t224	*:3			grandeur:ae
@@ -85,3 +170,22 @@ p028-t224	1:2	30000000
 p028-t224	1:3	30000000		
 p028-t224	1:5	30000000		
 p028-t224	1:6	30000000		
+p030-t222	*			action:p792-01 budget:comptes-speciaux etape:plf exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p030-t222	*:2			titre:hors-t2
+p030-t222	0:*			grandeur:ae
+p030-t222	1:*			grandeur:cp
+p030-t222	0:2	30000000		
+p030-t222	0:3	30000000		
+p030-t222	1:2	30000000		
+p030-t222	1:3	30000000		
+p030-t400	*			action:p792-01 budget:comptes-speciaux etape:plf exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p030-t400	*:1			grandeur:ae
+p030-t400	*:2			grandeur:cp
+p030-t400	0:*			titre:t6
+p030-t400	1:*			categorie-depense:transferts-aux-menages
+p030-t400	0:1	30000000		
+p030-t400	0:2	30000000		
+p030-t400	1:1	30000000		
+p030-t400	1:2	30000000		
+p030-t400	2:1	30000000		
+p030-t400	2:2	30000000		
