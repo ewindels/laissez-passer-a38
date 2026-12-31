@@ -552,12 +552,12 @@ Cependant, cette dynamique reste portée par les transferts d’anciens PER vers
 <!-- tableau id=p037-t203 pages=37 -->
 - **Titre** : Tableau 1 – Volume des encours des nouveaux PER (en milliards d’euros)
 
-| 1er oct. 2019 | 1er oct. 2019 | 1er janv. 2020 | 1er juil. 2020 | 1er janv. 2021 | 1er juil. 2021 | 1er janv. 2022 | 1er juil. 2022 | 31 déc. 2022 | Part issue de transferts |
+|  | 1er oct. 2019 | 1er janv. 2020 | 1er juil. 2020 | 1er janv. 2021 | 1er juil. 2021 | 1er janv. 2022 | 1er juil. 2022 | 31 déc. 2022 | Part issue de transferts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PER individuel | 0 | 3,4 | 4,5 | 22,5 | 29,4 | 35,6 | 43,6 | 49,3 | 67 % |
 | PER obligatoire | 0 | 0,1 | 0,6 | 1,2 | 2,8 | 7,3 | 10,7 | 12,1 | 75 % |
-| PER 0 collectif |  | 2,5 | 4,8 | 8,0 | 12,6 | 15 | 15,4 | 19,2 | 90 % |
-| Total PER 0 (Pacte) |  | 5,9 | 9,9 | 31,7 | 44,8 | 57,9 | 69,7 | 80,7 | 73 % |
+| PER collectif | 0 | 2,5 | 4,8 | 8,0 | 12,6 | 15 | 15,4 | 19,2 | 90 % |
+| Total PER (Pacte) | 0 | 5,9 | 9,9 | 31,7 | 44,8 | 57,9 | 69,7 | 80,7 | 73 % |
 
 - **Source** : DG Trésor (2023), « Épargne retraite – Déploiement du PER : plus de 80 Mds d’euros d’encours et 7 millions de titulaires fin 2022 », communiqué de presse n° 867, sur la base des données mises à disposition par l’ensemble des fédérations professionnelles commercialisant des PER
 <!-- /tableau -->

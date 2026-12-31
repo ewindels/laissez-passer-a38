@@ -735,3 +735,55 @@ valeurs:
   rupture-conventionnelle-collective:
     nom: Rupture conventionnelle collective
     # par accord collectif validé par l'administration, depuis 2018
+  epargne-retraite:
+    nom: "Épargne retraite supplémentaire (anciens et nouveaux produits)"
+  plan-d-epargne-retraite:
+    nom: "Plan d'épargne retraite (PER)"
+    # les plans créés par la loi Pacte, ouverts depuis le 1er octobre 2019 : individuels, collectifs et obligatoires
+  plan-d-epargne-retraite-individuel:
+    nom: "Plan d'épargne retraite individuel"
+  plan-d-epargne-retraite-d-entreprise-collectif:
+    nom: "Plan d'épargne retraite d'entreprise collectif"
+    # successeur du Perco (`plan-d-epargne-retraite-collectif`)
+  plan-d-epargne-retraite-obligatoire:
+    nom: "Plan d'épargne retraite d'entreprise obligatoire"
+    # successeur des contrats de l'article 83 du CGI
+  plan-d-epargne-retraite-populaire:
+    nom: "Plan d'épargne retraite populaire (PERP)"
+  perp-et-assimiles:
+    nom: "PERP et produits assimilés (Préfon, Corem, CRH…)"
+    # les cases 6RS, 6RT et 6RU de la déclaration de revenus
+  cotisations-d-epargne-retraite-des-independants:
+    nom: "Cotisations d'épargne retraite déduites des revenus d'indépendants"
+    # les cases 6OS, 6OT et 6OU de la déclaration de revenus, depuis 2019
+  regimes-obligatoires-d-entreprise:
+    nom: "Régimes de retraite supplémentaire obligatoires d'entreprise"
+    # les cases 6QS, 6QT et 6QU de la déclaration de revenus
+  rachat-de-cotisations-d-epargne-retraite:
+    nom: "Rachat de cotisations d'épargne retraite"
+    # les cases 6SS, 6ST et 6SU de la déclaration de revenus, jusqu'en 2014
+  epargne-retraite-individuelle:
+    nom: "Épargne retraite à adhésion individuelle dans un cadre privé"
+  epargne-retraite-des-fonctionnaires-et-elus-locaux:
+    nom: "Produits d'épargne retraite pour les fonctionnaires ou les élus locaux (Préfon, Corem, CRH, Fonpel, Carel-Mudel)"
+  retraite-mutualiste-du-combattant:
+    nom: "Retraite mutualiste du combattant (RMC)"
+  autres-contrats-d-epargne-retraite-individuelle:
+    nom: "Autres contrats d'épargne retraite à adhésion individuelle"
+  epargne-retraite-des-non-salaries:
+    nom: "Produits d'épargne retraite pour les non-salariés"
+  contrats-madelin:
+    nom: "Contrats Madelin"
+  contrats-des-exploitants-agricoles:
+    nom: "Contrats d'épargne retraite des exploitants agricoles"
+  epargne-retraite-collective:
+    nom: "Épargne retraite à souscription collective par un employeur"
+  contrats-a-cotisations-definies:
+    nom: "Contrats d'épargne retraite à cotisations définies"
+  contrats-article-82:
+    nom: "Contrats relevant de l'article 82 du CGI"
+  contrats-article-83:
+    nom: "Contrats relevant de l'article 83 du CGI"
+  pere:
+    nom: "Plan d'épargne retraite entreprises (PERE)"
+    # l'ancien produit d'avant la loi Pacte, pas le PER obligatoire
