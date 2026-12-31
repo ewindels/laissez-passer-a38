@@ -1,0 +1,14 @@
+lieu	position	valeur	facteur	tags
+p164-t479	*			dispositif:controle-automatise edition:2011 grandeur:recette poste:amendes-forfaitaires publication:rapport unite:euro
+p164-t479	*:1			exercice:2007
+p164-t479	*:2			exercice:2008
+p164-t479	*:3			exercice:2009
+p164-t479	*:4			exercice:2010 statut:prevision
+p164-t479	0:1	349000000	1000000	statut:prevision
+p164-t479	0:2	560000000	1000000	statut:prevision
+p164-t479	0:3	550000000	1000000	statut:prevision
+p164-t479	0:4	522000000	1000000	
+p164-t479	1:1	362000000	1000000	statut:realisation
+p164-t479	1:2	447000000	1000000	statut:realisation
+p164-t479	1:3	457000000	1000000	statut:realisation
+p164-t479	1:4	469000000	1000000	

@@ -1,0 +1,66 @@
+lieu	position	valeur	facteur	tags
+p037-t167	*			edition:2010 publication:plr statut:realisation unite:nombre
+p037-t167	*:1			dispositif:radars-fixes
+p037-t167	*:2			dispositif:radars-mobiles
+p037-t167	*:3			dispositif:radars-de-feu-rouge
+p037-t167	*:4			dispositif:controle-automatise
+p037-t167	1:*			exercice:2007 grandeur:radars
+p037-t167	2:*			calcul:variation exercice:2008 grandeur:radars
+p037-t167	3:*			exercice:2008 grandeur:radars
+p037-t167	4:*			calcul:variation exercice:2009 grandeur:radars
+p037-t167	5:*			exercice:2009 grandeur:radars
+p037-t167	6:*			calcul:variation exercice:2010 grandeur:radars
+p037-t167	7:*			exercice:2010 grandeur:radars
+p037-t167	9:*			calcul:moyenne-ponderee exercice:2007 grandeur:radars
+p037-t167	10:*			calcul:moyenne-ponderee exercice:2008 grandeur:radars
+p037-t167	11:*			calcul:moyenne-ponderee exercice:2009 grandeur:radars
+p037-t167	12:*			calcul:moyenne-ponderee exercice:2010 grandeur:radars
+p037-t167	14:*			exercice:2010 grandeur:radars-commandes
+p037-t167	15:*			exercice:2010 grandeur:radars-payes
+p037-t167	1:1	1137		
+p037-t167	1:2	721		
+p037-t167	1:4	1858		
+p037-t167	2:1	336		
+p037-t167	2:2	106		
+p037-t167	2:4	442		
+p037-t167	3:1	1473		
+p037-t167	3:2	827		
+p037-t167	3:4	2300		
+p037-t167	4:1	188		
+p037-t167	4:2	105		
+p037-t167	4:3	118		
+p037-t167	4:4	411		
+p037-t167	5:1	1661		
+p037-t167	5:2	932		
+p037-t167	5:3	118		
+p037-t167	5:4	2711		
+p037-t167	6:1	162		
+p037-t167	6:2	1		
+p037-t167	6:3	317		
+p037-t167	6:4	480		
+p037-t167	7:1	1823		
+p037-t167	7:2	933		
+p037-t167	7:3	435		
+p037-t167	7:4	3191		
+p037-t167	9:1	967		
+p037-t167	9:2	506		
+p037-t167	9:4	1473		
+p037-t167	10:1	1293		
+p037-t167	10:2	776		
+p037-t167	10:4	2069		
+p037-t167	11:1	1537		
+p037-t167	11:2	854		
+p037-t167	11:3	39		
+p037-t167	11:4	2430		
+p037-t167	12:1	1713		
+p037-t167	12:2	933		
+p037-t167	12:3	256		
+p037-t167	12:4	2902		
+p037-t167	14:1	304		
+p037-t167	14:2	0		
+p037-t167	14:3	313		
+p037-t167	14:4	617		
+p037-t167	15:1	130		
+p037-t167	15:2	38		
+p037-t167	15:3	228		
+p037-t167	15:4	396		

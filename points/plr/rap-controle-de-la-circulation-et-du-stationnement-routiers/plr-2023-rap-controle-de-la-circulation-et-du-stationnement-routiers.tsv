@@ -1,0 +1,47 @@
+lieu	position	valeur	facteur	tags
+p030-t140	*			edition:2023 grandeur:radars publication:plr statut:realisation unite:nombre
+p030-t140	*:1			exercice:2022
+p030-t140	*:2			calcul:variation exercice:2023
+p030-t140	*:3			exercice:2023
+p030-t140	0:*			dispositif:radars-fixes
+p030-t140	1:*			dispositif:radars-discriminants
+p030-t140	2:*			dispositif:radars-mobiles
+p030-t140	3:*			dispositif:radars-de-vitesse-moyenne
+p030-t140	4:*			dispositif:radars-de-feu-rouge
+p030-t140	5:*			dispositif:radars-de-passage-a-niveau
+p030-t140	6:*			dispositif:radars-autonomes
+p030-t140	7:*			dispositif:radars-tourelles
+p030-t140	8:*			dispositif:controle-automatise
+p030-t140	9:*			dispositif:radars-pedagogiques
+p030-t140	0:1	844		
+p030-t140	0:2	-120		
+p030-t140	0:3	724		
+p030-t140	1:1	469		
+p030-t140	1:2	31		
+p030-t140	1:3	500		
+p030-t140	2:1	999		
+p030-t140	2:2	-11		
+p030-t140	2:3	988		
+p030-t140	3:1	80		
+p030-t140	3:2	-6		
+p030-t140	3:3	74		
+p030-t140	4:1	534		
+p030-t140	4:2	-7		
+p030-t140	4:3	527		
+p030-t140	5:1	71		
+p030-t140	5:2	0		
+p030-t140	5:3	71		
+p030-t140	6:1	340		
+p030-t140	6:2	104		
+p030-t140	6:3	444		
+p030-t140	7:1	1193		
+p030-t140	7:2	140		
+p030-t140	7:3	1333		
+p030-t140	8:1	4530		
+p030-t140	8:2	131		
+p030-t140	8:3	4661		
+p030-t140	9:1	895		
+p030-t140	9:3	895		
+p030-t140	10:1	5425		
+p030-t140	10:2	131		
+p030-t140	10:3	5556		

@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p225	*			dispositif:controle-automatise exercice:2006 grandeur:recette statut:realisation unite:euro
+p225	dont [57] millions d’euros d’amendes majorées	57000000	1000000	poste:amendes-forfaitaires-majorees
+p225	s’est élevé en 2006 à [349] millions d’euros	349000000	1000000	

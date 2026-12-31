@@ -1,0 +1,45 @@
+lieu	position	valeur	facteur	tags
+p031-t399	*			edition:2020 grandeur:radars publication:plr statut:realisation unite:nombre
+p031-t399	*:1			exercice:2019
+p031-t399	*:3			calcul:variation exercice:2020
+p031-t399	*:4			exercice:2020
+p031-t399	0:*			dispositif:radars-fixes
+p031-t399	1:*			dispositif:radars-discriminants
+p031-t399	2:*			dispositif:radars-mobiles
+p031-t399	3:*			dispositif:radars-de-vitesse-moyenne
+p031-t399	4:*			dispositif:radars-de-feu-rouge
+p031-t399	5:*			dispositif:radars-de-passage-a-niveau
+p031-t399	6:*			dispositif:radars-autonomes
+p031-t399	7:*			dispositif:radars-tourelles
+p031-t399	8:*			dispositif:controle-automatise
+p031-t399	9:*			dispositif:radars-pedagogiques
+p031-t399	0:1	1291		
+p031-t399	0:3	-246		
+p031-t399	0:4	1045		
+p031-t399	1:1	378		
+p031-t399	1:3	50		
+p031-t399	1:4	428		
+p031-t399	2:1	950		
+p031-t399	2:3	-45		
+p031-t399	2:4	905		
+p031-t399	3:1	99		
+p031-t399	3:4	99		
+p031-t399	4:1	674		
+p031-t399	4:3	-46		
+p031-t399	4:4	628		
+p031-t399	5:1	78		
+p031-t399	5:3	-2		
+p031-t399	5:4	76		
+p031-t399	6:1	249		
+p031-t399	6:4	249		
+p031-t399	7:1	375		
+p031-t399	7:3	419		
+p031-t399	7:4	794		
+p031-t399	8:1	4094		
+p031-t399	8:3	130		
+p031-t399	8:4	4224		
+p031-t399	9:1	881		
+p031-t399	9:4	881		
+p031-t399	10:1	4975		
+p031-t399	10:3	130		
+p031-t399	10:4	5105		

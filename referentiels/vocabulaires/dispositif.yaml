@@ -846,3 +846,10 @@ valeurs:
     nom: "Préparation opérationnelle à l'emploi collective (POEC)"
   action-de-formation-prealable-au-recrutement:
     nom: "Action de formation préalable au recrutement (AFPR)"
+  radars-pedagogiques:
+    nom: "Radars pédagogiques"
+    # affichent la vitesse sans sanctionner ; hors du total des radars de `controle-automatise`
+  radars-tourelles-et-urbains:
+    nom: "Radars tourelles et urbains"
+  controle-par-les-forces-de-l-ordre-et-radars-mobiles:
+    nom: "Contrôle par les forces de l'ordre, radars mobiles compris"

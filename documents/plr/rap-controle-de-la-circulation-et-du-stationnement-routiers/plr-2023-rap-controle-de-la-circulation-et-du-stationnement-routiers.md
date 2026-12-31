@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 30
+  tableau: p030-t140
+  cellule: [Discriminant, Mouvements]
+  imprime: '-11'
+  correct: '31'
+  motif: de 469 à 500 dispositifs, et le total des mouvements (131) le confirme
 ---
 
 <!-- p. 1 -->

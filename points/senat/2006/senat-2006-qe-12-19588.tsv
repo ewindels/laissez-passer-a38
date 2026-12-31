@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p001	*			administration:etat dispositif:controle-automatise grandeur:recette-nette statut:realisation unite:euro
+p001	(contre [4,8] millions d'euros en 2003)	4800000	1000000	exercice:2003
+p001	bénéficié respectivement de [106,7] et de 217,4 millions	106700000	1000000	exercice:2004
+p001	respectivement de 106,7 et de [217,4] millions	217400000	1000000	exercice:2005

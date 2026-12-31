@@ -1,0 +1,29 @@
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p015	*			exercice:2006 grandeur:radars unite:nombre
+p015	de contrôle est d’environ [1 250] ainsi répartis	1250		dispositif:controle-automatise
+p015	fixes et [450] dispositifs embarqués	450		dispositif:radars-mobiles
+p015	répartis : [800] radars fixes	800		dispositif:radars-fixes
+p015-t049	*			grandeur:infractions infraction:exces-de-vitesse
+p015-t049	*:1			dispositif:radars-fixes
+p015-t049	*:2			dispositif:radars-mobiles
+p015-t049	*:3			dispositif:controle-automatise
+p015-t049	*:4			dispositif:controle-par-les-forces-de-l-ordre-et-radars-mobiles
+p015-t049	0:*			exercice:2005 unite:nombre
+p015-t049	1:*			exercice:2006 unite:nombre
+p015-t049	2:*			calcul:evolution exercice:2006
+p015-t049	0:1	2479603		
+p015-t049	0:2	1656215		
+p015-t049	0:3	4135818		
+p015-t049	0:4	3386940		
+p015-t049	0:5	5866543		
+p015-t049	1:1	3483202		
+p015-t049	1:2	2350427		
+p015-t049	1:3	5833629		
+p015-t049	1:4	3755699		
+p015-t049	1:5	7238901		
+p015-t049	2:1	40.5		
+p015-t049	2:2	41.9		
+p015-t049	2:3	41		
+p015-t049	2:4	11		
+p015-t049	2:5	23.3		

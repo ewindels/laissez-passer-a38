@@ -18,7 +18,32 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 33
+  tableau: p033-t194
+  cellule: [Fixe, Mouvements]
+  imprime: '83'
+  correct: '-83'
+  motif: signe moins imprimé comme une puce ; le nombre de dispositifs baisse
+- page: 33
+  tableau: p033-t194
+  cellule: [Mobile et voiture radars, Mouvements]
+  imprime: '54'
+  correct: '-54'
+  motif: signe moins imprimé comme une puce ; le nombre de dispositifs baisse
+- page: 33
+  tableau: p033-t194
+  cellule: [Vitesse moyenne, Mouvements]
+  imprime: '5'
+  correct: '-5'
+  motif: signe moins imprimé comme une puce ; le nombre de dispositifs baisse
+- page: 33
+  tableau: p033-t194
+  cellule: [Radars autonomes, Mouvements]
+  imprime: '48'
+  correct: '-48'
+  motif: signe moins imprimé comme une puce ; le nombre de dispositifs baisse
+- {page: 33, imprime: soit 131 radars en plus, correct: soit 92 radars en plus, motif: 'chiffre de l''édition précédente ; 4 753 - 4 661 = 92, comme au tableau'}
 ---
 
 <!-- p. 1 -->

@@ -52,63 +52,16 @@ EVOLUTION DES INFRACTIONS AU CODE DE LA ROUTE Page 3 NOUVELLES DISPOSITIONS REGL
 <!-- p. 6 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
-##### Infractions et mortalité routière
+<!-- figure id=p006-f123 pages=6 -->
+- **Titre** : Infractions et mortalité routière
 
-14 000 000
+|  | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Infractions hors stationnement | 4 800 359 | 4 566 459 | 5 673 997 | 4 081 690 | 6 205 517 | 5 045 956 | 5 449 575 | 6 101 375 | 7 891 332 | 10 582 257 | 12 096 233 |
+| Morts sur les routes | 8 638 | 8 540 | 9 019 | 8 583 | 8 170 | 8 253 | 7 742 | 6 126 | 5 593 | 5 318 | 4 703 |
+<!-- /figure -->
 
-10 000
-
-<!-- tableau id=p006-t123 pages=6 -->
-|  |
-| --- |
-| 8 638 12 096 233 |
-| 9 019 8 540 8 583 8 253 8 170 7 742 10 582 257 |
-| › 6 126 7 891 332 |
-| › 6 205 517 5 593 5 318 5 673 997 5 449 575 |
-| 4 800 359 4 703 6 101 375 5 045 956 |
-| 4 566 459 4 081 690 Infractions hors stationnement |
-| Morts sur les routes |
-<!-- /tableau -->
-
-9 000
-
-12 000 000
-
-8 000
-
-10 000 000
-
-7 000
-
-6 000
-
-8 000 000
-
-5 000
-
-6 000 000
-
-4 000
-
-3 000
-
-4 000 000
-
-2 000
-
-2 000 000
-
-1 000
-
-0
-
-0
-
-1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
-
-###### L’augmentation de la courbe des infractions au code de la route est inversement proportionnelle
-
-###### à celle de la mortalité routière.
+L’augmentation de la courbe des infractions au code de la route est inversement proportionnelle à celle de la mortalité routière.
 
 <!-- p. 7 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
@@ -125,33 +78,15 @@ EVOLUTION DES INFRACTIONS AU CODE DE LA ROUTE Page 3 NOUVELLES DISPOSITIONS REGL
 
 « En 5 ans, c’est plus de 10 000 vies qui auront été épargnées et 100 000 blessés évités  ». Le dispositif de contrôle de vitesse a été modernisé. Les forces de police et de gendarmerie ont été mobilisées. Une politique de communication à la mesure des enjeux a été conduite.
 
-##### Evolution des infractions au code de la route constatées de 1997 à 2006
+<!-- figure id=p007-f404 pages=7 -->
+- **Titre** : Evolution des infractions au code de la route constatées de 1997 à 2006
 
-22 000 000
-
-<!-- tableau id=p007-t404 pages=7 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  |  |  | 19 537 846 |
-|  |  | 17 393 265 |  |
-| 16 143 538 15 210 901 | 15 337 111 | 15 539 833 |  |
-|  | 12 890 840 | 14 770 184 |  |
-| 14 420 766 |  | 13 549 039 |  |
-<!-- /tableau -->
-
-20 000 000
-
-18 000 000
-
-1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
+|  | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Infractions | 15 210 901 | 14 420 766 | 16 143 538 | 15 337 111 | 12 890 840 | 13 549 039 | 14 770 184 | 15 539 833 | 17 393 265 | 19 537 846 |
+<!-- /figure -->
 
 Le tableau ci-dessus démontre l’impact sur le volume des infractions relevées du contrôle-sanction automatisé à partir de 2004. Chacun s’accorde à reconnaître que ce changement résulte pour l’essentiel d’un renforcement des contrôles et d’une aggravation des sanctions qui ont profondément modifié le comportement des usagers de la route. La France est le pays qui a le plus progressé en Europe dans le domaine de la sécurité routière en diminuant de 35 % le nombre de tués sur les routes entre 2001 et 2006 2.
-
-[^16]: 16 000 000
-
-[^14]: 14 000 000
-
-[^12]: 12 000 000
 
 [^1]: 1 Initiées en 1990, les écharpes d’or visent à encourager, diffuser et récompenser toutes les initiatives des communes et des collectivités locales en matière de prévention des accidents de la route. 2 Derniers chiffres de l’ETSC (Européan Transport Safety Council).
 
@@ -199,41 +134,9 @@ Elles se déclinent ainsi par ordre décroissant :
 <!-- p. 11 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
-REPARTITION DES INFRACTIONS (hors CSA) en 2006
-
-Stationnement
-
-60%
-
-Règles administratives
-
-50%
-
-Vitesse (hors CSA)
-
-Règles de conduite
-
-40%
-
-Eq. utilisateurs
-
-DELITS
-
-30%
-
-Priorités
-
-Autres contraventions
-
-20%
-
-Eclairage signalisation
-
-10%
-
-Alcoolémie < 0,8 g/l sang
-
-Croisement dépassement
+<!-- figure id=p011-f001 pages=11 -->
+- **Titre** : REPARTITION DES INFRACTIONS (hors CSA) en 2006
+<!-- /figure -->
 
 <!-- tableau id=p011-t358 pages=11 -->
 - **Titre** : 0%
@@ -262,36 +165,13 @@ Croisement dépassement
 
 Ils sont en progression en 2006 de 11 % (445 327 en 2005) et représentent 8 % de l’ensemble des infractions (hors CSA et stationnement) notamment pour des raisons mécaniques d’application de la loi n° 2004-204 du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité qui a créé cinq nouveaux délits.
 
-##### DELITS
+<!-- figure id=p012-f218 pages=12 -->
+- **Titre** : DELITS
 
-550 000
-
-<!-- tableau id=p012-t218 pages=12 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  |  |  | 494 350 |
-|  |  | 398 997 |  |
-|  |  |  | 445 327 |
-| 267 199 |  |  |  |
-| › 234 106 | 254 806 257 034 | 266 691 |  |
-| 226 597 | 246 162 |  |  |
-<!-- /tableau -->
-
-500 000
-
-450 000
-
-400 000
-
-350 000
-
-300 000
-
-250 000
-
-200 000
-
-1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
+|  | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Délits | 234 106 | 226 597 | 267 199 | 254 806 | 246 162 | 257 034 | 266 691 | 398 997 | 445 327 | 494 350 |
+<!-- /figure -->
 
 Ces délits se répartissent comme suit :
 
@@ -314,43 +194,9 @@ Ces délits se répartissent comme suit :
 <!-- p. 13 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
-REPARTITION DES DELITS en 2006
-
-40%
-
-Alcoolémie
-
-35%
-
-Délits de fuite
-
-30%
-
-Permis de conduire
-
-25%
-
-Assurance
-
-20%
-
-Refus d'obtempérer
-
-15%
-
-Immatriculation
-
-Stupéfiants
-
-10%
-
-Alcool + Stup.
-
-5%
-
-Autres délits
-
-0%
+<!-- figure id=p013-f001 pages=13 -->
+- **Titre** : REPARTITION DES DELITS en 2006
+<!-- /figure -->
 
 <!-- tableau id=p013-t410 pages=13 -->
 | DELITS | Année 2005 | Année 2006 | Part | Evolution 2005/2006 |
@@ -418,64 +264,33 @@ On constate que les petits excès de vitesse sont relevés en plus grand nombre 
 <!-- p. 17 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
-###### LA PART DE LA VITESSE DANS LA REPARTITION
+<!-- figure id=p017-f001 pages=17 -->
+- **Titre** : LA PART DE LA VITESSE DANS LA REPARTITION DES INFRACTIONS EN 2006
 
-###### DES INFRACTIONS EN 2006
+|  | Part |
+| --- | --- |
+| Infractions à la vitesse dans le cadre du CSA | 30% |
+| Infractions à la vitesse contrôle traditionnel | 7% |
+| Autres infractions au code de la route | 25% |
+| Infractions au stationnement | 38% |
+<!-- /figure -->
 
-30%
+<!-- figure id=p017-f002 pages=17 -->
+- **Titre** : LA PART DE LA VITESSE DANS LA REPARTITION DES INFRACTIONS EN 2006 - HORS STATIONNEMENT
 
-38% Infractions à la vitesse dans le cadre du CSA
+|  | Part |
+| --- | --- |
+| Infractions à la vitesse | 60% |
+| Autres infractions au code de la route | 40% |
+<!-- /figure -->
 
-Infractions à la vitesse contrôle traditionnel
-
-Autres infractions au code de la route
-
-7%
-
-Infractions au stationnement
-
-25%
-
-###### LA PART DE LA VITESSE DANS LA REPARTITION DES INFRACTIONS EN 2006 - HORS STATIONNEMENT
-
-40%
-
-Infractions à la vitesse
-
-60%
-
-Autres infractions au code de la route
-
-<!-- tableau id=p017-t540 pages=17 -->
+<!-- figure id=p017-f540 pages=17 -->
 - **Titre** : Evolution des infractions à la vitesse
 
-|  |
-| --- |
-| 7 238 901 |
-| 5 866 543 |
-| 3 099 258 |
-| 1 116 788 1 262 745 1 215 793 1 611 240 |
-| › 1 354 957 1 084 010 1 231 304 1 097 056 |
-| 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 |
-<!-- /tableau -->
-
-0
-
-[^8]: 8 000 000
-
-[^7]: 7 000 000
-
-[^6]: 6 000 000
-
-[^5]: 5 000 000
-
-[^4]: 4 000 000
-
-[^3]: 3 000 000
-
-[^2]: 2 000 000
-
-[^1]: 1 000 000
+|  | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Infractions à la vitesse | 1 097 056 | 1 116 788 | 1 084 010 | 1 215 793 | 1 231 304 | 1 262 745 | 1 354 957 | 1 611 240 | 3 099 258 | 5 866 543 | 7 238 901 |
+<!-- /figure -->
 
 <!-- p. 18 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
@@ -484,28 +299,13 @@ Autres infractions au code de la route
 
 Les contrôles de l’imprégnation alcoolique . les dépistages effectués suite à un accident (mortel, corporel ou matériel) :  (368 085). Ces dépistages sont en baisse de 17 % (441 004 en 2005). Les tests positifs qui en découlent sont en diminution de 8 % passant de 32 807 à 30 081. Ce résultat confirme la chute de l’accidentologie routière en France au cours de l’année 2006 : -11,6 % de tués, - 5,4% de blessés et – 5,4 % d’accidents corporels. . les dépistages effectués à la suite d’une infraction : (1 922 305). Ils sont quasi-stables (1 929 664 en 2005). Les test positifs qui en découlent sont en diminution de 14 % passant de 100 000 à 86 275. Ce frémissement à la baisse pourrait être interprété comme un début de prise de conscience des méfaits de l’alcool au volant par les usagers de la route car le nombre d’infractions lui, n’a pas diminué. . les dépistages préventifs : (9 061 804). Ils sont en hausse de 0,5 % (44 000 de plus qu’en 2005) ce qui démontre une activité des forces de l’ordre soutenue en ce domaine. Ces opérations préventives représentent 80 % de l’ensemble des contrôles d’alcoolémie effectués en 2006. 250 000 se sont avérés positifs, en augmentation de 10 % par rapport à 2005. Cette aggravation peut résulter de l’expérience acquise et aussi d’un ciblage amélioré des contrôles pratiqués, notamment en fonction du jour, de l’heure ou du lieu du contrôle : (soir, week-end, sortie d’établissements de nuit).
 
-<!-- tableau id=p018-t637 pages=18 -->
+<!-- figure id=p018-f637 pages=18 -->
 - **Titre** : Evolution des dépistages préventifs d'alcoolémie
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  |  |  | 9 061 804 9 017 161 |
-|  | 7 942 681 |  |  |
-| 6 836 119 |  | 6 685 072 | 7 942 467 7 703 816 |
-| 6 491 975 | 7 422 337 | 6 642 584 |  |
-<!-- /tableau -->
-
-1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
-
-[^10]: 10 000 000
-
-[^9]: 9 000 000
-
-[^8]: 8 000 000
-
-[^7]: 7 000 000
-
-[^6]: 6 000 000
+|  | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépistages préventifs | 6 491 975 | 6 836 119 | 7 942 681 | 7 422 337 | 6 642 584 | 6 685 072 | 7 703 816 | 7 942 467 | 9 017 161 | 9 061 804 |
+<!-- /figure -->
 
 <!-- p. 19 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
@@ -527,41 +327,9 @@ En matière d’alcoolémie, ceux-ci ne sont pas indifférents aux circonstances
 | Total accidents | 8 % | 8 % | 7 % | 7 % | 8% |
 <!-- /tableau -->
 
-##### Evolution des taux de positivité des dépistages d'alcoolémie
-
-20%
-
-18%
-
-16%
-
-14%
-
-Contrôles préventifs
-
-12%
-
-10%
-
-Infractions
-
-8%
-
-Accidents mortels
-
-6%
-
-4%
-
-Accidents corporels
-
-2%
-
-Accidents matériels
-
-0%
-
-2002 2003 2004 2005 2006
+<!-- figure id=p019-f001 pages=19 -->
+- **Titre** : Evolution des taux de positivité des dépistages d'alcoolémie
+<!-- /figure -->
 
 <!-- p. 21 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
@@ -570,66 +338,26 @@ Accidents matériels
 
 Les délits de conduite sous l’empire d’un état alcoolique avec 166 128 infractions sont en hausse de 12 %. Les contraventions pour conduite, avec un taux inférieur à 0,8 g/l de sang, (93 444 infractions) sont en hausse de 15 %.
 
-###### Alcool au volant
-
-2002 2003 2004 2005 2006
-
-Etat d’ivresse manifeste
-
-10 056 9 096 8 561 8 585 8 579
-
-Taux > ou = 0,8 g/l sang
-
-108 851 116 644 127 060 139 992 157 549
-
-DELITS
-
-3 516 3 416 3 782 4 569 4 651
-
-Refus du contrôle
-
-Taux > ou = 0,5 g/l sans
-
-53 237 62 140 67 739 80 622 92 784
-
-CONTRAVENTIONS
-
-Taux > 0,2 g/l sang1
-
---63 684 660
-
-Total
-
-175 660 191 266 207 205 234 452 264 223
-
-##### Evolution des infractions relatives à l'alcoolémie
-
-300 000
-
-<!-- tableau id=p021-t510 pages=21 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | Total contraventions et délits liés à l'alcoolémie |  | 264 223 234 452 |
-|  | Délits de conduite pour alcoolémie Contraventions de conduite pour alcoolémie | 175 660 | 207 205 191 296 |
-| 130 507 | 170 324 161 213 159 828 143 126 |  | 166 128 148 577 |
-|  | 124 387 119 723 112 377 106 255 | 118 907 | 135 621 125 740 93 444 |
-| 99 537 | 44 013 33 343 42 099 | 53 237 | 81 306 67 802 62 140 |
-| 27 684 | 38 188 |  |  |
+<!-- tableau id=p021-t001 pages=21 -->
+|  | Alcool au volant | 2002 | 2003 | 2004 | 2005 | 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| DELITS | Etat d’ivresse manifeste | 10 056 | 9 096 | 8 561 | 8 585 | 8 579 |
+|  | Taux > ou = 0,8 g/l sang | 108 851 | 116 644 | 127 060 | 139 992 | 157 549 |
+|  | Refus du contrôle | 3 516 | 3 416 | 3 782 | 4 569 | 4 651 |
+| CONTRAVENTIONS | Taux > ou = 0,5 g/l sans | 53 237 | 62 140 | 67 739 | 80 622 | 92 784 |
+|  | Taux > 0,2 g/l sang[^1] | - | - | 63 | 684 | 660 |
+|  | Total | 175 660 | 191 266 | 207 205 | 234 452 | 264 223 |
 <!-- /tableau -->
 
-0
+<!-- figure id=p021-f510 pages=21 -->
+- **Titre** : Evolution des infractions relatives à l'alcoolémie
 
-1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
-
-[^250]: 250 000
-
-[^200]: 200 000
-
-[^150]: 150 000
-
-[^100]: 100 000
-
-[^50]: 50 000
+|  | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total contraventions et délits liés à l'alcoolémie | 130 507 | 143 126 | 170 324 | 161 213 | 159 828 | 175 660 | 191 296 | 207 205 | 234 452 | 264 223 |
+| Délits de conduite pour alcoolémie | 99 537 | 106 255 | 124 387 | 119 723 | 112 377 | 118 907 | 125 740 | 135 621 | 148 577 | 166 128 |
+| Contraventions de conduite pour alcoolémie | 27 684 | 33 343 | 42 099 | 38 188 | 44 013 | 53 237 | 62 140 | 67 802 | 81 306 | 93 444 |
+<!-- /figure -->
 
 [^1]: 1 Conduite de véhicule de transport en commun, infraction créée en 2004.
 
@@ -661,31 +389,14 @@ En outre, la prise d’un médicament susceptible d’altérer l’aptitude à l
 
 La loi n° 2003-87 du 3 février 2003 relative à la conduite sous l’influence de substances ou plantes classées comme stupéfiants et le décret du 31 mars 2003 relatif à la sécurité routière, donnent compétence, désormais, aux forces de l’ordre pour sanctionner ces infractions. Au cours du deuxième semestre 2003, de nouveaux contrôles ont fait l’objet de statistiques. Ils portent sur des opérations des services de police. Ainsi, sur  2 138 dépistages, 344 se sont révélés positifs. En 2004, sur 15 905 dépistages réalisés, on note 3 478 tests positifs. En 2005, 21 035 dépistages (+ 32 %) pour 7 973 tests positifs (+ 129 %). En 2006, 20 902 dépistages, (très légère diminution), mais 8 911 tests positifs (+ 12 %) Enfin, en 2006, 6 552 délits liés à l’usage de stupéfiants au volant ont été relevés pour 4 844  en 2005. Soit une augmentation de 35 %. En 2006 ont été constatés pour conduite d’un véhicule sous l’emprise de substances ou plantes classées comme stupéfiants et sous l’empire d’un état alcoolique, 1 212 délits contre 922 en 2005. Soit une progression de 31 %.
 
-##### Dépistages mensuels de stupéfiants en 2006
+<!-- figure id=p023-f377 pages=23 -->
+- **Titre** : Dépistages mensuels de stupéfiants en 2006
 
-2500
-
-<!-- tableau id=p023-t377 pages=23 -->
-|  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | 1821 | 1932 | 1945 1658 | 2024 2018 1750 |
-| 1475 | 1342 | 1570 | 1641 | 1726 |  |  |  |  |
-|  |  |  | 724 | 723 | 748 | 769 | 733 775 | 799 808 817 |
-| 654 | 659 | 702 |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | Dépistages | Dépistages positifs |
-<!-- /tableau -->
-
-2000
-
-1500
-
-1000
-
-500
-
-0
-
-janv fév mars avril mai juin juil août sept oct nov déc
+|  | janv | fév | mars | avril | mai | juin | juil | août | sept | oct | nov | déc |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépistages | 1475 | 1342 | 1570 | 1641 | 1726 | 1821 | 1932 | 1658 | 1945 | 2024 | 1750 | 2018 |
+| Dépistages positifs | 654 | 659 | 702 | 724 | 723 | 748 | 769 | 733 | 775 | 817 | 799 | 808 |
+<!-- /figure -->
 
 ###### La difficulté des méthodes de contrôles
 
@@ -832,67 +543,37 @@ CONTROLES D'ALCOOLEMIE ET D'USAGE DE STUPEFIANTS
 
 POLICE ET GENDARMERIE NATIONALES ANNEE 2006
 
-Dépistages (alcootest et
-
-Circonstances des épreuves de dépistage de l'alcoolémie
-
-Tests positifs* Taux de positivité
-
 <!-- tableau id=p033-t167 pages=33 -->
-- **Titre** : éthylotest)
+| Circonstances des épreuves de dépistage de l'alcoolémie | Dépistages (alcootest et éthylotest) | Tests positifs* | Taux de positivité |
+| --- | --- | --- | --- |
+| Contrôles préventifs | 9 061 804 | 249 542 | 3% |
+| Accidents |  |  |  |
+| › Mortels (immédiats) | 7 100 | 1 072 | 15% |
+| › Corporels (non mortels) | 125 214 | 8 496 | 7% |
+| › Matériels (constatés par les forces de l'ordre) | 235 871 | 20 463 | 9% |
+| › Total | 368 185 | 30 031 | 8% |
+| Infractions | 1 922 305 | 86 275 | 4% |
+| TOTAL ALCOOLEMIE | 11 352 294 | 365 848 | 3% |
+| Variation / année-1 | -0,3% | \+2% | \+2% |
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | Contrôles préventifs |  | 9 061 804 | 249 542 | 3% |
-| A L |  | Mortels (immédiats) | 7 100 | 1 072 | 15% |
-| C |  |  |  |  |  |
-| O |  | Corporels (non mortels) | 125 214 | 8 496 | 7% |
-| O |  |  |  |  |  |
-| › | Accidents |  |  |  |  |
-| › L |  |  |  |  |  |
-| E |  | Matériels (constatés par les forces de l'ordre) | 235 871 | 20 463 | 9% |
-| M |  |  |  |  |  |
-| I |  |  |  |  |  |
-| E |  | Total | 368 185 | 30 031 | 8% |
-|  | Infractions |  | 1 922 305 | 86 275 | 4% |
+- **Note** : * tout ces tests positifs n'engendrent pas toujours une infraction (test négatif à postériori, accidents mortels…).
 <!-- /tableau -->
-
-TOTAL   ALCOOLEMIE
-
-11 352 294 365 848 3%
-
-Variation / année-1 -0,3%
-
-+2%
-
-+2%
-
-Circonstances des épreuves de dépistage des stupéfiants
 
 <!-- tableau id=p033-t477 pages=33 -->
-- **Titre** : Dépistages Tests positifs* Taux de positivité
+| Circonstances des épreuves de dépistage des stupéfiants | Dépistages | Tests positifs* | Taux de positivité |
+| --- | --- | --- | --- |
+| Accidents |  |  |  |
+| › Mortels (immédiats) | 4 485 | 563 | 13% |
+| › Corporels (non mortels) | 5 503 | 951 | 17% |
+| › Matériels (constatés par les forces de l'ordre) | 462 | 171 | 37% |
+| › Total | 10 450 | 1 685 | 16% |
+| Infractions | 2 322 | 1 971 | 85%* |
+| Soupçon d'usage de stupéfiants (sans accident, ni infraction) | 8 130 | 5 255 | 65%* |
+| TOTAL STUPEFIANTS | 20 902 | 8 911 | 43%* |
+| Variation / année-1 | -0,6% | \+12% | \+13% |
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | Mortels (immédiats) | 4 485 | 563 | 13% |
-| S T Accidents | Corporels (non mortels) | 5 503 | 951 | 17% |
-| U P E | Matériels (constatés par les forces de l'ordre) | 462 | 171 | 37% |
-| F I | Total | 10 450 | 1 685 | 16% |
-| A |  |  |  |  |
-| N Infractions T |  | 2 322 | 1 971 | 85%* |
-| S |  |  |  |  |
-| › Soupçon d'usage de stupéfiants (sans accident, ni infraction) |  | 8 130 | 5 255 | 65%* |
+- **Note** : * la plupart de ces dépistages ne sont effectués que lorsque l'état du conducteur laisse indéniablement penser aux forces de l'ordre que le taux de probabilité est élevé.
 <!-- /tableau -->
-
-TOTAL   STUPEFIANTS
-
-Variation / année-1 -0,6% +12% +13%
-
-*  tout ces tests positifs n'engendrent pas toujours une infraction (test négatif à postériori, accidents mortels…).
-
-* la plupart de ces dépistages ne sont effectués que lorsque l'état du conducteur laisse indéniablement penser aux forces de l'ordre que le taux de probabilité est élevé.
-
-[^20]: 20 902 8 911 43%*
 
 <!-- p. 35 -->
 
@@ -1412,26 +1093,13 @@ SUSPENSIONS POUR ALCOOLEMIE Page 54 SUSPENSIONS POUR VITESSE Pages 58
 <!-- p. 54 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
-##### Evolution du nombre de suspensions administratives
+<!-- figure id=p054-f340 pages=54 -->
+- **Titre** : Evolution du nombre de suspensions administratives du permis de conduire depuis 1997
 
-##### du permis de conduire depuis 1997
-
-200 000
-
-<!-- tableau id=p054-t340 pages=54 -->
-|  |  |
-| --- | --- |
-|  | 169 510 161 920 160 504 158 381 156 011 |
-| 94 954 93 983 | 112 910 110 276 109 659 |
-<!-- /tableau -->
-
-150 000
-
-100 000
-
-1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
-
-[^50]: 50 000
+|  | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Suspensions | 93 983 | 94 954 | 110 276 | 112 910 | 109 659 | 158 381 | 160 504 | 156 011 | 161 920 | 169 510 |
+<!-- /figure -->
 
 <!-- p. 55 -->
 <!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
@@ -1455,19 +1123,15 @@ La suspension administrative du permis de conduire est une mesure de sûreté de
 
 La loi n° 2003-495 du 12 juin 2003 renforçant la lutte contre la violence routière a étendu le champ d’application de la rétention immédiate prévue pour l’alcoolémie et les excès de vitesse d’au moins 40 km/h à la conduite sous l’influence de produits stupéfiants. Par ailleurs, le décret n° 2003-293 du 31 mars 2003 relatif à la sécurité routière autorise l’agent verbalisateur à appliquer la procédure de l’amende forfaitaire aux excès de vitesse d’au moins 40 km/h mais inférieurs à 50 km/h.
 
-Alcoolémie
+<!-- figure id=p056-f001 pages=56 -->
 
-81%
-
-Autres infractions
-
-0,08%
-
-Stupéfiants
-
-1% Vitesse
-
-18%
+|  | Part |
+| --- | --- |
+| Alcoolémie | 81% |
+| Vitesse | 18% |
+| Stupéfiants | 1% |
+| Autres infractions | 0,08% |
+<!-- /figure -->
 
 Rappel pourcentages 2005 : Alcoolémie 80 % ; Vitesse 19 % ; Stupéfiants 1,3 % ; Autres 0,1 %. En 2006, les conduites sous l’empire d’un état alcoolique représentent le motif principal des suspensions administratives du permis de conduire (137 094) avec une augmentation annuelle de 6 %. Les excès de vitesse sont en diminution de 2 %. Cependant,  ils sont à l’origine de 29 789 suspensions administratives du permis de conduire. La conduite sous l’influence de produits stupéfiants a engendré 2 483 suspensions administratives du permis de conduire contre 2 083 en 2005 et 789 en 2004. Les autres infractions au nombre desquelles on recense, notamment : l’inobservation de l’arrêt absolu imposé par le panneau « stop » ; le franchissement d’un feu tricolore au rouge fixe ;  le non-respect des règles de priorité et le délit de fuite ont entraîné 144 mesures de suspension de permis de conduire contre 231 en 2005.
 
