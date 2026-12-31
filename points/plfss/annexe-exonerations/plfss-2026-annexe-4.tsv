@@ -1,6 +1,8 @@
 lieu	position	valeur	facteur	tags
-*	*			grandeur:cout unite:euro
-p045-t282	*			administration:robss
+p024	*			dispositif:reduction-generale exercice:2024 grandeur:beneficiaires statut:realisation
+p024	elle a bénéficié à [12,8] millions de salariés	12800000	1000000	unite:salarie
+p024	et [1,9] million d’employeurs	1900000	1000000	unite:etablissement
+p045-t282	*			administration:robss grandeur:cout unite:euro
 p045-t282	*:1			etape:execution exercice:2024
 p045-t282	*:2			edition:2026 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
 p045-t282	*:4			edition:2026 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
@@ -144,7 +146,7 @@ p045-t282	47:2	1000000	1000000
 p045-t282	47:4	1000000	1000000	
 p045-t282	49:1	0	1000000	
 p045-t282	49:4	0	1000000	
-p046-t086	*			administration:robss
+p046-t086	*			administration:robss grandeur:cout unite:euro
 p046-t086	*:1			etape:execution exercice:2024
 p046-t086	*:2			edition:2026 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
 p046-t086	*:4			edition:2026 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
@@ -172,7 +174,7 @@ p046-t086	4:4	97000000	1000000
 p046-t086	5:1	48000000	1000000	
 p046-t086	5:2	47000000	1000000	
 p046-t086	5:4	46000000	1000000	
-p052-t130	*			administration:asso-hors-robss
+p052-t130	*			administration:asso-hors-robss grandeur:cout unite:euro
 p052-t130	*:1			etape:execution exercice:2024
 p052-t130	*:2			edition:2026 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
 p052-t130	*:3			edition:2026 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
@@ -216,7 +218,7 @@ p052-t130	15:3	4000000	1000000
 p052-t130	17:1	15000000	1000000	
 p052-t130	17:2	13000000	1000000	
 p052-t130	17:3	13000000	1000000	
-p053-t141	*			edition:2026 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
+p053-t141	*			edition:2026 exercice:2026 grandeur:cout publication:plfss scenario:tendanciel statut:prevision unite:euro
 p053-t141	*:1			administration:securite-sociale
 p053-t141	*:2			administration:robss
 p053-t141	*:8			administration:asso-hors-robss

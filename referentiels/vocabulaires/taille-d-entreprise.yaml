@@ -35,3 +35,11 @@ valeurs:
     nom: "500 à 1999 salariés"
   2000-salaries-ou-plus:
     nom: "2000 salariés ou plus"
+  1-salarie:
+    nom: "1 salarié"
+  2-salaries:
+    nom: "2 salariés"
+  3-a-5-salaries:
+    nom: "3 à 5 salariés"
+  6-a-9-salaries:
+    nom: "6 à 9 salariés"

@@ -1,5 +1,8 @@
 lieu	position	valeur	facteur	tags
-*	*			administration:robss grandeur:cout unite:euro
+p015	*			dispositif:reduction-generale exercice:2005 grandeur:beneficiaires regime:regime-general statut:realisation
+p015	Effectifs exonérés : [8 635 300]	8635300		unite:salarie
+p015	Etablissements déclarants : [1 261 120]	1261120		unite:etablissement
+p129-t226	*			administration:robss grandeur:cout unite:euro
 p129-t226	*:2			etape:execution exercice:2005
 p129-t226	*:3			edition:2007 exercice:2006 publication:plfss scenario:tendanciel statut:prevision
 p129-t226	*:5			edition:2007 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
@@ -123,6 +126,7 @@ p129-t226	38:5	2701000000	1000000
 p129-t226	39:2	20263000000	1000000	
 p129-t226	39:3	22254000000	1000000	
 p129-t226	39:5	22864000000	1000000	
+p130-t140	*			administration:robss grandeur:cout unite:euro
 p130-t140	*:2			etape:execution exercice:2005
 p130-t140	*:3			edition:2007 exercice:2006 publication:plfss scenario:tendanciel statut:prevision
 p130-t140	*:5			edition:2007 exercice:2007 publication:plfss scenario:tendanciel statut:prevision

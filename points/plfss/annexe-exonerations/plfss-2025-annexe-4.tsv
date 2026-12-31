@@ -1,6 +1,8 @@
 lieu	position	valeur	facteur	tags
-*	*			grandeur:cout unite:euro
-p049-t121	*			administration:robss
+p027	*			dispositif:reduction-generale exercice:2023 grandeur:beneficiaires statut:realisation
+p027	elle bénéficie à [12,8] millions de salariés	12800000	1000000	unite:salarie
+p027	et [1,9] million d’employeurs	1900000	1000000	unite:etablissement
+p049-t121	*			administration:robss grandeur:cout unite:euro
 p049-t121	*:1			etape:execution exercice:2023
 p049-t121	*:2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
 p049-t121	*:4			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
@@ -152,7 +154,7 @@ p049-t121	49:1	0	1000000
 p049-t121	49:2	0	1000000	
 p049-t121	49:4	0	1000000	
 p049-t121	50:1	25702700	1000000	dispositif:medecins-cumul-emploi-retraite-cotisation-vieillesse
-p050-t108	*			administration:robss
+p050-t108	*			administration:robss grandeur:cout unite:euro
 p050-t108	*:1			etape:execution exercice:2023
 p050-t108	*:2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
 p050-t108	*:4			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
@@ -180,7 +182,7 @@ p050-t108	4:4	75000000	1000000
 p050-t108	5:1	44000000	1000000	
 p050-t108	5:2	45000000	1000000	
 p050-t108	5:4	44000000	1000000	
-p056-t165	*			administration:asso-hors-robss
+p056-t165	*			administration:asso-hors-robss grandeur:cout unite:euro
 p056-t165	*:1			etape:execution exercice:2023
 p056-t165	*:2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
 p056-t165	*:3			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
@@ -224,7 +226,7 @@ p056-t165	13:3	4000000	1000000
 p056-t165	15:1	14000000	1000000	
 p056-t165	15:2	16000000	1000000	
 p056-t165	15:3	16000000	1000000	
-p057-t124	*			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
+p057-t124	*			edition:2025 exercice:2025 grandeur:cout publication:plfss scenario:tendanciel statut:prevision unite:euro
 p057-t124	*:1			administration:securite-sociale
 p057-t124	*:2			administration:robss
 p057-t124	*:8			administration:asso-hors-robss

@@ -797,3 +797,11 @@ valeurs:
   exoneration-heures-supplementaires-tepa-part-patronale:
     nom: "Exonération des heures supplémentaires et complémentaires (loi TEPA), déduction patronale"
     # toutes les entreprises ; à partir de septembre 2012, seules les plus petites : `deductions-heures-supplementaires`
+  salaire-minimum-de-croissance:
+    nom: "Salaire minimum interprofessionnel de croissance (Smic)"
+    alias:
+    - Smic
+  revalorisation-du-smic:
+    nom: "Revalorisation du Smic"
+    # ses bénéficiaires sont les salariés payés au-dessous du nouveau Smic la veille de son relèvement (Dares, enquêtes Acemo) ;
+    # c'est la mesure usuelle des salariés rémunérés au Smic, que les statistiques ne comptent pas directement

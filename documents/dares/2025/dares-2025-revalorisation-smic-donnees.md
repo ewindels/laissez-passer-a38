@@ -77,21 +77,10 @@ Pour tout renseignement concernant nos statistiques, vous pouvez nous contacter 
 
 Graphique 1 - Relèvements annuels du Smic et proportions de salariés concernés au 1er janvier, entre 2012 et 2025*
 
-Année
-
-Valeur du Smic
-
-Légende
-
-Revalorisation du Smic sur un an  (en %, au 1er janvier)
-
-Proportion de salariés concernés (en %, échelle de droite)
-
 <!-- tableau id=p002-t049 feuille="Graphique 1" plage=A49:E62 -->
-- **Titre** : 8,82
-
-|  |  |  |  |  |
+| Année | Valeur du Smic | Légende | Revalorisation du Smic sur un an (en %, au 1er janvier) | Proportion de salariés concernés (en %, échelle de droite) |
 | --- | --- | --- | --- | --- |
+|  | 8,82 |  |  |  |
 | 2012 | 9,19 | 2012              9,19 | 2,1 | 11,1 |
 | 2013 | 9,43 | 2013              9,43 | 2,6 | 12,3 |
 | 2014 | 9,53 | 2014              9,53 | 1,1 | 10,8 |
@@ -106,6 +95,12 @@ Proportion de salariés concernés (en %, échelle de droite)
 | 2023 | 11,27 | 2023              11,27 | 6,6 | 17,3 |
 | 2024 | 11,65 | 2024              11,65 | 3,4 | 14,6 |
 | 2025* | 11,88 | 2025*              11,88 | 2,0 | 12,4 |
+
+- **Note** : En 2012, la revalorisation a été anticipée au 1er décembre 2011 et l’information a donc été collectée à cette date, et non au 1er janvier 2012. En 2013, l’évolution du Smic cumule les revalorisations de juillet 2012 et de janvier 2013, en 2022, celles d'octobre 2021 et de janvier 2022, et en 2023 celles de mai 2022, d’août 2022 et de janvier 2023.
+- **Note** : * En 2025, la revalorisation a été anticipée au 1er novembre 2024 (+2,0 %) et l'information a été collectée à cette date.
+- **Lecture** : 12,4 % des salariés bénéficient de la revalorisation du Smic au 1er novembre 2024.
+- **Champ** : France hors Mayotte; ensemble des salariés sauf apprentis, stagiaires et intérimaires ; ensemble des secteurs privés sauf agriculture, administration publique, particuliers employeurs et activités extraterritoriales. Les syndicats de copropriété, les associations loi 1901 de l’action sociale et les Drom sont inclus depuis 2018.
+- **Source** : Dares, enquêtes Acemo trimestrielle et Acemo TPE.
 <!-- /tableau -->
 
 # Graphique A
@@ -113,9 +108,9 @@ Proportion de salariés concernés (en %, échelle de droite)
 Graphique A - Relèvements annuels du Smic ou de la Garantie Mensuelle de Rémunération (GMR), et proportion de salariés concernés
 
 <!-- tableau id=p003-t052 feuille="Graphique A" plage=A52:G88 -->
-| Année | Valeur du Smic | Légende | Revalorisation du Smic (en %) | Proportion de salariés concernés (en %) | Proportion de salariés concernés (en %) | Proportion de salariés concernés (en %) |
+| Année | Valeur du Smic | Légende | Revalorisation du Smic (en %) | Proportion de salariés concernés (en %) › 1991 - 2009 | Proportion de salariés concernés (en %) › 2010 - 2017 | Proportion de salariés concernés (en %) › 2018 - 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | 4,77 |  |  | 1991 - 2009 | 2010 - 2017 | 2018 - 2025 |
+|  | 4,77 |  |  |  |  |  |
 | 1991 | 4,98 | 1991      4,98 | 4,4 | 8,6 |  |  |
 | 1992 | 5,19 | 1992      5,19 | 4,2 | 8,6 |  |  |
 | 1993 | 5,31 | 1993      5,31 | 2,3 | 8,1 |  |  |
@@ -151,6 +146,13 @@ Graphique A - Relèvements annuels du Smic ou de la Garantie Mensuelle de Rémun
 | 2023 | 11,27 | 2023      11,27 | 6,6 |  |  | 17,3 |
 | 2024 | 11,65 | 2024      11,65 | 3,4 |  |  | 14,6 |
 | 2025 | 11,88 | 2025      11,88 | 2,0 |  |  | 12,4 |
+
+- **Note** : Revalorisation au 1er juillet de 1991 à 2009, puis au 1er janvier à partir de 2010.
+- **Note** : * Garantie mensuelle de rémunération. La GMR a été instaurée lors du passage aux 35 heures : elle permettait aux salariés payés au Smic, dont l'horaire de travail avait été réduit, de bénéficier du maintien de leur rémunération. La loi dite « Fillon » du 17 janvier 2003 a programmé la convergence du Smic et de la GMR au 1er juillet 2005.
+- **Note** : - Depuis 2010, la revalorisation du Smic s'effectue le 1er janvier au lieu du 1er juillet. - En 2012, la revalorisation a été anticipée au 1er décembre 2011 et l’information a donc été collectée à cette date, et non au 1er janvier 2012. - Depuis 2018, le champ de l'enquête est étendu. - En 2022, le Smic a été revalorisé en mai (+2,6 %) et en août (+ 2,0%) en raison de la hausse de l'inflation. - En 2023, le smic a été revalorisé en mai (+2,2%) - En 2025, la revalorisation a été anticipée au 1er novembre 2024 et l’information a donc été collectée à cette date, et non au 1er janvier 2025.
+- **Lecture** : 12,4 % des salariés bénéficient de la revalorisation du Smic au 1er novembre 2024.
+- **Champ** : France hors Mayotte ; ensemble des salariés sauf apprentis, stagiaires et intérimaires ; ensemble des secteurs sauf agriculture, administration publique, particuliers employeurs et activités extraterritoriales. Les syndicats de copropriété, les associations loi 1901 de l’action sociale et les Drom étaient exclus jusqu'en 2017.
+- **Source** : Dares, enquêtes Acemo.
 <!-- /tableau -->
 
 # Tableau 1
@@ -160,7 +162,7 @@ Tableau 1 - Salariés bénéficiant de la revalorisation du Smic au 1er novembre
 <!-- tableau id=p004-t004 feuille="Tableau 1" plage=A4:F18 -->
 - **Unité** : En %
 
-|  | Bénéficiaires › Effectifs (en milliers) | Bénéficiaires › Part des effectifs totaux | Bénéficiaires › Part de femmes parmi les bénéficiaires | Bénéficiaires › Part des effectifs à temps complet | Bénéficiaires › Part des effectifs à à temps partiel |
+|  | Bénéficiaires › Effectifs (en milliers) | Bénéficiaires › Part des effectifs totaux | Bénéficiaires › Part de femmes parmi les bénéficiaires | Bénéficiaires › Part des effectifs à temps complet | Bénéficiaires › Part des effectifs à temps partiel |
 | --- | --- | --- | --- | --- | --- |
 | 1 à 9 salariés | 660 | 19,4 | 54,4 | 16,6 | 26,4 |
 | 1 salarié | 110 | 23,8 | 63,5 | 18,5 | 33,6 |
@@ -215,18 +217,10 @@ Tableau A - Salariés bénéficiant de la revalorisation du Smic au 1er janvier 
 
 Tableau 2 - Salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024, par branche professionnelle regroupée
 
-En %
-
-Cris
-
-Conventions regroupées pour l'information statistique
-
-Effectifs salariés au 31 décembre 2023 (en milliers)
-
 <!-- tableau id=p006-t006 feuille="Tableau 2" plage=A6:G29 -->
-- **Titre** : Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024
+- **Unité** : En %
 
-|  |  |  | Ensemble des salariés › 1er janvier 2024 | Ensemble des salariés › 1er novembre 2024 | Salariés à temps partiel › 1er janvier 2024 | Salariés à temps partiel › 1er novembre 2024 |
+| Cris | Conventions regroupées pour l'information statistique | Effectifs salariés au 31 décembre 2023 (en milliers) | Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024 › Ensemble des salariés › 1er janvier 2024 | Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024 › Ensemble des salariés › 1er novembre 2024 | Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024 › Salariés à temps partiel › 1er janvier 2024 | Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024 › Salariés à temps partiel › 1er novembre 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A | Métallurgie et sidérurgie | 1 610 | 2,9 | 2,1 | 6,0 | 3,4 |
 | B | Bâtiment et travaux publics | 1 580 | 9,9 | 7,9 | 23,3 | 16,4 |
@@ -261,18 +255,10 @@ Effectifs salariés au 31 décembre 2023 (en milliers)
 
 Tableau B - Salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024, par branche professionnelle regroupée et selon les principales conventions collectives de branche
 
-En %
-
-Cris
-
-Conventions regroupées pour l'information statistique (Cris) et principales conventions collectives (IDCC)
-
-Effectifs salariés au 31 décembre 2023
-
 <!-- tableau id=p007-t006 feuille="Tableau B" plage=A6:G66 -->
-- **Titre** : Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024
+- **Unité** : En %
 
-|  |  |  | Ensemble des salariés › 1er janvier 2024 | Ensemble des salariés › 1er novembre 2024 | Salariés à temps partiel › 1er janvier 2024 | Salariés à temps partiel › 1er novembre 2024 |
+| Cris | Conventions regroupées pour l'information statistique (Cris) et principales conventions collectives (IDCC) | Effectifs salariés au 31 décembre 2023 | Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024 › Ensemble des salariés › 1er janvier 2024 | Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024 › Ensemble des salariés › 1er novembre 2024 | Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024 › Salariés à temps partiel › 1er janvier 2024 | Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024 › Salariés à temps partiel › 1er novembre 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A | MÉTALLURGIE ET SIDÉRURGIE | 1 614 300 | 2,9 | 2,1 | 6,0 | 3,4 |
 | B * | BÂTIMENT ET TRAVAUX PUBLICS | 1 584 100 | 9,9 | 7,9 | 23,3 | 16,4 |
@@ -384,10 +370,9 @@ Graphique 2 - Proportion de femmes parmi les bénéficiaires de la revalorisatio
 
 Tableau C - Salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024, par secteur d'activité
 
-En %
-
 <!-- tableau id=p009-t006 feuille="Tableau C" plage=A6:E26 -->
 - **Titre** : Proportion de salariés bénéficiant de la revalorisation du Smic au 1er janvier 2024 ou au 1er novembre 2024
+- **Unité** : En %
 
 |  | Ensemble des salariés › 1er janvier 2024 | Ensemble des salariés › 1er novembre 2024 | Salariés à temps partiel › 1er janvier 2024 | Salariés à temps partiel › 1er novembre 2024 |
 | --- | --- | --- | --- | --- |
@@ -533,14 +518,8 @@ Données complémentaires EC1  : Composition de la rémunération brute pour les
 
 Données complémentaires EC2 : éléments variables de rémunération : proportion de salariés concernés et poids moyen dans leur rémunération en 2022
 
-Éléments variables de la rémunération
-
-Proportion (en %) de salariés touchant un élément variable de rémunération parmi…
-
 <!-- tableau id=p013-t004 feuille="Données complémentaires - EC2" plage=A4:H15 -->
-- **Titre** : Poids moyen (en %) de l'élément variable dans la rémunération totale des salariés percevant cet élément variable
-
-|  | … les salariés dont le salaire de base est "proche du Smic" › Ensemble | … les salariés dont le salaire de base est "proche du Smic" › dont parmi ceux avec une rémunération totale inférieure à 1,05 Smic | … les salariés dont le salaire de base est "proche du Smic" › dont parmi ceux avec une rémunération totale comprise entre 1,05 et 1,3 Smic | … les salariés dont le salaire de base est "proche du Smic" › dont parmi ceux avec une rémunération totale supérieure à 1,3 Smic | … l'ensemble des salariés | Salariés dont le salaire de base est "proche du Smic" | Ensemble des salariés |
+| Éléments variables de la rémunération | Proportion (en %) de salariés touchant un élément variable de rémunération parmi… › … les salariés dont le salaire de base est "proche du Smic" › Ensemble | Proportion (en %) de salariés touchant un élément variable de rémunération parmi… › … les salariés dont le salaire de base est "proche du Smic" › dont parmi ceux avec une rémunération totale inférieure à 1,05 Smic | Proportion (en %) de salariés touchant un élément variable de rémunération parmi… › … les salariés dont le salaire de base est "proche du Smic" › dont parmi ceux avec une rémunération totale comprise entre 1,05 et 1,3 Smic | Proportion (en %) de salariés touchant un élément variable de rémunération parmi… › … les salariés dont le salaire de base est "proche du Smic" › dont parmi ceux avec une rémunération totale supérieure à 1,3 Smic | Proportion (en %) de salariés touchant un élément variable de rémunération parmi… › … l'ensemble des salariés | Poids moyen (en %) de l'élément variable dans la rémunération totale des salariés percevant cet élément variable › Salariés dont le salaire de base est "proche du Smic" | Poids moyen (en %) de l'élément variable dans la rémunération totale des salariés percevant cet élément variable › Ensemble des salariés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prime d'ancienneté | 36 | 27 | 40 | 48 | 32 | 5,5 | 5,5 |
 | Prime de contrainte de travail | 31 | 18 | 35 | 52 | 26 | 5,4 | 5,0 |
@@ -561,21 +540,14 @@ Proportion (en %) de salariés touchant un élément variable de rémunération 
 
 Données complémentaires EC3 : Répartition des salariés par sexe, diplôme et secteur d'activité, selon leur niveau de rémunération en 2022
 
-En %
-
-Salariés dont le salaire de base est "proche du Smic"
-
-Salariés "au Smic"
-
-Ensemble des salariés
-
 <!-- tableau id=p014-t006 feuille="Données complémentaires - EC3" plage=A6:D23 -->
-- **Titre** : Sexe :
+- **Unité** : En %
 
-|  |  |  |  |
+|  | Salariés dont le salaire de base est "proche du Smic" | Salariés "au Smic" | Ensemble des salariés |
 | --- | --- | --- | --- |
-| Homme | 47 | 40 | 56 |
-| Femme | 53 | 60 | 44 |
+| Sexe : |  |  |  |
+| › Homme | 47 | 40 | 56 |
+| › Femme | 53 | 60 | 44 |
 | Niveau de diplôme : |  |  |  |
 | › CEP ou sans diplôme | 32 | 36 | 15 |
 | › Brevet, CAP, BEP | 33 | 30 | 24 |

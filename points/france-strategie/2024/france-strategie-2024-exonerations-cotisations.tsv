@@ -30,6 +30,9 @@ p075-t140	1:1	18183000000	1000000	taille-d-entreprise:10-a-49-salaries
 p075-t140	2:1	14435000000	1000000	taille-d-entreprise:50-a-249-salaries
 p075-t140	3:1	24049000000	1000000	taille-d-entreprise:250-salaries-ou-plus
 p075-t140	4:1	72697000000	1000000	
+p134	*			dispositif:revalorisation-du-smic exercice:2023 statut:realisation
+p134	([3,1] millions de personnes) ont ainsi	3100000	1000000	grandeur:beneficiaires unite:salarie
+p134	en 2023, [17,3 %] des salariés	17.3		grandeur:part-de-beneficiaires-parmi-les-salaries unite:pourcentage
 p230	*			dispositif:prime-de-partage-de-la-valeur exercice:2023 statut:realisation
 p230	PPV en 2023, à [5,9] M de salariés	5900000	1000000	grandeur:beneficiaires unite:salarie
 p230	[5,3 Md€] ont été versés sous la forme de PPV en 2023	5300000000	1000000000	grandeur:montant-verse unite:euro

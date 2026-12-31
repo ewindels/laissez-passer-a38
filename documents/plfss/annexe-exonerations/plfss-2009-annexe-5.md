@@ -769,14 +769,14 @@ Employeurs du secteur privé tenus de cotiser au régime d’assurance chômage 
 
 Sont exclus : les particuliers employeurs, l’État, les collectivités territoriales, les établissements publics administratifs, les employeurs relevant des autres régimes spéciaux pour leurs seuls salariés affiliés à ces régimes.
 
-<!-- tableau id=p023-t249 pages=23 -->
-|  |  |
-| --- | --- |
-| Règles de cumul | Mesure cumulable avec : - la réduction sur l’avantage repas des HCR (cf. fiche n° 33) ; - la déduction forfaitaire des cotisations patronales de sécurité sociale dues au titre des heures supplémentaires (cf. fiche n° 2). |
-| › Entrée en vigueur | 1er juillet 2003 (1er octobre 2007 pour la réduction générale telle que modifiée par la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat). |
-| › Données chiffrées 2007 (source : tous régimes concernés) | Effectifs exonérés : 10 036 406 Établissements déclarants : 1 323 138 |
-| › Compensation | Dispositif d’allègement général compensé par l’affectation d’un ensemble de neuf impôts aux régimes de sécurité sociale concernés. |
-<!-- /tableau -->
+<!-- champs id=p023-t249 -->
+- **Règles de cumul** : Mesure cumulable avec : - la réduction sur l’avantage repas des HCR (cf. fiche n° 33) ; - la déduction forfaitaire des cotisations patronales de sécurité sociale dues au titre des heures supplémentaires (cf. fiche n° 2).
+- **Entrée en vigueur** : 1er juillet 2003 (1er octobre 2007 pour la réduction générale telle que modifiée par la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat).
+- **Données chiffrées 2007 (source : tous régimes concernés)** :
+- **Effectifs exonérés** : 10 036 406
+- **Établissements déclarants** : 1 323 138
+- **Compensation** : Dispositif d’allègement général compensé par l’affectation d’un ensemble de neuf impôts aux régimes de sécurité sociale concernés.
+<!-- /champs -->
 
 <!-- p. 24 -->
 

@@ -1,5 +1,8 @@
 lieu	position	valeur	facteur	tags
-*	*			administration:robss grandeur:cout unite:euro
+p016	*			dispositif:reduction-generale exercice:2006 grandeur:beneficiaires statut:realisation
+p016	Effectifs exonérés : [9 441 599]	9441599		unite:salarie
+p016	Établissements déclarants :  [1 369 584]	1369584		unite:etablissement
+p179-t196	*			administration:robss grandeur:cout unite:euro
 p179-t196	*:2			etape:execution exercice:2006
 p179-t196	*:3			edition:2008 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
 p179-t196	*:5			edition:2008 exercice:2008 publication:plfss scenario:tendanciel statut:prevision
@@ -146,6 +149,7 @@ p179-t196	45:5	2989000000	1000000
 p179-t196	46:2	22905000000	1000000	
 p179-t196	46:3	25560000000	1000000	
 p179-t196	46:5	25710000000	1000000	
+p180-t133	*			administration:robss grandeur:cout unite:euro
 p180-t133	*:2			etape:execution exercice:2006
 p180-t133	*:3			edition:2008 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
 p180-t133	*:5			edition:2008 exercice:2008 publication:plfss scenario:tendanciel statut:prevision
