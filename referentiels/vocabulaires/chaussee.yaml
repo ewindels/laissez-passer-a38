@@ -1,0 +1,26 @@
+cle: chaussee
+sens: "la forme de la chaussée (séparation centrale, nombre de voies) sur laquelle porte la valeur"
+absent: "toutes les chaussées"
+# Catégories du fichier national des accidents (ONISR). Se croise avec `reseau-routier`, qui dit le milieu. Hors
+# agglomération et hors autoroute, `chaussee-simple` est ce qui approche le mieux les routes bidirectionnelles passées à
+# 80 km/h en 2018 ; elle compte aussi les chaussées à une voie. Jusqu'en 2016, beaucoup d'accidents sont en
+# `indeterminee` : la hausse de `chaussee-simple` entre 2016 et 2017 vient d'un meilleur remplissage.
+valeurs:
+  chaussees-separees:
+    nom: "Chaussées séparées"
+  chaussee-simple:
+    nom: "Chaussée simple"
+  chaussee-simple-a-1-voie:
+    nom: "Chaussée simple à 1 voie"
+  chaussee-simple-a-2-voies:
+    nom: "Chaussée simple à 2 voies"
+  chaussee-simple-a-3-voies:
+    nom: "Chaussée simple à 3 voies"
+  chaussee-simple-a-4-voies-et-plus:
+    nom: "Chaussée simple à 4 voies et plus"
+  autre-chaussee-simple:
+    nom: "Autre chaussée simple"
+  voie-a-affectation-variable:
+    nom: "Voie à affectation variable"
+  indeterminee:
+    nom: "Indéterminée"

@@ -150,12 +150,8 @@ Les données agrégées réunies dans le présent document sont extraites du Fic
 
 # Page 4
 
-RESULTATS GENERAUX
-
-2012 France métropolitaine
-
 <!-- tableau id=p004-t005 feuille="Page 4" plage=A5:K47 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -189,16 +185,14 @@ RESULTATS GENERAUX
 | › Milieu urbain | 42 454 | 979 | 13 898 | 1 027 | 14 370 | 36 470 | 50 840 |
 | › Rase campagne | 17 983 | 2 407 | 11 727 | 2 626 | 12 772 | 12 239 | 25 011 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 5
 
-RESULTATS GENERAUX
-
-2012 France métropolitaine
-
 <!-- tableau id=p005-t005 feuille="Page 5" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -232,18 +226,16 @@ RESULTATS GENERAUX
 | › Bretelles | 878 | 44 | 336 | 47 | 364 | 826 | 1 190 |
 | › Autres voies (*) | 782 | 17 | 379 | 18 | 398 | 522 | 920 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 23 125 | 34 054 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 (*) hors bretelles
 
 # Page 6
 
-RESULTATS GENERAUX
-
-2012 France métropolitaine
-
 <!-- tableau id=p006-t005 feuille="Page 6" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -274,18 +266,16 @@ RESULTATS GENERAUX
 | › Parkings publics | 406 | 14 | 180 | 14 | 172 | 255 | 427 |
 | › Autres voies (**) | 788 | 17 | 380 | 18 | 400 | 527 | 927 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 (**) y compris les bretelles attachées à ce réseau
 
 # Page 7
 
-REGIONS
-
-2012 France métropolitaine
-
 <!-- tableau id=p007-t005 feuille="Page 7" plage=A5:L31 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : REGIONS, 2012 France métropolitaine
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -312,16 +302,14 @@ REGIONS
 | 21 | Provence-Alpes-Côte-d'Azur | 7 388 | 325 | 3 059 | 347 | 3 350 | 6 109 | 9 459 |
 | 22 | Rhône-Alpes | 5 077 | 327 | 2 584 | 351 | 2 795 | 3 934 | 6 729 |
 |  | Total France métropole | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 8
 
-DEPARTEMENTS (1/2)
-
-2012 France métropolitaine
-
 <!-- tableau id=p008-t005 feuille="Page 8" plage=A5:L105 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS (1/2), 2012 France métropolitaine
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -422,16 +410,14 @@ DEPARTEMENTS (1/2)
 | 94 | Val-de-Marne | 2 359 | 25 | 489 | 27 | 500 | 2 267 | 2 767 |
 | 95 | Val-d'Oise | 1 154 | 31 | 333 | 33 | 342 | 1 071 | 1 413 |
 |  | Total France métropole | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 9
 
-DEPARTEMENTS (2/2)
-
-2012 France métropolitaine
-
 <!-- tableau id=p009-t005 feuille="Page 9" plage=A5:L105 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS (2/2), 2012 France métropolitaine
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,16 +518,14 @@ DEPARTEMENTS (2/2)
 | 94 | Val-de-Marne | 2 390 | 27 | 512 | 32 | 537 | 2 259 | 2 796 |
 | 95 | Val-d'Oise | 1 024 | 28 | 321 | 29 | 324 | 920 | 1 244 |
 |  | Total France métropole | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 10
 
-REPARTITION DES VEHICULES IMPLIQUES
-
-2012 France métropolitaine
-
 <!-- tableau id=p010-t005 feuille="Page 10" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : REPARTITION DES VEHICULES IMPLIQUES, 2012 France métropolitaine
 
 |  |  | Milieu urbain › Nombre | Milieu urbain › % | Rase campagne › Nombre | Rase campagne › % | Tous réseaux › Nombre | Tous réseaux › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -579,16 +563,14 @@ REPARTITION DES VEHICULES IMPLIQUES
 | › | Tramways | 142 | 0,2 | . | . | 142 | 0,14 |
 | › | Autres ou indéterminés | 241 | 0,34 | 92 | 0,29 | 333 | 0,32 |
 | › | Tous véhicules | 71 106 | 100.00 | 31 677 | 100.00 | 102 783 | 100.00 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 11
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2012 France métropolitaine
-
 <!-- tableau id=p011-t005 feuille="Page 11" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -630,18 +612,16 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteurs | 2 523 | 17 792 | 31 904 | 49 696 |
 |  | Passagers | 641 | 5 139 | 9 769 | 14 908 |
 |  | Ensemble | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 12
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-MILIEU URBAIN
-
-2012 France métropolitaine
-
 <!-- tableau id=p012-t005 feuille="Page 12" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : MILIEU URBAIN, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -683,18 +663,16 @@ MILIEU URBAIN
 |  | Conducteurs | 568 | 8 747 | 23 443 | 32 190 |
 |  | Passagers | 125 | 1 730 | 6 144 | 7 874 |
 |  | Ensemble | 1 027 | 14 370 | 36 470 | 50 840 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 13
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-RASE CAMPAGNE
-
-2012 France métropolitaine
-
 <!-- tableau id=p013-t005 feuille="Page 13" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RASE CAMPAGNE, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -736,18 +714,16 @@ RASE CAMPAGNE
 |  | Conducteurs | 1 955 | 9 045 | 8 461 | 17 506 |
 |  | Passagers | 516 | 3 409 | 3 625 | 7 034 |
 |  | Ensemble | 2 626 | 12 772 | 12 239 | 25 011 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 14
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTOROUTES (hors bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p014-t005 feuille="Page 14" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTOROUTES (hors bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -789,18 +765,16 @@ AUTOROUTES (hors bretelles)
 |  | Conducteurs | 128 | 1 073 | 2 867 | 3 940 |
 |  | Passagers | 71 | 640 | 1 038 | 1 678 |
 |  | Ensemble | 223 | 1 728 | 3 910 | 5 638 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 15
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTOROUTES (y compris bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p015-t005 feuille="Page 15" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTOROUTES (y compris bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -842,18 +816,16 @@ AUTOROUTES (y compris bretelles)
 |  | Conducteurs | 140 | 1 175 | 3 121 | 4 296 |
 |  | Passagers | 77 | 702 | 1 136 | 1 838 |
 |  | Ensemble | 242 | 1 894 | 4 263 | 6 157 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 16
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES NATIONALES (hors bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p016-t005 feuille="Page 16" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES NATIONALES (hors bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -895,18 +867,16 @@ ROUTES NATIONALES (hors bretelles)
 |  | Conducteurs | 229 | 1 162 | 1 918 | 3 080 |
 |  | Passagers | 67 | 428 | 818 | 1 246 |
 |  | Ensemble | 322 | 1 748 | 2 884 | 4 632 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 17
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES NATIONALES (y compris bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p017-t005 feuille="Page 17" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES NATIONALES (y compris bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -948,18 +918,16 @@ ROUTES NATIONALES (y compris bretelles)
 |  | Conducteurs | 242 | 1 212 | 2 017 | 3 229 |
 |  | Passagers | 69 | 446 | 881 | 1 327 |
 |  | Ensemble | 339 | 1 817 | 3 049 | 4 866 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 18
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES DEPARTEMENTALES (hors bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p018-t005 feuille="Page 18" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES DEPARTEMENTALES (hors bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1001,18 +969,16 @@ ROUTES DEPARTEMENTALES (hors bretelles)
 |  | Conducteurs | 1 751 | 9 302 | 8 323 | 17 625 |
 |  | Passagers | 431 | 2 841 | 3 038 | 5 879 |
 |  | Ensemble | 2 408 | 13 295 | 12 318 | 25 613 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 19
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES DEPARTEMENTALES  (y compris bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p019-t005 feuille="Page 19" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES DEPARTEMENTALES  (y compris bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1054,18 +1020,16 @@ ROUTES DEPARTEMENTALES  (y compris bretelles)
 |  | Conducteurs | 1 758 | 9 384 | 8 431 | 17 815 |
 |  | Passagers | 433 | 2 857 | 3 073 | 5 930 |
 |  | Ensemble | 2 418 | 13 397 | 12 463 | 25 860 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 20
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-VOIES COMMUNALES (hors bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p020-t005 feuille="Page 20" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VOIES COMMUNALES (hors bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1107,18 +1071,16 @@ VOIES COMMUNALES (hors bretelles)
 |  | Conducteurs | 363 | 5 724 | 17 734 | 23 458 |
 |  | Passagers | 62 | 1 067 | 4 525 | 5 592 |
 |  | Ensemble | 616 | 9 394 | 27 907 | 37 301 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 21
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-VOIES COMMUNALES (y compris bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p021-t005 feuille="Page 21" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VOIES COMMUNALES (y compris bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1160,18 +1122,16 @@ VOIES COMMUNALES (y compris bretelles)
 |  | Conducteurs | 363 | 5 746 | 17 861 | 23 607 |
 |  | Passagers | 62 | 1 070 | 4 552 | 5 622 |
 |  | Ensemble | 617 | 9 419 | 28 065 | 37 484 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 22
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTRES VOIES (y compris l'intégralité des bretelles)
-
-2012 France métropolitaine
-
 <!-- tableau id=p022-t005 feuille="Page 22" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTRES VOIES (y compris l'intégralité des bretelles), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1213,18 +1173,16 @@ AUTRES VOIES (y compris l'intégralité des bretelles)
 |  | Conducteurs | 52 | 531 | 1 062 | 1 593 |
 |  | Passagers | 10 | 163 | 350 | 513 |
 |  | Ensemble | 84 | 977 | 1 690 | 2 667 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 23
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTRES VOIES (dont bretelles propres à ces voies)
-
-2012 France métropolitaine
-
 <!-- tableau id=p023-t005 feuille="Page 23" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTRES VOIES (dont bretelles propres à ces voies), 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1266,18 +1224,16 @@ AUTRES VOIES (dont bretelles propres à ces voies)
 |  | Conducteurs | 20 | 275 | 474 | 749 |
 |  | Passagers | 0 | 64 | 127 | 191 |
 |  | Ensemble | 37 | 615 | 869 | 1 484 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 24
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-JOUR
-
-2012 France métropolitaine
-
 <!-- tableau id=p024-t005 feuille="Page 24" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : JOUR, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1319,18 +1275,16 @@ JOUR
 |  | Conducteurs | 1 484 | 11 941 | 22 127 | 34 068 |
 |  | Passagers | 337 | 3 011 | 6 052 | 9 063 |
 |  | Ensemble | 2 087 | 17 919 | 33 386 | 51 305 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 25
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-NUIT
-
-2012 France métropolitaine
-
 <!-- tableau id=p025-t005 feuille="Page 25" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : NUIT, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1372,18 +1326,16 @@ NUIT
 |  | Conducteurs | 1 039 | 5 851 | 9 777 | 15 628 |
 |  | Passagers | 304 | 2 128 | 3 717 | 5 845 |
 |  | Ensemble | 1 566 | 9 223 | 15 323 | 24 546 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 26
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HORS INTERSECTIONS
-
-2012 France métropolitaine
-
 <!-- tableau id=p026-t005 feuille="Page 26" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HORS INTERSECTIONS, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1425,18 +1377,16 @@ HORS INTERSECTIONS
 |  | Conducteurs | 2 217 | 13 509 | 20 937 | 34 446 |
 |  | Passagers | 567 | 4 121 | 6 683 | 10 804 |
 |  | Ensemble | 3 200 | 20 937 | 32 330 | 53 267 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 27
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-EN INTERSECTION
-
-2012 France métropolitaine
-
 <!-- tableau id=p027-t005 feuille="Page 27" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : EN INTERSECTION, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1478,18 +1428,16 @@ EN INTERSECTION
 | › | Conducteurs | 306 | 4 283 | 10 967 | 15 250 |
 |  | Passagers | 74 | 1 018 | 3 086 | 4 104 |
 | › | Ensemble | 453 | 6 205 | 16 379 | 22 584 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 28
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HOMMES
-
-2012 France métropolitaine
-
 <!-- tableau id=p028-t005 feuille="Page 28" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HOMMES, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1531,18 +1479,16 @@ HOMMES
 |  | Conducteurs | 2 090 | 13 835 | 21 791 | 35 626 |
 |  | Passagers | 361 | 2 379 | 4 018 | 6 397 |
 |  | Ensemble | 2 730 | 18 199 | 28 982 | 47 181 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 29
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-FEMMES
-
-2012 France métropolitaine
-
 <!-- tableau id=p029-t005 feuille="Page 29" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FEMMES, 2012 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1584,16 +1530,14 @@ FEMMES
 |  | Conducteurs | 433 | 3 957 | 10 113 | 14 070 |
 |  | Passagers | 280 | 2 760 | 5 751 | 8 511 |
 |  | Ensemble | 923 | 8 943 | 19 727 | 28 670 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 30
 
-VICTIMES SELON L'AGE
-
-2012 France métropolitaine
-
 <!-- tableau id=p030-t005 feuille="Page 30" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VICTIMES SELON L'AGE, 2012 France métropolitaine
 
 |  | Tous usagers › Tués | Tous usagers | Tous usagers › Blessés › hospi-talisés | Tous usagers › Blessés › légers | Tous usagers › Blessés › tous | Dont piétons › Tués | Dont piétons | Dont piétons › Blessés › hospi-talisés | Dont piétons › Blessés › légers | Dont piétons › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1642,18 +1586,16 @@ VICTIMES SELON L'AGE
 | › 22 ans | 105 |  | 770 | 1 490 | 2 260 | 6 |  | 41 | 121 | 162 |
 | › 23 ans | 107 |  | 701 | 1 413 | 2 114 | 8 |  | 40 | 88 | 128 |
 | › 24 ans | 85 |  | 667 | 1 338 | 2 005 | 2 |  | 31 | 87 | 118 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 31
 
 VICTIMES SELON L'AGE
 
-VELOS
-
-2012 France métropolitaine
-
 <!-- tableau id=p031-t005 feuille="Page 31" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VELOS, 2012 France métropolitaine
 
 |  | Cyclistes › Tués | Cyclistes | Cyclistes › Blessés › hospi-talisés | Cyclistes › Blessés › légers | Cyclistes › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1702,18 +1644,16 @@ VELOS
 | › 22 ans | 4 |  | 18 | 52 | 70 | 4 |  | 18 | 51 | 69 |
 | › 23 ans | 1 |  | 9 | 54 | 63 | 1 |  | 9 | 54 | 63 |
 | › 24 ans | 2 |  | 23 | 58 | 81 | 2 |  | 22 | 58 | 80 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 32
 
 VICTIMES SELON L'AGE
 
-CYCLOS
-
-2012 France métropolitaine
-
 <!-- tableau id=p032-t005 feuille="Page 32" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : CYCLOS, 2012 France métropolitaine
 
 |  | CYCLOMOTORISTES › Tués | CYCLOMOTORISTES | CYCLOMOTORISTES › Blessés › hospi-talisés | CYCLOMOTORISTES › Blessés › légers | CYCLOMOTORISTES › Blessés › tous | DONT CONDUCTEURS › Tués | DONT CONDUCTEURS | DONT CONDUCTEURS › Blessés › hospi-talisés | DONT CONDUCTEURS › Blessés › légers | DONT CONDUCTEURS › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1762,18 +1702,16 @@ CYCLOS
 | › 22 ans | 4 |  | 74 | 218 | 292 | 4 |  | 68 | 201 | 269 |
 | › 23 ans | 7 |  | 82 | 209 | 291 | 5 |  | 72 | 184 | 256 |
 | › 24 ans | 4 |  | 72 | 183 | 255 | 4 |  | 64 | 168 | 232 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 33
 
 VICTIMES SELON L'AGE
 
-MOTOS
-
-2012 France métropolitaine
-
 <!-- tableau id=p033-t005 feuille="Page 33" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : MOTOS, 2012 France métropolitaine
 
 |  | MOTOCYCLISTES › Tués | MOTOCYCLISTES | MOTOCYCLISTES › Blessés › hospi-talisés | MOTOCYCLISTES › Blessés › légers | MOTOCYCLISTES › Blessés › tous | DONT CONDUCTEURS › Tués | DONT CONDUCTEURS | DONT CONDUCTEURS › Blessés › hospi-talisés | DONT CONDUCTEURS › Blessés › légers | DONT CONDUCTEURS › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1822,18 +1760,16 @@ MOTOS
 | › 22 ans | 26 |  | 240 | 257 | 497 | 26 |  | 218 | 221 | 439 |
 | › 23 ans | 27 |  | 191 | 305 | 496 | 27 |  | 170 | 269 | 439 |
 | › 24 ans | 26 |  | 203 | 293 | 496 | 23 |  | 193 | 254 | 447 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 34
 
 VICTIMES SELON L'AGE
 
-TOUS USAGERS DE 2-ROUES
-
-2012 France métropolitaine
-
 <!-- tableau id=p034-t005 feuille="Page 34" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : TOUS USAGERS DE 2-ROUES, 2012 France métropolitaine
 
 |  | TOUS USAGERS DE 2-ROUES › Tués | TOUS USAGERS DE 2-ROUES | TOUS USAGERS DE 2-ROUES › Blessés › hospi-talisés | TOUS USAGERS DE 2-ROUES › Blessés › légers | TOUS USAGERS DE 2-ROUES › Blessés › tous | DONT CONDUCTEURS › Tués | DONT CONDUCTEURS | DONT CONDUCTEURS › Blessés › hospi-talisés | DONT CONDUCTEURS › Blessés › légers | DONT CONDUCTEURS › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1882,6 +1818,8 @@ TOUS USAGERS DE 2-ROUES
 | › 22 ans | 34 |  | 332 | 527 | 859 | 34 |  | 304 | 473 | 777 |
 | › 23 ans | 35 |  | 282 | 568 | 850 | 33 |  | 251 | 507 | 758 |
 | › 24 ans | 32 |  | 298 | 534 | 832 | 29 |  | 279 | 480 | 759 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 35
@@ -1890,10 +1828,8 @@ VICTIMES SELON L'AGE
 
 VL
 
-2012 France métropolitaine
-
 <!-- tableau id=p035-t005 feuille="Page 35" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2012 France métropolitaine
 
 |  | Tous usagers de VL › Tués | Tous usagers de VL | Tous usagers de VL › Blessés › hospi-talisés | Tous usagers de VL › Blessés › légers | Tous usagers de VL › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1942,6 +1878,8 @@ VL
 | › 22 ans | 58 |  | 358 | 764 | 1 122 | 47 |  | 249 | 512 | 761 |
 | › 23 ans | 55 |  | 349 | 700 | 1 049 | 41 |  | 246 | 501 | 747 |
 | › 24 ans | 45 |  | 294 | 659 | 953 | 29 |  | 205 | 470 | 675 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 36
@@ -1950,10 +1888,8 @@ VICTIMES SELON L'AGE
 
 VU
 
-2012 France métropolitaine
-
 <!-- tableau id=p036-t005 feuille="Page 36" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2012 France métropolitaine
 
 |  | Tous usagers de VUL › Tués | Tous usagers de VUL | Tous usagers de VUL › Blessés › hospi-talisés | Tous usagers de VUL › Blessés › légers | Tous usagers de VUL › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2002,6 +1938,8 @@ VU
 | › 22 ans | 4 |  | 16 | 48 | 64 | 4 |  | 11 | 32 | 43 |
 | › 23 ans | 3 |  | 14 | 37 | 51 | 3 |  | 11 | 26 | 37 |
 | › 24 ans | 3 |  | 24 | 34 | 58 | 2 |  | 16 | 23 | 39 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 37
@@ -2010,10 +1948,8 @@ VICTIMES SELON L'AGE
 
 PL
 
-2012 France métropolitaine
-
 <!-- tableau id=p037-t005 feuille="Page 37" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2012 France métropolitaine
 
 |  | Tous usagers de poids lourds › Tués | Tous usagers de poids lourds | Tous usagers de poids lourds › Blessés › hospi-talisés | Tous usagers de poids lourds › Blessés › légers | Tous usagers de poids lourds › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2062,6 +1998,8 @@ PL
 | › 22 ans | . |  | 9 | 8 | 17 | . |  | 7 | 7 | 14 |
 | › 23 ans | 2 |  | 11 | 5 | 16 | 2 |  | 8 | 4 | 12 |
 | › 24 ans | 2 |  | 5 | 5 | 10 | 2 |  | 2 | 5 | 7 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 38
@@ -2070,10 +2008,8 @@ VICTIMES SELON L'AGE
 
 TC
 
-2012 France métropolitaine
-
 <!-- tableau id=p038-t005 feuille="Page 38" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2012 France métropolitaine
 
 |  | Usagers de TC › Tués | Usagers de TC | Usagers de TC › Blessés › hospi-talisés | Usagers de TC › Blessés › légers | Usagers de TC › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2122,18 +2058,16 @@ TC
 | › 22 ans | . |  | 3 | 10 | 13 | . |  | . | 1 | 1 |
 | › 23 ans | . |  | 2 | 7 | 9 | . |  | . | 2 | 2 |
 | › 24 ans | . |  | 1 | 10 | 11 | . |  | . | . | . |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 39
 
 VICTIMES SELON L'AGE
 
-Autres usagers
-
-2012 France métropolitaine
-
 <!-- tableau id=p039-t005 feuille="Page 39" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Autres usagers, 2012 France métropolitaine
 
 |  | Autres usagers › Tués | Autres usagers | Autres usagers › Blessés › hospi-talisés | Autres usagers › Blessés › légers | Autres usagers › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,18 +2116,16 @@ Autres usagers
 | › 22 ans | 3 |  | 11 | 12 | 23 | . |  | 9 | 9 | 18 |
 | › 23 ans | 4 |  | 3 | 8 | 11 | 4 |  | 2 | 6 | 8 |
 | › 24 ans | 1 |  | 14 | 9 | 23 | 1 |  | 11 | 7 | 18 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 40
 
 VICTIMES SELON L'AGE
 
-Selon sexe
-
-2012 France métropolitaine
-
 <!-- tableau id=p040-t005 feuille="Page 40" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Selon sexe, 2012 France métropolitaine
 
 |  | Hommes › Tués | Hommes | Hommes › Blessés › hospi-talisés | Hommes › Blessés › légers | Hommes › Blessés › tous | Femmes › Tués | Femmes | Femmes › Blessés › hospi-talisés | Femmes › Blessés › légers | Femmes › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2242,16 +2174,14 @@ Selon sexe
 | › 22 ans | 89 |  | 587 | 904 | 1 491 | 16 |  | 183 | 586 | 769 |
 | › 23 ans | 84 |  | 518 | 867 | 1 385 | 23 |  | 183 | 546 | 729 |
 | › 24 ans | 65 |  | 515 | 796 | 1 311 | 20 |  | 152 | 542 | 694 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 41
 
-ACCIDENTS SELON LE MOIS
-
-2012 France métropolitaine
-
 <!-- tableau id=p041-t005 feuille="Page 41" plage=A5:K56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE MOIS, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2297,16 +2227,14 @@ ACCIDENTS SELON LE MOIS
 | › Novembre | 5 175 | 278 | 2 124 | 292 | 2 248 | 4 171 | 6 419 |
 | › Décembre | 5 046 | 296 | 1 990 | 319 | 2 044 | 4 128 | 6 172 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 42
 
-ACCIDENTS SELON LE TYPE DE JOUR
-
-2012 France métropolitaine
-
 <!-- tableau id=p042-t005 feuille="Page 42" plage=A5:K47 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TYPE DE JOUR, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2343,16 +2271,14 @@ ACCIDENTS SELON LE TYPE DE JOUR
 | › Veille de fête | 1 714 | 127 | 785 | 140 | 798 | 1 373 | 2 171 |
 | › Fête | 1 586 | 135 | 829 | 150 | 945 | 1 247 | 2 192 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 43
 
-ACCIDENTS SELON L'HEURE
-
-2012 France métropolitaine
-
 <!-- tableau id=p043-t005 feuille="Page 43" plage=A5:K33 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON L'HEURE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2381,18 +2307,16 @@ ACCIDENTS SELON L'HEURE
 | 22 - 23 h | 1 401 | 140 | 670 | 150 | 673 | 1 102 | 1 775 |
 | 23 - 24 h | 1 196 | 100 | 565 | 114 | 612 | 965 | 1 577 |
 | TOTAL | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 44
 
 ACCIDENTS SELON L'HEURE
 
-MILIEU URBAIN
-
-2012 France métropolitaine
-
 <!-- tableau id=p044-t005 feuille="Page 44" plage=A5:K33 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : MILIEU URBAIN, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2421,18 +2345,16 @@ MILIEU URBAIN
 | 22 - 23 h | 990 | 38 | 363 | 44 | 390 | 883 | 1 273 |
 | 23 - 24 h | 825 | 38 | 301 | 45 | 316 | 730 | 1 046 |
 | Total | 42 454 | 979 | 13 898 | 1 027 | 14 370 | 36 470 | 50 840 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 45
 
 ACCIDENTS SELON L'HEURE
 
-RASE CAMPAGNE
-
-2012 France métropolitaine
-
 <!-- tableau id=p045-t005 feuille="Page 45" plage=A5:K33 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RASE CAMPAGNE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2461,16 +2383,14 @@ RASE CAMPAGNE
 | 22 - 23 h | 411 | 102 | 307 | 106 | 283 | 219 | 502 |
 | 23 - 24 h | 371 | 62 | 264 | 69 | 296 | 235 | 531 |
 | Total | 17 983 | 2 407 | 11 727 | 2 626 | 12 772 | 12 239 | 25 011 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 46
 
-ACCIDENTS SELON LA LUMIERE
-
-2012 France métropolitaine
-
 <!-- tableau id=p046-t005 feuille="Page 46" plage=A5:K35 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA LUMIERE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2495,16 +2415,14 @@ ACCIDENTS SELON LA LUMIERE
 | › Nuit éclairage éteint | 579 | 33 | 238 | 36 | 247 | 494 | 741 |
 | › Nuit éclairage allumé | 10 409 | 345 | 3 654 | 373 | 3 879 | 9 184 | 13 063 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 47
 
-ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
-
-2012 France métropolitaine
-
 <!-- tableau id=p047-t005 feuille="Page 47" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA ROUTE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2541,16 +2459,14 @@ ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 | › Rase campagne | 794 | 49 | 379 | 53 | 404 | 650 | 1 054 |
 | Total | 2 182 | 80 | 941 | 84 | 977 | 1 690 | 2 667 |
 | Ensemble des réseaux | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 48
 
-ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
-
-2012 France métropolitaine
-
 <!-- tableau id=p048-t005 feuille="Page 48" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA ROUTE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2587,18 +2503,16 @@ ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 | › Rase campagne | 191 | 10 | 111 | 11 | 115 | 121 | 236 |
 | Total | 1 310 | 36 | 606 | 37 | 615 | 869 | 1 484 |
 | Ensemble des réseaux | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 49
 
 ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 
-JOUR - bretelles intégrées aux autres voies
-
-2012 France métropolitaine
-
 <!-- tableau id=p049-t005 feuille="Page 49" plage=A5:IV44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : JOUR - bretelles intégrées aux autres voies, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2635,18 +2549,16 @@ JOUR - bretelles intégrées aux autres voies
 | › Rase campagne | 543 | 30 | 247 | 34 | 263 | 452 | 715 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total | 1 558 | 51 | 645 | 55 | 662 | 1 208 | 1 870 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ensemble des réseaux | 41 257 | 1 933 | 16 902 | 2 087 | 17 919 | 33 386 | 51 305 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 50
 
 ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 
-JOUR - y compris bretelles attachées à chacun des réseaux
-
-2012 France métropolitaine
-
 <!-- tableau id=p050-t005 feuille="Page 50" plage=A5:IV44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : JOUR - y compris bretelles attachées à chacun des réseaux, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2683,18 +2595,16 @@ JOUR - y compris bretelles attachées à chacun des réseaux
 | › Rase campagne | 144 | 9 | 82 | 10 | 80 | 89 | 169 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total | 974 | 28 | 436 | 29 | 430 | 646 | 1 076 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ensemble des réseaux | 41 257 | 1 933 | 16 902 | 2 087 | 17 919 | 33 386 | 51 305 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 51
 
 ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 
-NUIT - bretelles intégrées aux autres voies
-
-2012 France métropolitaine
-
 <!-- tableau id=p051-t005 feuille="Page 51" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : NUIT - bretelles intégrées aux autres voies, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2731,18 +2641,16 @@ NUIT - bretelles intégrées aux autres voies
 | › Rase campagne | 251 | 19 | 132 | 19 | 141 | 198 | 339 |
 | Total | 624 | 29 | 296 | 29 | 315 | 482 | 797 |
 | Ensemble des réseaux | 19 180 | 1 453 | 8 723 | 1 566 | 9 223 | 15 323 | 24 546 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 52
 
 ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 
-NUIT  - y compris bretelles attachées à chacun des réseaux
-
-2012 France métropolitaine
-
 <!-- tableau id=p052-t005 feuille="Page 52" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : NUIT  - y compris bretelles attachées à chacun des réseaux, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2779,16 +2687,14 @@ NUIT  - y compris bretelles attachées à chacun des réseaux
 | › Rase campagne | 47 | 1 | 29 | 1 | 35 | 32 | 67 |
 | Total | 336 | 8 | 170 | 8 | 185 | 223 | 408 |
 | Ensemble des réseaux | 19 180 | 1 453 | 8 723 | 1 566 | 9 223 | 15 323 | 24 546 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 53
 
-ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE
-
-2012 France métropolitaine
-
 <!-- tableau id=p053-t005 feuille="Page 53" plage=A5:K47 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2819,16 +2725,14 @@ ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE
 | › à 4 voies et + | 3 752 | 61 | 822 | 63 | 854 | 3 742 | 4 596 |
 | › Indéterminés | 8 282 | 540 | 4 313 | 575 | 4 596 | 5 645 | 10 241 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 54
 
-ACCIDENTS SELON LE PROFIL EN LONG
-
-2012 France métropolitaine
-
 <!-- tableau id=p054-t005 feuille="Page 54" plage=A5:K35 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE PROFIL EN LONG, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2853,16 +2757,14 @@ ACCIDENTS SELON LE PROFIL EN LONG
 | › bas de côte | 764 | 89 | 412 | 98 | 437 | 568 | 1 005 |
 | › indeterminé | 4 658 | 343 | 2 403 | 370 | 2 526 | 3 334 | 5 860 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 55
 
-ACCIDENTS SELON LE TRACE EN PLAN
-
-2012 France métropolitaine
-
 <!-- tableau id=p055-t005 feuille="Page 55" plage=A5:K35 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TRACE EN PLAN, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2887,16 +2789,14 @@ ACCIDENTS SELON LE TRACE EN PLAN
 | › "en s" | 668 | 74 | 437 | 86 | 474 | 433 | 907 |
 | › indeterminé | 4 520 | 96 | 1 584 | 102 | 1 705 | 3 727 | 5 432 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 56
 
-SELON INTEMPERIES
-
-2012 France métropolitaine
-
 <!-- tableau id=p056-t005 feuille="Page 56" plage=A5:K50 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON INTEMPERIES, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2936,16 +2836,14 @@ SELON INTEMPERIES
 | › Autre | 449 | 33 | 217 | 42 | 236 | 329 | 565 |
 | › Indéterminé | 1 | . | 1 | 0 | 2 | 0 | 2 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 57
 
-SELON ETAT DE LA SURFACE
-
-2012 France métropolitaine
-
 <!-- tableau id=p057-t005 feuille="Page 57" plage=A5:K50 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON ETAT DE LA SURFACE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2985,16 +2883,14 @@ SELON ETAT DE LA SURFACE
 | › Autre | 275 | 30 | 175 | 32 | 185 | 154 | 339 |
 | › Indéterminé | 2 197 | 66 | 750 | 71 | 773 | 1 877 | 2 650 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 58
 
-ACCIDENTS SELON LE TYPE DE COLLISION
-
-2012 France métropolitaine
-
 <!-- tableau id=p058-t005 feuille="Page 58" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TYPE DE COLLISION, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3034,18 +2930,16 @@ ACCIDENTS SELON LE TYPE DE COLLISION
 | › Collisions multiples | 1 838 | 190 | 945 | 223 | 1 213 | 2 109 | 3 322 |
 | › Autres accidents | 3 386 | 84 | 918 | 90 | 952 | 3 226 | 4 178 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 59
 
 ACCIDENTS SELON LE NOMBRE
 
-DE VEHICULES IMPLIQUES
-
-2012 France métropolitaine
-
 <!-- tableau id=p059-t005 feuille="Page 59" plage=A5:K32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DE VEHICULES IMPLIQUES, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3067,18 +2961,16 @@ DE VEHICULES IMPLIQUES
 | › Trois | 3 352 | 190 | 1 194 | 219 | 1 512 | 3 985 | 5 497 |
 | › Quatre et plus | 810 | 58 | 294 | 70 | 402 | 1 364 | 1 766 |
 | Total | 60 437 | 3 386 | 25 625 | 3 653 | 27 142 | 48 709 | 75 851 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 60
 
 ACCIDENTS AVEC PIETONS
 
-SELON LE NOMBRE DE VEHICULES IMPLIQUES
-
-2012 France métropolitaine
-
 <!-- tableau id=p060-t005 feuille="Page 60" plage=A5:K32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LE NOMBRE DE VEHICULES IMPLIQUES, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3100,18 +2992,16 @@ SELON LE NOMBRE DE VEHICULES IMPLIQUES
 | › Trois | 20 | 1 | 9 | 1 | 13 | 24 | 37 |
 | › Quatre et plus | 4 | 2 | 4 | 4 | 3 | 3 | 6 |
 | Total | 11 293 | 485 | 4 631 | 493 | 4 364 | 7 770 | 12 134 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 61
 
 ACCIDENTS SANS PIETON
 
-SELON LE NOMBRE DE VEHICULES IMPLIQUES
-
-2012 France métropolitaine
-
 <!-- tableau id=p061-t005 feuille="Page 61" plage=A5:K32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LE NOMBRE DE VEHICULES IMPLIQUES, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3133,18 +3023,16 @@ SELON LE NOMBRE DE VEHICULES IMPLIQUES
 | › Trois | 3 332 | 189 | 1 185 | 218 | 1 499 | 3 961 | 5 460 |
 | › Quatre et plus | 806 | 56 | 290 | 66 | 399 | 1 361 | 1 760 |
 | Total | 49 144 | 2 901 | 20 994 | 3 160 | 22 778 | 40 939 | 63 717 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 62
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-SELON LA CATEGORIE DU VEHICULE
-
-2012 France métropolitaine
-
 <!-- tableau id=p062-t005 feuille="Page 62" plage=A5:IV44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LA CATEGORIE DU VEHICULE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3178,18 +3066,16 @@ SELON LA CATEGORIE DU VEHICULE
 | › Transport en commun | 48 | 4 | 19 | 5 | 65 | 110 | 175 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Autre véhicule | 222 | 35 | 149 | 35 | 136 | 97 | 233 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total | 12 464 | 1 301 | 6 968 | 1 394 | 6 933 | 7 447 | 14 380 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 63
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-SELON LA CATEGORIE DU VEHICULE          JOUR
-
-2012 France métropolitaine
-
 <!-- tableau id=p063-t005 feuille="Page 63" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LA CATEGORIE DU VEHICULE          JOUR, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3223,18 +3109,16 @@ SELON LA CATEGORIE DU VEHICULE          JOUR
 | › Transport en commun | 34 | 3 | 15 | 4 | 48 | 71 | 119 |
 | › Autre véhicule | 147 | 23 | 103 | 23 | 98 | 59 | 157 |
 | Total | 6 775 | 580 | 3 621 | 618 | 3 589 | 4 040 | 7 629 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 64
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-SELON LA CATEGORIE DU VEHICULE          NUIT
-
-2012 France métropolitaine
-
 <!-- tableau id=p064-t005 feuille="Page 64" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LA CATEGORIE DU VEHICULE          NUIT, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3268,18 +3152,16 @@ SELON LA CATEGORIE DU VEHICULE          NUIT
 | › Transport en commun | 14 | 1 | 4 | 1 | 17 | 39 | 56 |
 | › Autre véhicule | 75 | 12 | 46 | 12 | 38 | 38 | 76 |
 | Total | 5 689 | 721 | 3 347 | 776 | 3 344 | 3 407 | 6 751 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 65
 
 VEHICULES ET VICTIMES
 
-SELON L'OBSTACLE FIXE HEURTE
-
-2012 France métropolitaine
-
 <!-- tableau id=p065-t005 feuille="Page 65" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON L'OBSTACLE FIXE HEURTE, 2012 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3318,18 +3200,16 @@ SELON L'OBSTACLE FIXE HEURTE
 | › Autre obstacle sur trottoir | 320 | 33 | 172 | 206 | 378 |
 | Total obstacles fixes | 8 266 | 1 214 | 5 121 | 4 601 | 9 722 |
 | Sortie de chaussée sans obstacle | 496 | 42 | 299 | 283 | 582 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 66
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE                              MILIEU URBAIN
-
-2012 France métropolitaine
-
 <!-- tableau id=p066-t005 feuille="Page 66" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE                              MILIEU URBAIN, 2012 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3368,18 +3248,16 @@ FIXE HEURTE                              MILIEU URBAIN
 | › Autre obstacle sur trottoir | 247 | 20 | 119 | 170 | 289 |
 | Total obstacles fixes | 3 643 | 311 | 1 787 | 2 522 | 4 309 |
 | Sortie de chaus. sans obst. | 151 | 5 | 66 | 112 | 178 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 67
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE                        RASE CAMPAGNE
-
-2012 France métropolitaine
-
 <!-- tableau id=p067-t005 feuille="Page 67" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE                        RASE CAMPAGNE, 2012 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3418,18 +3296,16 @@ FIXE HEURTE                        RASE CAMPAGNE
 | › Autre obstacle sur trottoir | 73 | 13 | 53 | 36 | 89 |
 | Total obstacles fixes | 4 623 | 903 | 3 334 | 2 079 | 5 413 |
 | Sortie de chaus. sans obst. | 345 | 37 | 233 | 171 | 404 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 68
 
 VEHICULES ET VICTIMES SELON
 
-L'OBSTACLE MOBILE HEURTE
-
-2012 France métropolitaine
-
 <!-- tableau id=p068-t005 feuille="Page 68" plage=A5:I38 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : L'OBSTACLE MOBILE HEURTE, 2012 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3457,18 +3333,16 @@ L'OBSTACLE MOBILE HEURTE
 | › Animal sauvage | 141 | 9 | 103 | 54 | 157 |
 | › Autre obstacle mobile | 1 135 | 13 | 121 | 195 | 316 |
 | Total | 80 941 | 1 576 | 14 485 | 30 855 | 45 340 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 69
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT
-
-2012 France métropolitaine
-
 <!-- tableau id=p069-t005 feuille="Page 69" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT, 2012 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3497,18 +3371,16 @@ PRINCIPALE AVANT L'ACCIDENT
 | › Ouverture de porte | 317 | 1 | 4 | 17 | 21 |
 | › Arrêté (hors stationnement) | 2 886 | 14 | 187 | 1 482 | 1 669 |
 | › En stationnement (avec occupants) | 355 | 5 | 45 | 118 | 163 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 70
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT        MILIEU URBAIN
-
-2012 France métropolitaine
-
 <!-- tableau id=p070-t005 feuille="Page 70" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT        MILIEU URBAIN, 2012 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3537,18 +3409,16 @@ PRINCIPALE AVANT L'ACCIDENT        MILIEU URBAIN
 | › Ouverture de porte | 312 | 1 | 3 | 17 | 20 |
 | › Arrêté (hors stationnement) | 2 285 | 3 | 89 | 1 225 | 1 314 |
 | › En stationnement (avec occupants) | 273 | 0 | 21 | 94 | 115 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 71
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT     RASE CAMPAGNE
-
-2012 France métropolitaine
-
 <!-- tableau id=p071-t005 feuille="Page 71" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT     RASE CAMPAGNE, 2012 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3577,18 +3447,16 @@ PRINCIPALE AVANT L'ACCIDENT     RASE CAMPAGNE
 | › Ouverture de porte | 5 | 0 | 1 | 0 | 1 |
 | › Arrêté (hors stationnement) | 601 | 11 | 98 | 257 | 355 |
 | › En stationnement (avec occupants) | 81 | 5 | 24 | 24 | 48 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 72
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2012 France métropolitaine
-
 <!-- tableau id=p072-t005 feuille="Page 72" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2012 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3622,6 +3490,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 1 045 | 58 | 376 | 62 | 457 | 1 191 | 1 648 |
 | › Tracteur agricole | 198 | 45 | 170 | 49 | 147 | 61 | 208 |
 | › Autre véhicule | 1 183 | 87 | 563 | 93 | 544 | 859 | 1 403 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES
@@ -3634,12 +3504,8 @@ Les nombres de victimes indiqués pour chaque catégorie d'accident concernent l
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2012 France métropolitaine - bretelles intégrées aux autres voies
-
 <!-- tableau id=p073-t005 feuille="Page 73" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2012 France métropolitaine - bretelles intégrées aux autres voies
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3683,6 +3549,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 750 | 26 | 221 | 28 | 241 | 876 | 1 117 |
 | › Tracteur agricole | 35 | 7 | 28 | 7 | 21 | 12 | 33 |
 | › Autre véhicule | 710 | 36 | 297 | 38 | 289 | 539 | 828 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES
@@ -3695,12 +3563,8 @@ Les nombres de victimes indiqués pour chaque catégorie d'accident concernent l
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2012 France métropolitaine - y compris bretelles attachées à chacun des réseaux
-
 <!-- tableau id=p074-t005 feuille="Page 74" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2012 France métropolitaine - y compris bretelles attachées à chacun des réseaux
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3744,6 +3608,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 744 | 25 | 219 | 26 | 220 | 842 | 1 062 |
 | › Tracteur agricole | 35 | 7 | 28 | 7 | 21 | 12 | 33 |
 | › Autre véhicule | 706 | 35 | 295 | 37 | 288 | 535 | 823 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES

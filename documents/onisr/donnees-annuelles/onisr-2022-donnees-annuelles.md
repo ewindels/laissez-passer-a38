@@ -108,12 +108,8 @@ Aide mémoire
 
 # Page 4
 
-AIDE MÉMOIRE DE L'ACCIDENTALITÉ
-
-2022 France entière - Personnes tuées
-
 <!-- tableau id=p004-t005 feuille="Page 4" plage=B5:I64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : AIDE MÉMOIRE DE L'ACCIDENTALITÉ, 2022 France entière - Personnes tuées
 
 |  | Nombre de personnes tuées en 2022 | Part dans la mortalité en 2022 | Evolution de la mortalité 2022/2019 › Nombre | Evolution de la mortalité 2022/2019 › % | Evolution de la mortalité 2019/2010 | Evolution de la mortalité 2022/2010 | Evolution de la mortalité 2010/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -173,6 +169,8 @@ AIDE MÉMOIRE DE L'ACCIDENTALITÉ
 | › avec test positif aux stupéfiants | 672 | 20,6 % | -60 | -8,2 % | -33,9 % | -39,3 % | ND |
 | › usager non ou mal ceinturé | 411 | 23,6 % | 7 | 1,6 % | ND | ND | ND |
 | Total métropole | 3 267 | 92,0 % | 23 | 0,7 % | -18,7 % | -18,2 % | -51,1 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -242,12 +240,8 @@ AIDE MÉMOIRE DE L'ACCIDENTALITÉ
 
 # Page 6
 
-RESULTATS GENERAUX - selon le milieu
-
-2022 France entière (France métropolitaine et outre-mer)
-
 <!-- tableau id=p006-t005 feuille="Page 6" plage=B5:I25 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : RESULTATS GENERAUX - selon le milieu, 2022 France entière (France métropolitaine et outre-mer)
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -271,18 +265,16 @@ RESULTATS GENERAUX - selon le milieu
 | › Hors agglomération HA | 15 332 | 1 971 | 9 393 | 2 108 | 9 173 | 11 620 | 20 793 |
 | › Autoroute | 5 083 | 264 | 1 251 | 299 | 1 265 | 6 000 | 7 265 |
 | Total | 55 302 | 3 337 | 19 911 | 3 550 | 19 260 | 49 981 | 69 241 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 7
 
-RESULTATS GENERAUX - selon les forces de l'ordre
-
-2022 France entière (France métropolitaine et outre-mer)
-
 <!-- tableau id=p007-t005 feuille="Page 7" plage=B5:I27 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : RESULTATS GENERAUX - selon les forces de l'ordre, 2022 France entière (France métropolitaine et outre-mer)
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -308,6 +300,8 @@ RESULTATS GENERAUX - selon les forces de l'ordre
 | › - dont CRS | 4 425 | 103 | 542 | 112 | 520 | 5 604 | 6 124 |
 | › - dont SP | 21 286 | 746 | 5 511 | 777 | 5 322 | 21 307 | 26 629 |
 | Total | 55 302 | 3 337 | 19 911 | 3 550 | 19 260 | 49 981 | 69 241 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -318,12 +312,8 @@ RESULTATS GENERAUX - selon les forces de l'ordre
 
 RESULTATS GENERAUX - selon la catégorie de la route*
 
-Les accidents en intersection sont affectés à la catégorie de route la plus élevée.
-
-2022 France entière (France métropolitaine et outre-mer)
-
 <!-- tableau id=p008-t005 feuille="Page 8" plage=B5:I45 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Les accidents en intersection sont affectés à la catégorie de route la plus élevée., 2022 France entière (France métropolitaine et outre-mer)
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -367,6 +357,8 @@ Les accidents en intersection sont affectés à la catégorie de route la plus �
 | › Hors réseau public | 56 | 5 | 31 | 5 | 27 | 31 | 58 |
 | › Autre voie | 262 | 21 | 128 | 24 | 114 | 181 | 295 |
 | Total | 55 302 | 3 337 | 19 911 | 3 550 | 19 260 | 49 981 | 69 241 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -375,12 +367,8 @@ Les accidents en intersection sont affectés à la catégorie de route la plus �
 
 # Page 9
 
-REGIONS DE METROPOLE
-
-2022 France entière (France métropolitaine et outre-mer)
-
 <!-- tableau id=p009-t005 feuille="Page 9" plage=B5:I44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : REGIONS DE METROPOLE, 2022 France entière (France métropolitaine et outre-mer)
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -422,18 +410,16 @@ REGIONS DE METROPOLE
 | › Provence-Alpes-Côte-d'Azur | 4 649 | 289 | 1 941 | 300 | 1 924 | 4 329 | 6 253 |
 | › Rhône-Alpes | 5 219 | 297 | 2 165 | 315 | 2 138 | 4 626 | 6 764 |
 | Total France métropolitaine | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 10
 
-DEPARTEMENTS
-
-2022 France métropolitaine (1/2)
-
 <!-- tableau id=p010-t005 feuille="Page 10" plage=B5:K55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS, 2022 France métropolitaine (1/2)
 
 |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -486,18 +472,16 @@ DEPARTEMENTS
 | 46 | - | Lot | 105 | 8 | 74 | 8 | 66 | 48 | 114 |
 | 47 | - | Lot-et-Garonne | 225 | 27 | 130 | 28 | 118 | 185 | 303 |
 | 48 | - | Lozère | 73 | 7 | 50 | 7 | 50 | 41 | 91 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 11
 
-DEPARTEMENTS
-
-2022 France métropolitaine (2/2)
-
 <!-- tableau id=p011-t005 feuille="Page 11" plage=B5:K54 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS, 2022 France métropolitaine (2/2)
 
 |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,18 +533,16 @@ DEPARTEMENTS
 | 94 | - | Val-de-Marne | 2 280 | 21 | 223 | 21 | 220 | 2 503 | 2 723 |
 | 95 | - | Val-d'Oise | 855 | 28 | 180 | 32 | 171 | 1 054 | 1 225 |
 | Total France métropolitaine |  |  | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 12
 
-DEPARTEMENTS ET TERRITOIRES
-
-2022 Outre-Mer
-
 <!-- tableau id=p012-t005 feuille="Page 12" plage=B5:K22 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS ET TERRITOIRES, 2022 Outre-Mer
 
 |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -580,18 +562,16 @@ DEPARTEMENTS ET TERRITOIRES
 | › 988 | - | Nouvelle-Calédonie | 255 | 61 | 171 | 70 | 154 | 196 | 350 |
 | Total Autres OM * |  |  | 474 | 101 | 358 | 111 | 318 | 285 | 603 |
 | Total Outre-mer * |  |  | 2 922 | 260 | 1 299 | 283 | 1 236 | 2 575 | 3 811 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 13
 
-DEPARTEMENTS - selon le milieu
-
-2022 France métropolitaine (1/6)
-
 <!-- tableau id=p013-t005 feuille="Page 13" plage=B5:L74 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon le milieu, 2022 France métropolitaine (1/6)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -663,18 +643,16 @@ DEPARTEMENTS - selon le milieu
 |  |  |  | Hors agglo HA | 84 | 11 | 59 | 11 | 55 | 52 | 107 |
 |  |  |  | Autoroute | 13 | 3 | 7 | 3 | 5 | 11 | 16 |
 |  |  |  | Ensemble | 174 | 23 | 111 | 24 | 98 | 108 | 206 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 14
 
-DEPARTEMENTS - selon le milieu
-
-2022 France métropolitaine (2/6)
-
 <!-- tableau id=p014-t005 feuille="Page 14" plage=B5:L72 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon le milieu, 2022 France métropolitaine (2/6)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,18 +722,16 @@ DEPARTEMENTS - selon le milieu
 |  |  |  | Hors agglo HA | 305 | 31 | 149 | 34 | 148 | 274 | 422 |
 |  |  |  | Autoroute | 4 | 0 | 2 | 0 | 2 | 6 | 8 |
 |  |  |  | Ensemble | 748 | 42 | 250 | 45 | 242 | 672 | 914 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 15
 
-DEPARTEMENTS - selon le milieu
-
-2022 France métropolitaine (3/6)
-
 <!-- tableau id=p015-t005 feuille="Page 15" plage=B5:L74 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon le milieu, 2022 France métropolitaine (3/6)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -827,18 +803,16 @@ DEPARTEMENTS - selon le milieu
 |  |  |  | Hors agglo HA | 55 | 11 | 37 | 11 | 32 | 38 | 70 |
 |  |  |  | Autoroute | 15 | 1 | 10 | 1 | 15 | 12 | 27 |
 |  |  |  | Ensemble | 107 | 15 | 63 | 15 | 62 | 79 | 141 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 16
 
-DEPARTEMENTS - selon le milieu
-
-2022 France métropolitaine (4/6)
-
 <!-- tableau id=p016-t005 feuille="Page 16" plage=B5:L73 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon le milieu, 2022 France métropolitaine (4/6)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,6 +883,8 @@ DEPARTEMENTS - selon le milieu
 |  |  |  | Hors agglo HA | 327 | 28 | 135 | 29 | 129 | 331 | 460 |
 |  |  |  | Autoroute | 108 | 8 | 39 | 8 | 36 | 128 | 164 |
 |  |  |  | Ensemble | 2 192 | 59 | 482 | 61 | 463 | 2 276 | 2 739 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -1046,12 +1022,8 @@ DEPARTEMENTS - selon le milieu
 
 # Page 19
 
-DEPARTEMENTS - selon le milieu
-
-2022 Outre-Mer
-
 <!-- tableau id=p019-t005 feuille="Page 19" plage=B5:L56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon le milieu, 2022 Outre-Mer
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1105,18 +1077,16 @@ DEPARTEMENTS - selon le milieu
 |  |  |  | Hors agglo HA | 1 117 | 160 | 630 | 174 | 610 | 944 | 1 554 |
 |  |  |  | Autoroute | 86 | 4 | 31 | 5 | 37 | 95 | 132 |
 |  |  |  | Ensemble | 2 922 | 260 | 1 299 | 283 | 1 236 | 2 575 | 3 811 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 20
 
-DEPARTEMENTS - selon les forces de l'ordre
-
-2022 France métropolitaine (1/5)
-
 <!-- tableau id=p020-t005 feuille="Page 20" plage=B5:L71 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon les forces de l'ordre, 2022 France métropolitaine (1/5)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1185,18 +1155,16 @@ DEPARTEMENTS - selon les forces de l'ordre
 | › 2B | - | Haute-Corse | GN | 190 | 13 | 104 | 15 | 111 | 148 | 259 |
 |  |  |  | SP | 130 | 3 | 28 | 3 | 25 | 164 | 189 |
 |  |  |  | Ensemble | 320 | 16 | 132 | 18 | 136 | 312 | 448 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 21
 
-DEPARTEMENTS - selon les forces de l'ordre
-
-2022 France métropolitaine (2/5)
-
 <!-- tableau id=p021-t005 feuille="Page 21" plage=B5:L71 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon les forces de l'ordre, 2022 France métropolitaine (2/5)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,18 +1233,16 @@ DEPARTEMENTS - selon les forces de l'ordre
 | 41 | - | Loir-et-Cher | GN | 144 | 20 | 100 | 22 | 97 | 90 | 187 |
 |  |  |  | SP | 54 | 3 | 19 | 3 | 19 | 39 | 58 |
 |  |  |  | Ensemble | 198 | 23 | 119 | 25 | 116 | 129 | 245 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 22
 
-DEPARTEMENTS - selon les forces de l'ordre
-
-2022 France métropolitaine (3/5)
-
 <!-- tableau id=p022-t005 feuille="Page 22" plage=B5:L71 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon les forces de l'ordre, 2022 France métropolitaine (3/5)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1345,18 +1311,16 @@ DEPARTEMENTS - selon les forces de l'ordre
 | 61 | - | Orne | GN | 181 | 21 | 125 | 23 | 127 | 104 | 231 |
 |  |  |  | SP | 82 | 1 | 22 | 1 | 21 | 86 | 107 |
 |  |  |  | Ensemble | 263 | 22 | 147 | 24 | 148 | 190 | 338 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 23
 
-DEPARTEMENTS - selon les forces de l'ordre
-
-2022 France métropolitaine (4/5)
-
 <!-- tableau id=p023-t005 feuille="Page 23" plage=B5:L68 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon les forces de l'ordre, 2022 France métropolitaine (4/5)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1422,18 +1386,16 @@ DEPARTEMENTS - selon les forces de l'ordre
 | 80 | - | Somme | GN | 198 | 29 | 132 | 34 | 132 | 139 | 271 |
 |  |  |  | SP | 164 | 5 | 30 | 5 | 29 | 176 | 205 |
 |  |  |  | Ensemble | 362 | 34 | 162 | 39 | 161 | 315 | 476 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 24
 
-DEPARTEMENTS - selon les forces de l'ordre
-
-2022 France métropolitaine (5/5)
-
 <!-- tableau id=p024-t005 feuille="Page 24" plage=B5:L62 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS - selon les forces de l'ordre, 2022 France métropolitaine (5/5)
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1492,18 +1454,16 @@ DEPARTEMENTS - selon les forces de l'ordre
 |  |  |  | CRS | 4 425 | 103 | 542 | 112 | 520 | 5 604 | 6 124 |
 |  |  |  | SP | 19 388 | 697 | 5 047 | 725 | 4 859 | 19 311 | 24 170 |
 |  |  |  | Ensemble | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 25
 
-DEPARTEMENTS ET TERRITOIRES - selon les forces de l'ordre
-
-2022 Outre-mer
-
 <!-- tableau id=p025-t005 feuille="Page 25" plage=B5:L46 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS ET TERRITOIRES - selon les forces de l'ordre, 2022 Outre-mer
 
 |  |  |  |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1547,18 +1507,16 @@ DEPARTEMENTS ET TERRITOIRES - selon les forces de l'ordre
 | Total Outre-mer |  |  | GN | 1 024 | 211 | 835 | 231 | 773 | 579 | 1 352 |
 |  |  |  | SP | 1 898 | 49 | 464 | 52 | 463 | 1 996 | 2 459 |
 |  |  |  | Ensemble | 2 922 | 260 | 1 299 | 283 | 1 236 | 2 575 | 3 811 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 26
 
-DEPARTEMENTS ET TERRITOIRES - INDICATEURS (1/4)
-
-2022 France entière - Personnes tuées
-
 <!-- tableau id=p026-t005 feuille="Page 26" plage=B5:K64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS ET TERRITOIRES - INDICATEURS (1/4), 2022 France entière - Personnes tuées
 
 |  |  |  | Personnes tuées › total 2022 | Personnes tuées › total 2021 | Personnes tuées › Evolution 2022/2019 | Personnes tuées › taux moyen 2018-2022 › tous âges pour 1 million habitants (pop. 2022) | Personnes tuées › taux moyen 2018-2022 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2022) | Personnes tuées › taux moyen 2018-2022 › des 25-34 ans pour 1 million de 25-34 ans (pop. 2022) | Personnes tuées › taux moyen 2018-2022 › des 65 ans et plus pour 1 million de 65 ans et plus (pop. 2022) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1618,16 +1576,14 @@ DEPARTEMENTS ET TERRITOIRES - INDICATEURS (1/4)
 | 53 | - | Mayenne | 18 | 25 | 125 % | 53 | 84 | 100 | 88 |
 | 54 | - | Meurthe-et-Moselle | 36 | 33 | 24 % | 42 | 62 | 39 | 62 |
 | 55 | - | Meuse | 14 | 10 | -18 % | 78 | 108 | 102 | 100 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 # Page 27
 
-DEPARTEMENTS ET TERRITOIRES - INDICATEURS (2/4)
-
-2022 France entière - Personnes tuées
-
 <!-- tableau id=p027-t005 feuille="Page 27" plage=B5:H63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS ET TERRITOIRES - INDICATEURS (2/4), 2022 France entière - Personnes tuées
 
 |  |  |  | en moyenne 2018-2022 part dans la mortalité des personnes tuées | en moyenne 2018-2022 part dans la mortalité des personnes tuées | en moyenne 2018-2022 part dans la mortalité des personnes tuées | en moyenne 2018-2022 part dans la mortalité des personnes tuées |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1688,16 +1644,14 @@ DEPARTEMENTS ET TERRITOIRES - INDICATEURS (2/4)
 | › 53 | - | Mayenne | 17 % | 16 % | 38 % | 42 % |
 | › 54 | - | Meurthe-et-Moselle | 14 % | 16 % | 24 % | 43 % |
 | › 55 | - | Meuse | 21 % | 13 % | 26 % | 37 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 # Page 28
 
-DEPARTEMENTS ET TERRITOIRES - INDICATEURS (3/4)
-
-2022 France entière - Personnes tuées
-
 <!-- tableau id=p028-t005 feuille="Page 28" plage=B5:K65 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS ET TERRITOIRES - INDICATEURS (3/4), 2022 France entière - Personnes tuées
 
 |  |  |  | Personnes tuées › total 2022 | Personnes tuées › total 2021 | Personnes tuées › Evolution 2022/2019 | Personnes tuées › taux moyen 2018-2022 › tous âges pour 1 million habitants (pop. 2022) | Personnes tuées › taux moyen 2018-2022 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2022) | Personnes tuées › taux moyen 2018-2022 › des 25-34 ans pour 1 million de 25-34 ans (pop. 2022) | Personnes tuées › taux moyen 2018-2022 › des 65 ans et plus pour 1 million de 65 ans et plus (pop. 2022) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,6 +1712,8 @@ DEPARTEMENTS ET TERRITOIRES - INDICATEURS (3/4)
 | Total OM* |  |  | 283 | 275 | 11 % | 92 | 205 | 202 | 75 |
 | France (métropole+DOM) |  |  | 3439 | 3 127 | 1 % | 47 | 97 | 64 | 58 |
 | France (métropole+OM)* |  |  | 3550 | 3 219 | 1 % | 48 | 99 | 66 | 58 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 Accidentalité : source ONISR (fichier BAAC) - Population 2021 : Source Insee - * Données non labellisées
@@ -1766,12 +1722,8 @@ Accidentalité : source ONISR (fichier BAAC) - Population 2021 : Source Insee - 
 
 # Page 29
 
-DEPARTEMENTS ET TERRITOIRES - INDICATEURS (4/4)
-
-2022 France entière - Personnes tuées
-
 <!-- tableau id=p029-t005 feuille="Page 29" plage=B5:K64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : DEPARTEMENTS ET TERRITOIRES - INDICATEURS (4/4), 2022 France entière - Personnes tuées
 
 |  |  |  | en moyenne 2018-2022 part dans la mortalité des personnes tuées | en moyenne 2018-2022 part dans la mortalité des personnes tuées | en moyenne 2018-2022 part dans la mortalité des personnes tuées | en moyenne 2018-2022 part dans la mortalité des personnes tuées |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1833,6 +1785,8 @@ DEPARTEMENTS ET TERRITOIRES - INDICATEURS (4/4)
 | Total OM* |  |  | 22 % | 13 % | 50 % | 65 % |  |  |  |
 | › France (métropole+DOM) |  |  | 24 % | 19 % | 31 % | 43 % |  |  |  |
 | › France (métropole+OM)* |  |  | 24 % | 19 % | 32 % | 44 % |  |  |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 Accidentalité : source ONISR (fichier BAAC) - Population 2021 : Source Insee - * Données non labellisées
@@ -1841,12 +1795,8 @@ Accidentalité : source ONISR (fichier BAAC) - Population 2021 : Source Insee - 
 
 # Page 30
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2022 France métropolitaine
-
 <!-- tableau id=p030-t005 feuille="Page 30" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2022 France métropolitaine
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -1899,18 +1849,16 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteur | 2 331 | 12 512 | 31 723 | 44 235 |
 |  | Passager | 448 | 3 075 | 9 621 | 12 696 |
 |  | Ensemble | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 31
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2022 France métropolitaine + DOM
-
 <!-- tableau id=p031-t005 feuille="Page 31" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2022 France métropolitaine + DOM
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -1963,18 +1911,16 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteur | 2 443 | 13 127 | 33 153 | 46 280 |
 |  | Passager | 476 | 3 255 | 10 215 | 13 470 |
 |  | Ensemble | 3 439 | 18 942 | 49 696 | 68 638 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 32
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2022 France entière (France métropolitaine et outre-mer)*
-
 <!-- tableau id=p032-t005 feuille="Page 32" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2022 France entière (France métropolitaine et outre-mer)*
 
 |  |  | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -2027,6 +1973,8 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteur | 2 510 | 13 329 | 33 288 | 46 617 |
 |  | Passager | 503 | 3 339 | 10 345 | 13 684 |
 |  | Ensemble | 3 550 | 19 260 | 49 981 | 69 241 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2035,12 +1983,8 @@ VICTIMES PAR CATEGORIES D'USAGERS
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-GN - Gendarmerie
-
-2022 France métropolitaine
-
 <!-- tableau id=p033-t005 feuille="Page 33" plage=B5:F25 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : GN - Gendarmerie, 2022 France métropolitaine
 
 |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- |
@@ -2063,6 +2007,8 @@ GN - Gendarmerie
 | Piétons | 235 | 875 | 614 | 1 489 |
 | Usagers de véhicules | 2 107 | 10 814 | 10 233 | 21 047 |
 | Ensemble | 2 342 | 11 689 | 10 847 | 22 536 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2071,12 +2017,8 @@ GN - Gendarmerie
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-SP - Sécurité Publique
-
-2022 France métropolitaine
-
 <!-- tableau id=p034-t005 feuille="Page 34" plage=B5:F25 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : SP - Sécurité Publique, 2022 France métropolitaine
 
 |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- |
@@ -2099,6 +2041,8 @@ SP - Sécurité Publique
 | Piétons | 185 | 1 279 | 3 042 | 4 321 |
 | Usagers de véhicules | 540 | 3 580 | 16 269 | 19 849 |
 | Ensemble | 725 | 4 859 | 19 311 | 24 170 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2107,12 +2051,8 @@ SP - Sécurité Publique
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-CRS - Compagnies Républicaines de Sécurité
-
-2022 France métropolitaine
-
 <!-- tableau id=p035-t005 feuille="Page 35" plage=B5:F25 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : CRS - Compagnies Républicaines de Sécurité, 2022 France métropolitaine
 
 |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- |
@@ -2135,6 +2075,8 @@ CRS - Compagnies Républicaines de Sécurité
 | Piétons | 30 | 15 | 9 | 24 |
 | Usagers de véhicules | 82 | 505 | 5 595 | 6 100 |
 | Ensemble | 112 | 520 | 5 604 | 6 124 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2143,12 +2085,8 @@ CRS - Compagnies Républicaines de Sécurité
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-PPP - Préfecture de Police de Paris**
-
-2022 France métropolitaine
-
 <!-- tableau id=p036-t005 feuille="Page 36" plage=B5:F25 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : PPP - Préfecture de Police de Paris**, 2022 France métropolitaine
 
 |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- |
@@ -2171,6 +2109,8 @@ PPP - Préfecture de Police de Paris**
 | Piétons | 38 | 268 | 2 397 | 2 665 |
 | Usagers de véhicules | 50 | 688 | 9 247 | 9 935 |
 | Ensemble | 88 | 956 | 11 644 | 12 600 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2181,12 +2121,8 @@ PPP - Préfecture de Police de Paris**
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-EN AGGLOMERATION hors autoroute
-
-2022 France métropolitaine
-
 <!-- tableau id=p037-t005 feuille="Page 37" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : EN AGGLOMERATION hors autoroute, 2022 France métropolitaine
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -2239,6 +2175,8 @@ EN AGGLOMERATION hors autoroute
 |  | Conducteur | 642 | 5 203 | 20 213 | 25 416 |
 |  | Passager | 95 | 823 | 4 737 | 5 560 |
 |  | Ensemble | 1 039 | 8 233 | 30 825 | 39 058 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2247,12 +2185,8 @@ EN AGGLOMERATION hors autoroute
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HORS AGGLOMERATION hors autoroute
-
-2022 France métropolitaine
-
 <!-- tableau id=p038-t005 feuille="Page 38" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : HORS AGGLOMERATION hors autoroute, 2022 France métropolitaine
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -2305,6 +2239,8 @@ HORS AGGLOMERATION hors autoroute
 |  | Conducteur | 1 521 | 6 536 | 7 398 | 13 934 |
 |  | Passager | 285 | 1 827 | 3 112 | 4 939 |
 |  | Ensemble | 1 934 | 8 563 | 10 676 | 19 239 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2313,12 +2249,8 @@ HORS AGGLOMERATION hors autoroute
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTOROUTE
-
-2022 France métropolitaine
-
 <!-- tableau id=p039-t005 feuille="Page 39" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : AUTOROUTE, 2022 France métropolitaine
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -2371,6 +2303,8 @@ AUTOROUTE
 |  | Conducteur | 168 | 773 | 4 112 | 4 885 |
 |  | Passager | 68 | 425 | 1 772 | 2 197 |
 |  | Ensemble | 294 | 1 228 | 5 905 | 7 133 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2379,12 +2313,8 @@ AUTOROUTE
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-RN - Route nationale*
-
-2022 France métropolitaine
-
 <!-- tableau id=p040-t005 feuille="Page 40" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : RN - Route nationale*, 2022 France métropolitaine
 
 |  |  | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -2437,6 +2367,8 @@ RN - Route nationale*
 |  | Conducteur | 164 | 629 | 1 911 | 2 540 |
 |  | Passager | 53 | 265 | 720 | 985 |
 |  | Ensemble | 252 | 944 | 2 692 | 3 636 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2445,12 +2377,8 @@ RN - Route nationale*
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-RD - Route départementale hors territoire des métropoles urbaines ¹
-
-2022 France métropolitaine
-
 <!-- tableau id=p041-t005 feuille="Page 41" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : RD - Route départementale hors territoire des métropoles urbaines ¹, 2022 France métropolitaine
 
 |  |  | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -2503,6 +2431,8 @@ RD - Route départementale hors territoire des métropoles urbaines ¹
 |  | Conducteur | 1 457 | 6 998 | 7 741 | 14 739 |
 |  | Passager | 233 | 1 720 | 3 010 | 4 730 |
 |  | Ensemble | 1 849 | 9 446 | 11 484 | 20 930 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 ¹ - Liste des métropoles urbaines voir page 8.    * Données non labellisées.
@@ -2511,12 +2441,8 @@ RD - Route départementale hors territoire des métropoles urbaines ¹
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-Voie sur le territoire des métropoles urbaines  ¹
-
-2022 France métropolitaine
-
 <!-- tableau id=p042-t005 feuille="Page 42" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Voie sur le territoire des métropoles urbaines  ¹, 2022 France métropolitaine
 
 |  |  | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -2569,6 +2495,8 @@ Voie sur le territoire des métropoles urbaines  ¹
 |  | Conducteur | 248 | 2 150 | 13 173 | 15 323 |
 |  | Passager | 46 | 335 | 2 959 | 3 294 |
 |  | Ensemble | 395 | 3 249 | 19 918 | 23 167 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 ¹ - Liste des métropoles urbaines voir page 8.    * Données non labellisées.
@@ -2577,12 +2505,8 @@ Voie sur le territoire des métropoles urbaines  ¹
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-VC - Voie communale hors territoire des métropoles urbaines ¹
-
-2022 France métropolitaine
-
 <!-- tableau id=p043-t005 feuille="Page 43" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : VC - Voie communale hors territoire des métropoles urbaines ¹, 2022 France métropolitaine
 
 |  |  | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -2635,6 +2559,8 @@ VC - Voie communale hors territoire des métropoles urbaines ¹
 |  | Conducteur | 274 | 1 860 | 4 595 | 6 455 |
 |  | Passager | 44 | 316 | 1 103 | 1 419 |
 |  | Ensemble | 424 | 2 903 | 6 968 | 9 871 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 ¹ - Liste des métropoles urbaines voir page 8.    * Données non labellisées.
@@ -2643,12 +2569,8 @@ VC - Voie communale hors territoire des métropoles urbaines ¹
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-Parc de stationnement ouvert à la circulation publique*
-
-2022 France métropolitaine
-
 <!-- tableau id=p044-t005 feuille="Page 44 " plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Parc de stationnement ouvert à la circulation publique*, 2022 France métropolitaine
 
 |  |  | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -2701,6 +2623,8 @@ Parc de stationnement ouvert à la circulation publique*
 |  | Conducteur | 4 | 31 | 93 | 124 |
 |  | Passager | 1 | 5 | 32 | 37 |
 |  | Ensemble | 25 | 135 | 260 | 395 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2709,12 +2633,8 @@ Parc de stationnement ouvert à la circulation publique*
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-Autre voie*
-
-2022 France métropolitaine
-
 <!-- tableau id=p045-t005 feuille="Page 45" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Autre voie*, 2022 France métropolitaine
 
 |  |  | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -2767,6 +2687,8 @@ Autre voie*
 |  | Conducteur | 16 | 71 | 98 | 169 |
 |  | Passager | 3 | 9 | 25 | 34 |
 |  | Ensemble | 28 | 119 | 179 | 298 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2775,12 +2697,8 @@ Autre voie*
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-JOUR ¹
-
-2022 France métropolitaine
-
 <!-- tableau id=p046-t005 feuille="Page 46" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : JOUR ¹, 2022 France métropolitaine
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -2833,6 +2751,8 @@ JOUR ¹
 |  | Conducteur | 1 393 | 8 300 | 21 265 | 29 565 |
 |  | Passager | 227 | 1 721 | 5 633 | 7 354 |
 |  | Ensemble | 1 871 | 11 693 | 31 364 | 43 057 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2841,12 +2761,8 @@ JOUR ¹
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-NUIT ¹
-
-2022 France métropolitaine
-
 <!-- tableau id=p047-t005 feuille="Page 47" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : NUIT ¹, 2022 France métropolitaine
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -2899,6 +2815,8 @@ NUIT ¹
 |  | Conducteur | 938 | 4 212 | 10 457 | 14 669 |
 |  | Passager | 221 | 1 354 | 3 988 | 5 342 |
 |  | Ensemble | 1 395 | 6 331 | 16 041 | 22 372 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 ¹ Hors 5 Blessés légers pour lesquels l'information Lumière n'est pas connue.    * Données non labellisées.
@@ -2907,12 +2825,8 @@ NUIT ¹
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HOMMES
-
-2022 France métropolitaine
-
 <!-- tableau id=p048-t005 feuille="Page 48" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : HOMMES, 2022 France métropolitaine
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -2965,6 +2879,8 @@ HOMMES
 |  | Conducteur | 1 985 | 10 022 | 22 546 | 32 568 |
 |  | Passager | 258 | 1 461 | 4 578 | 6 039 |
 |  | Ensemble | 2 545 | 12 682 | 30 132 | 42 814 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -2973,12 +2889,8 @@ HOMMES
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-FEMMES
-
-2022 France métropolitaine
-
 <!-- tableau id=p049-t005 feuille="Page 49" plage=B5:H55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : FEMMES, 2022 France métropolitaine
 
 |  |  | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -3031,6 +2943,8 @@ FEMMES
 |  | Conducteur | 346 | 2 490 | 9 177 | 11 667 |
 |  | Passager | 190 | 1 614 | 5 043 | 6 657 |
 |  | Ensemble | 722 | 5 342 | 17 274 | 22 616 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3039,12 +2953,8 @@ FEMMES
 
 VICTIMES SELON L'AGE
 
-TOUS USAGERS
-
-2022 France métropolitaine
-
 <!-- tableau id=p050-t005 feuille="Page 50" plage=B5:F16 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : TOUS USAGERS, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T4 Usager | Tous usagers › Tués | Tous usagers › Blessés hospi- talisés* | Tous usagers › Blessés légers* | Tous usagers › Total blessés |
 | --- | --- | --- | --- | --- |
@@ -3057,6 +2967,8 @@ TOUS USAGERS
 | 75 ans et + | 495 | 1 347 | 1 762 | 3 109 |
 | Age indét. | 1 | 0 | 2 | 2 |
 | Total | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3065,12 +2977,8 @@ TOUS USAGERS
 
 VICTIMES SELON L'AGE
 
-TOUS Usagers, Dont PIETONS à pied et EDPsM
-
-2022 France métropolitaine
-
 <!-- tableau id=p051-t005 feuille="Page 51" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : TOUS Usagers, Dont PIETONS à pied et EDPsM, 2022 France métropolitaine
 
 |  | Tous usagers › Tués | Tous usagers › Blessés hospi- talisés* | Tous usagers › Blessés légers* | Tous usagers › Total blessés | Dont piétons à pied et EDPsM › Tués | Dont piétons à pied et EDPsM › Blessés hospi- talisés* | Dont piétons à pied et EDPsM › Blessés légers* | Dont piétons à pied et EDPsM › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3128,6 +3036,8 @@ TOUS Usagers, Dont PIETONS à pied et EDPsM
 | › 27 ans | 47 | 324 | 1 101 | 1 425 | 6 | 22 | 66 | 88 |
 | › 28 ans | 45 | 290 | 994 | 1 284 | 3 | 11 | 54 | 65 |
 | › 29 ans | 32 | 276 | 1 098 | 1 374 | 2 | 18 | 73 | 91 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3136,12 +3046,8 @@ TOUS Usagers, Dont PIETONS à pied et EDPsM
 
 VICTIMES SELON L'AGE
 
-Usagers d'engins de déplacement personnel EDP
-
-2022 France métropolitaine
-
 <!-- tableau id=p052-t005 feuille="Page 52" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers d'engins de déplacement personnel EDP, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | EDP sans moteur › Tués | EDP sans moteur › Blessés hospi- talisés* | EDP sans moteur › Blessés légers* | EDP sans moteur › Total blessés | EDP à moteur › Tués | EDP à moteur › Blessés hospi- talisés* | EDP à moteur › Blessés légers* | EDP à moteur › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3199,6 +3105,8 @@ Usagers d'engins de déplacement personnel EDP
 | › 27 ans | 0 | 0 | 3 | 3 | 0 | 2 | 3 | 5 |
 | › 28 ans | 0 | 2 | 5 | 7 | 0 | 2 | 3 | 5 |
 | › 29 ans | 0 | 2 | 3 | 5 | 0 | 3 | 5 | 8 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3207,12 +3115,8 @@ Usagers d'engins de déplacement personnel EDP
 
 VICTIMES SELON L'AGE
 
-Usagers de BICYCLETTES dont VAE
-
-2022 France métropolitaine
-
 <!-- tableau id=p053-t005 feuille="Page 53" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers de BICYCLETTES dont VAE, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Cyclistes et VAE › Tués | Cyclistes et VAE › Blessés hospi- talisés* | Cyclistes et VAE › Blessés légers* | Cyclistes et VAE › Total blessés | Dont VAE › Tués | Dont VAE › Blessés hospi- talisés* | Dont VAE › Blessés légers* | Dont VAE › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3270,6 +3174,8 @@ Usagers de BICYCLETTES dont VAE
 | › 27 ans | 3 | 21 | 90 | 111 | 0 | 0 | 6 | 6 |
 | › 28 ans | 1 | 12 | 78 | 90 | 0 | 3 | 10 | 13 |
 | › 29 ans | 0 | 14 | 91 | 105 | 0 | 0 | 20 | 20 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3278,12 +3184,8 @@ Usagers de BICYCLETTES dont VAE
 
 VICTIMES SELON L'AGE
 
-Usagers de 2RM-3RM**
-
-2022 France métropolitaine
-
 <!-- tableau id=p054-t005 feuille="Page 54" plage=B5:J62 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers de 2RM-3RM**, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Usagers de 2RM-3RM** › Tués | Usagers de 2RM-3RM** › Blessés hospi- talisés* | Usagers de 2RM-3RM** › Blessés légers* | Usagers de 2RM-3RM** › Total blessés | Dont conducteurs › Tués | Dont conducteurs › Blessés hospi- talisés* | Dont conducteurs › Blessés légers* | Dont conducteurs › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3342,18 +3244,16 @@ Usagers de 2RM-3RM**
 | › 28 ans | 17 | 117 | 286 | 403 | 16 | 108 | 265 | 373 |
 | › 29 ans | 7 | 112 | 304 | 416 | 7 | 107 | 274 | 381 |
 | * Données non labellisées |  | ** Depuis le 1 janvier 2018, les 3RM sont assimilés à la catégorie 2RM. |  |  |  |  |  |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 # Page 55
 
 VICTIMES SELON L'AGE
 
-Usagers de 2RM-3RM** : CYCLOS
-
-2022 France métropolitaine
-
 <!-- tableau id=p055-t005 feuille="Page 55" plage=B5:J62 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers de 2RM-3RM** : CYCLOS, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Cyclomotoristes 2RM-3RM** › Tués | Cyclomotoristes 2RM-3RM** › Blessés hospi- talisés* | Cyclomotoristes 2RM-3RM** › Blessés légers* | Cyclomotoristes 2RM-3RM** › Total blessés | Dont conducteurs › Tués | Dont conducteurs › Blessés hospi- talisés* | Dont conducteurs › Blessés légers* | Dont conducteurs › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3412,18 +3312,16 @@ Usagers de 2RM-3RM** : CYCLOS
 | › 28 ans | 2 | 21 | 72 | 93 | 2 | 19 | 67 | 86 |
 | › 29 ans | 2 | 25 | 72 | 97 | 2 | 24 | 69 | 93 |
 | * Données non labellisées |  | ** Depuis le 1 janvier 2018, les 3RM sont assimilés à la catégorie 2RM. |  |  |  |  |  |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 # Page 56
 
 VICTIMES SELON L'AGE
 
-Usagers de 2RM-3RM** : MOTOS
-
-2022 France métropolitaine
-
 <!-- tableau id=p056-t005 feuille="Page 56" plage=B5:J62 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers de 2RM-3RM** : MOTOS, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Motocyclistes 2RM-3RM** › Tués | Motocyclistes 2RM-3RM** › Blessés hospi- talisés* | Motocyclistes 2RM-3RM** › Blessés légers* | Motocyclistes 2RM-3RM** › Total blessés | Dont conducteurs › Tués | Dont conducteurs › Blessés hospi- talisés* | Dont conducteurs › Blessés légers* | Dont conducteurs › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3482,18 +3380,16 @@ Usagers de 2RM-3RM** : MOTOS
 | › 28 ans | 15 | 96 | 214 | 310 | 14 | 89 | 198 | 287 |
 | › 29 ans | 5 | 87 | 232 | 319 | 5 | 83 | 205 | 288 |
 | * Données non labellisées |  | ** Depuis le 1 janvier 2018, les 3RM sont assimilés à la catégorie 2RM. |  |  |  |  |  |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 # Page 57
 
 VICTIMES SELON L'AGE
 
-Usagers de véhicules de tourisme (VT)
-
-2022 France métropolitaine
-
 <!-- tableau id=p057-t005 feuille="Page 57" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers de véhicules de tourisme (VT), 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Usagers de VT › Tués | Usagers de VT › Blessés hospi- talisés* | Usagers de VT › Blessés légers* | Usagers de VT › Total blessés | Dont conducteurs › Tués | Dont conducteurs › Blessés hospi- talisés* | Dont conducteurs › Blessés légers* | Dont conducteurs › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3551,6 +3447,8 @@ Usagers de véhicules de tourisme (VT)
 | › 27 ans | 22 | 139 | 527 | 666 | 17 | 103 | 403 | 506 |
 | › 28 ans | 18 | 137 | 452 | 589 | 13 | 103 | 320 | 423 |
 | › 29 ans | 21 | 114 | 508 | 622 | 18 | 81 | 393 | 474 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3559,12 +3457,8 @@ Usagers de véhicules de tourisme (VT)
 
 VICTIMES SELON L'AGE
 
-Usagers de véhicules utilitaires (VU)
-
-2022 France métropolitaine
-
 <!-- tableau id=p058-t005 feuille="Page 58" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers de véhicules utilitaires (VU), 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Usagers VU › Tués | Usagers VU › Blessés hospi- talisés* | Usagers VU › Blessés légers* | Usagers VU › Total blessés | Dont conducteurs › Tués | Dont conducteurs › Blessés hospi- talisés* | Dont conducteurs › Blessés légers* | Dont conducteurs › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3622,6 +3516,8 @@ Usagers de véhicules utilitaires (VU)
 | › 27 ans | 4 | 11 | 33 | 44 | 4 | 8 | 28 | 36 |
 | › 28 ans | 3 | 8 | 53 | 61 | 3 | 5 | 41 | 46 |
 | › 29 ans | 1 | 9 | 59 | 68 | 1 | 7 | 43 | 50 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3630,12 +3526,8 @@ Usagers de véhicules utilitaires (VU)
 
 VICTIMES SELON L'AGE
 
-Usagers de poids lourds (PL)
-
-2022 France métropolitaine
-
 <!-- tableau id=p059-t005 feuille="Page 59" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers de poids lourds (PL), 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Usagers de PL › Tués | Usagers de PL › Blessés hospi- talisés* | Usagers de PL › Blessés légers* | Usagers de PL › Total blessés | Dont conducteurs › Tués | Dont conducteurs › Blessés hospi- talisés* | Dont conducteurs › Blessés légers* | Dont conducteurs › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3693,6 +3585,8 @@ Usagers de poids lourds (PL)
 | › 27 ans | 0 | 2 | 9 | 11 | 0 | 2 | 9 | 11 |
 | › 28 ans | 0 | 1 | 10 | 11 | 0 | 1 | 8 | 9 |
 | › 29 ans | 1 | 2 | 4 | 6 | 1 | 2 | 3 | 5 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3701,12 +3595,8 @@ Usagers de poids lourds (PL)
 
 VICTIMES SELON L'AGE
 
-Usagers de transports en commun (TC)
-
-2022 France métropolitaine
-
 <!-- tableau id=p060-t005 feuille="Page 60" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers de transports en commun (TC), 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Usagers de TC › Tués | Usagers de TC › Blessés hospi- talisés* | Usagers de TC › Blessés légers* | Usagers de TC › Total blessés | Dont conducteurs › Tués | Dont conducteurs › Blessés hospi- talisés* | Dont conducteurs › Blessés légers* | Dont conducteurs › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3764,6 +3654,8 @@ Usagers de transports en commun (TC)
 | › 27 ans | 0 | 0 | 8 | 8 | 0 | 0 | 3 | 3 |
 | › 28 ans | 0 | 0 | 4 | 4 | 0 | 0 | 2 | 2 |
 | › 29 ans | 0 | 0 | 7 | 7 | 0 | 0 | 1 | 1 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3772,12 +3664,8 @@ Usagers de transports en commun (TC)
 
 VICTIMES SELON L'AGE
 
-Usagers des autres véhicules
-
-2022 France métropolitaine
-
 <!-- tableau id=p061-t005 feuille="Page 61" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Usagers des autres véhicules, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Usagers des autres véhicules › Tués | Usagers des autres véhicules › Blessés hospi- talisés* | Usagers des autres véhicules › Blessés légers* | Usagers des autres véhicules › Total blessés | Dont conducteurs › Tués | Dont conducteurs › Blessés hospi- talisés* | Dont conducteurs › Blessés légers* | Dont conducteurs › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3835,6 +3723,8 @@ Usagers des autres véhicules
 | › 27 ans | 0 | 7 | 15 | 22 | 0 | 7 | 13 | 20 |
 | › 28 ans | 2 | 3 | 10 | 13 | 1 | 3 | 7 | 10 |
 | › 29 ans | 0 | 1 | 11 | 12 | 0 | 1 | 10 | 11 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3843,12 +3733,8 @@ Usagers des autres véhicules
 
 VICTIMES SELON L'AGE
 
-HOMMES
-
-2022 France métropolitaine
-
 <!-- tableau id=p062-t005 feuille="Page 62" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : HOMMES, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Hommes › Tués | Hommes › Blessés hospi- talisés* | Hommes › Blessés légers* | Hommes › Total blessés | Dont conducteurs (hors EDPsM) › Tués | Dont conducteurs (hors EDPsM) › Blessés hospi- talisés* | Dont conducteurs (hors EDPsM) › Blessés légers* | Dont conducteurs (hors EDPsM) › Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3906,6 +3792,8 @@ HOMMES
 | › 27 ans | 45 | 250 | 718 | 968 | 33 | 212 | 606 | 818 |
 | › 28 ans | 37 | 226 | 693 | 919 | 31 | 192 | 561 | 753 |
 | › 29 ans | 29 | 211 | 709 | 920 | 26 | 177 | 594 | 771 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -3914,12 +3802,8 @@ HOMMES
 
 VICTIMES SELON L'AGE
 
-FEMMES
-
-2022 France métropolitaine
-
 <!-- tableau id=p063-t005 feuille="Page 63" plage=B5:J61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : FEMMES, 2022 France métropolitaine
 
 | P Tranche Age Usager - Libellé Tranche Age T2 Usager | Femmes › Tuées | Femmes › Blessées hospi- talisées* | Femmes › Blessées légers* | Femmes › Total blessées | Dont conductrices (hors EDPsM) › Tuées | Dont conductrices (hors EDPsM) › Blessées hospi- talisées* | Dont conductrices (hors EDPsM) › Blessées légers* | Dont conductrices (hors EDPsM) › Total blessées |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3977,18 +3861,16 @@ FEMMES
 | › 27 ans | 2 | 74 | 383 | 457 | 2 | 44 | 269 | 313 |
 | › 28 ans | 8 | 64 | 301 | 365 | 4 | 41 | 207 | 248 |
 | › 29 ans | 3 | 65 | 389 | 454 | 1 | 41 | 262 | 303 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 64
 
-ACCIDENTS SELON LE MOIS
-
-2022 France métropolitaine
-
 <!-- tableau id=p064-t005 feuille="Page 64" plage=B5:I19 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS SELON LE MOIS, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4005,18 +3887,16 @@ ACCIDENTS SELON LE MOIS
 | Novembre | 4 315 | 233 | 1 429 | 242 | 1 367 | 3 967 | 5 334 |
 | Décembre | 3 841 | 268 | 1 330 | 284 | 1 267 | 3 549 | 4 816 |
 | Total | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 65
 
-ACCIDENTS SELON LE MOIS ET LE MILIEU
-
-2022 France métropolitaine
-
 <!-- tableau id=p065-t005 feuille="Page 65" plage=B5:I47 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS SELON LE MOIS ET LE MILIEU, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4062,18 +3942,16 @@ ACCIDENTS SELON LE MOIS ET LE MILIEU
 | › Novembre | 1 144 | 138 | 664 | 142 | 635 | 877 | 1 512 |
 | › Décembre | 1 006 | 155 | 581 | 164 | 539 | 812 | 1 351 |
 | Total | 14 215 | 1 811 | 8 763 | 1 934 | 8 563 | 10 676 | 19 239 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 66
 
-ACCIDENTS SELON LE TYPE DE JOUR
-
-2022 France métropolitaine
-
 <!-- tableau id=p066-t005 feuille="Page 66" plage=B5:I49 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS SELON LE TYPE DE JOUR, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4121,6 +3999,8 @@ ACCIDENTS SELON LE TYPE DE JOUR
 | › Veille de fête | 1 915 | 145 | 761 | 159 | 745 | 1 770 | 2 515 |
 | › Fête | 1 244 | 76 | 511 | 78 | 549 | 1 134 | 1 683 |
 | Total | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4129,12 +4009,8 @@ En 2021, on dénombre 11 jours de fête/férié, 13 jours veille de fête/féri�
 
 # Page 67
 
-ACCIDENTS SELON L'HEURE
-
-2022 France métropolitaine
-
 <!-- tableau id=p067-t005 feuille="Page 67" plage=B5:I57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS SELON L'HEURE, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4190,18 +4066,16 @@ ACCIDENTS SELON L'HEURE
 | › 22h-23h | 167 | 13 | 44 | 16 | 50 | 226 | 276 |
 | › 23h-00h | 122 | 6 | 30 | 9 | 29 | 168 | 197 |
 | Total | 4 997 | 260 | 1 220 | 294 | 1 228 | 5 905 | 7 133 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 68
 
-ACCIDENTS SELON L'HEURE
-
-2022 France métropolitaine
-
 <!-- tableau id=p068-t005 feuille="Page 68" plage=B5:I57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS SELON L'HEURE, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4257,6 +4131,8 @@ ACCIDENTS SELON L'HEURE
 | › 22h-23h | 361 | 64 | 248 | 67 | 236 | 247 | 483 |
 | › 23h-00h | 300 | 55 | 199 | 61 | 200 | 229 | 429 |
 | Total | 14 215 | 1 811 | 8 763 | 1 934 | 8 563 | 10 676 | 19 239 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4265,12 +4141,8 @@ ACCIDENTS SELON L'HEURE
 
 ACCIDENTS selon la catégorie de la route*
 
-Les accidents en intersection sont affectés à la catégorie de route la plus élevée.
-
-2022 France métropolitaine
-
 <!-- tableau id=p069-t005 feuille="Page 69" plage=B5:I36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Les accidents en intersection sont affectés à la catégorie de route la plus élevée., 2022 France métropolitaine
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4305,6 +4177,8 @@ Les accidents en intersection sont affectés à la catégorie de route la plus �
 | › Hors réseau public | 50 | 5 | 29 | 5 | 25 | 26 | 51 |
 | › Autre voie | 222 | 20 | 108 | 23 | 94 | 153 | 247 |
 | Total | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4313,12 +4187,8 @@ Les accidents en intersection sont affectés à la catégorie de route la plus �
 
 # Page 70
 
-ACCIDENTS selon la catégorie de la chaussée*
-
-2022 France métropolitaine
-
 <!-- tableau id=p070-t005 feuille="Page 70" plage=B5:I61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS selon la catégorie de la chaussée*, 2022 France métropolitaine
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4366,18 +4236,16 @@ ACCIDENTS selon la catégorie de la chaussée*
 | › Voies à affectation variable | 304 | 5 | 101 | 5 | 99 | 268 | 367 |
 | › Indéterminés | 2 959 | 110 | 867 | 113 | 823 | 2 672 | 3 495 |
 | Total | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 71
 
-ACCIDENTS selon le tracé en plan*
-
-2022 France métropolitaine
-
 <!-- tableau id=p071-t005 feuille="Page 71" plage=B5:I32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS selon le tracé en plan*, 2022 France métropolitaine
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4408,18 +4276,16 @@ ACCIDENTS selon le tracé en plan*
 | › En S | 726 | 82 | 434 | 83 | 402 | 554 | 956 |
 | › Indéterminé | 3 | 1 | 1 | 1 | 0 | 2 | 2 |
 | Total | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 72
 
-ACCIDENTS selon les conditions atmosphériques
-
-2022 France métropolitaine
-
 <!-- tableau id=p072-t005 feuille="Page 72" plage=B5:I51 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS selon les conditions atmosphériques, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4469,18 +4335,16 @@ ACCIDENTS selon les conditions atmosphériques
 | › Autre | 258 | 27 | 119 | 29 | 106 | 211 | 317 |
 | › Indéterminées | 1 | 1 | 1 | 1 | 0 | 0 | 0 |
 | Total | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 73
 
-ACCIDENTS selon l'état de la surface de la chaussée*
-
-2022 France métropolitaine
-
 <!-- tableau id=p073-t005 feuille="Page 73" plage=B5:I52 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS selon l'état de la surface de la chaussée*, 2022 France métropolitaine
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4531,18 +4395,16 @@ ACCIDENTS selon l'état de la surface de la chaussée*
 | › Autre | 301 | 28 | 169 | 29 | 152 | 205 | 357 |
 | › Indéterminée | 8 | 2 | 2 | 2 | 0 | 7 | 7 |
 | Total | 52 380 | 3 077 | 18 612 | 3 267 | 18 024 | 47 406 | 65 430 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 74
 
-ACCIDENTS selon le type de collision
-
-2022 France métropolitaine
-
 <!-- tableau id=p074-t005 feuille="Page 74" plage=B5:I53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS selon le type de collision, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4594,18 +4456,16 @@ ACCIDENTS selon le type de collision
 | › Collisions multiples | 1 401 | 128 | 561 | 148 | 681 | 2 035 | 2 716 |
 | › Autres accidents | 1 171 | 69 | 395 | 78 | 374 | 1 107 | 1 481 |
 | › Ensemble des réseaux | 52 358 | 3 077 | 18 608 | 3 267 | 18 020 | 47 386 | 65 406 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 75
 
-ACCIDENTS selon le nombre de véhicules impliqués*
-
-2022 France métropolitaine
-
 <!-- tableau id=p075-t005 feuille="Page 75" plage=B5:I29 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : ACCIDENTS selon le nombre de véhicules impliqués*, 2022 France métropolitaine
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4633,6 +4493,8 @@ ACCIDENTS selon le nombre de véhicules impliqués*
 | › Trois | 2 776 | 146 | 741 | 169 | 850 | 3 939 | 4 789 |
 | › Quatre et plus | 788 | 41 | 182 | 49 | 238 | 1 458 | 1 696 |
 | Total | 52 358 | 3 077 | 18 608 | 3 267 | 18 020 | 47 386 | 65 406 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4641,12 +4503,8 @@ ACCIDENTS selon le nombre de véhicules impliqués*
 
 ACCIDENTS AVEC PIETONS
 
-selon le nombre de véhicules impliqués*
-
-2022 France métropolitaine
-
 <!-- tableau id=p076-t005 feuille="Page 76" plage=B5:I29 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : selon le nombre de véhicules impliqués*, 2022 France métropolitaine
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4674,6 +4532,8 @@ selon le nombre de véhicules impliqués*
 | › Trois | 28 | 9 | 17 | 13 | 12 | 45 | 57 |
 | › Quatre et plus | 10 | 4 | 6 | 4 | 8 | 21 | 29 |
 | Total | 8 620 | 487 | 2 883 | 497 | 2 520 | 6 659 | 9 179 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4682,12 +4542,8 @@ selon le nombre de véhicules impliqués*
 
 ACCIDENTS SANS PIETON
 
-selon le nombre de véhicules impliqués*
-
-2022 France métropolitaine
-
 <!-- tableau id=p077-t005 feuille="Page 77" plage=B5:I29 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : selon le nombre de véhicules impliqués*, 2022 France métropolitaine
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4715,6 +4571,8 @@ selon le nombre de véhicules impliqués*
 | › Trois | 2 748 | 137 | 724 | 156 | 838 | 3 894 | 4 732 |
 | › Quatre et plus | 778 | 37 | 176 | 45 | 230 | 1 437 | 1 667 |
 | Total | 43 738 | 2 590 | 15 725 | 2 770 | 15 500 | 40 727 | 56 227 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4723,12 +4581,8 @@ selon le nombre de véhicules impliqués*
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-selon la catégorie du véhicule
-
-2022 France métropolitaine
-
 <!-- tableau id=p078-t005 feuille="Page 78" plage=B5:I53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : selon la catégorie du véhicule, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4780,6 +4634,8 @@ selon la catégorie du véhicule
 | › Voiturette | 93 | 11 | 38 | 11 | 29 | 76 | 105 |
 | › Autre véhicule | 226 | 28 | 149 | 28 | 131 | 121 | 252 |
 | Total | 11 800 | 1 284 | 6 229 | 1 342 | 5 634 | 7 822 | 13 456 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4788,12 +4644,8 @@ selon la catégorie du véhicule
 
 VEHICULES ET VICTIMES selon l'obstacle fixe heurté*
 
-Autoroute
-
-2022 France métropolitaine
-
 <!-- tableau id=p079-t005 feuille="Page 79" plage=B5:G45 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Autoroute, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -4835,6 +4687,8 @@ Autoroute
 | › Buse - tête d'aqueduc | 7 | 2 | 5 | 3 | 8 |
 | Total obstacles fixes | 948 | 81 | 391 | 865 | 1 256 |
 | Sortie de chaussée sans obstacle | 24 | 1 | 4 | 21 | 25 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4843,12 +4697,8 @@ Autoroute
 
 VEHICULES ET VICTIMES selon l'obstacle fixe heurté*
 
-En agglomération hors autoroute
-
-2022 France métropolitaine
-
 <!-- tableau id=p080-t005 feuille="Page 80" plage=B5:G45 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : En agglomération hors autoroute, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -4889,6 +4739,8 @@ En agglomération hors autoroute
 | › Buse - tête d'aqueduc | 13 | 3 | 14 | 2 | 16 |
 | Total obstacles fixes | 3 476 | 334 | 1 344 | 2 666 | 4 010 |
 | Sortie de chaussée sans obstacle | 68 | 9 | 33 | 53 | 86 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4897,12 +4749,8 @@ En agglomération hors autoroute
 
 VEHICULES ET VICTIMES selon l'obstacle fixe heurté*
 
-Hors agglomération hors autoroute
-
-2022 France métropolitaine
-
 <!-- tableau id=p081-t005 feuille="Page 81" plage=B5:G45 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Hors agglomération hors autoroute, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -4943,6 +4791,8 @@ Hors agglomération hors autoroute
 | › Buse - tête d'aqueduc | 84 | 18 | 58 | 33 | 91 |
 | Total obstacles fixes | 3 794 | 657 | 2 476 | 1 895 | 4 371 |
 | Sortie de chaussée sans obstacle | 176 | 26 | 95 | 69 | 164 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -4953,12 +4803,8 @@ VEHICULES ET VICTIMES selon la manœuvre principale
 
 avant l'accident*
 
-Autoroute
-
-2022 France métropolitaine
-
 <!-- tableau id=p082-t005 feuille="Page 82" plage=B5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Autoroute, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -4993,6 +4839,8 @@ Autoroute
 | › Arrêté (hors stationnement ) | 303 | 8 | 37 | 151 | 188 |
 | › En stationnement (avec occupants) | 41 | 1 | 3 | 22 | 25 |
 | › Autres manœuvres | 188 | 7 | 25 | 145 | 170 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -5003,12 +4851,8 @@ VEHICULES ET VICTIMES selon la manœuvre principale
 
 avant l'accident*
 
-En agglomération hors autoroute
-
-2022 France métropolitaine
-
 <!-- tableau id=p083-t005 feuille="Page 83" plage=B5:G37 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : En agglomération hors autoroute, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -5044,6 +4888,8 @@ En agglomération hors autoroute
 | › En stationnement (avec occupants) | 270 | 2 | 14 | 83 | 97 |
 | › Circulant sur trottoir | 246 | 5 | 35 | 121 | 156 |
 | › Autres Manœuvres | 1 836 | 30 | 234 | 778 | 1 012 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -5054,12 +4900,8 @@ VEHICULES ET VICTIMES selon la manœuvre principale
 
 avant l'accident*
 
-Hors agglomération hors autoroute
-
-2022 France métropolitaine
-
 <!-- tableau id=p084-t005 feuille="Page 84" plage=B5:G37 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Hors agglomération hors autoroute, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -5095,6 +4937,8 @@ Hors agglomération hors autoroute
 | › En stationnement (avec occupants) | 63 | 1 | 8 | 39 | 47 |
 | › Circulant sur trottoir | 5 | 1 | 2 | 2 | 4 |
 | › Autres Manœuvres | 442 | 26 | 130 | 208 | 338 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -5105,12 +4949,8 @@ VEHICULES ET VICTIMES selon la manœuvre principale
 
 avant l'accident*
 
-BICYCLETTES dont VAE
-
-2022 France métropolitaine
-
 <!-- tableau id=p085-t005 feuille="Page 85" plage=B5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : BICYCLETTES dont VAE, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -5145,6 +4985,8 @@ BICYCLETTES dont VAE
 | › En stationnement (avec occupants) | 4 | 1 | 0 | 3 | 3 |
 | › Circulant sur trottoir | 73 | 2 | 13 | 45 | 58 |
 | › Autres manœuvres | 134 | 2 | 36 | 91 | 127 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -5161,12 +5003,8 @@ VEHICULES ET VICTIMES selon la manœuvre principale
 
 avant l'accident*
 
-MOTOS
-
-2022 France métropolitaine
-
 <!-- tableau id=p086-t005 feuille="Page 86" plage=B5:G37 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : MOTOS, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -5202,6 +5040,8 @@ MOTOS
 | › En stationnement (avec occupants) | 9 | 0 | 2 | 5 | 7 |
 | › Circulant sur trottoir | 16 | 0 | 4 | 6 | 10 |
 | › Autres manœuvres | 289 | 24 | 94 | 170 | 264 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -5214,10 +5054,8 @@ avant l'accident*
 
 VT
 
-2022 France métropolitaine
-
 <!-- tableau id=p087-t005 feuille="Page 87" plage=B5:G37 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -5253,6 +5091,8 @@ VT
 | › En stationnement (avec occupants) | 261 | 2 | 12 | 111 | 123 |
 | › Circulant sur trottoir | 22 | 2 | 0 | 5 | 5 |
 | › Autres manœuvres | 1 428 | 29 | 152 | 587 | 739 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -5263,12 +5103,8 @@ VEHICULES ET VICTIMES selon la manœuvre principale
 
 avant l'accident*
 
-POIDS LOURDS
-
-2022 France métropolitaine
-
 <!-- tableau id=p088-t005 feuille="Page 88" plage=B5:G37 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : POIDS LOURDS, 2022 France métropolitaine
 
 |  | Véhicules* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -5304,18 +5140,16 @@ POIDS LOURDS
 | › En stationnement (avec occupants) | 41 | 0 | 3 | 0 | 3 |
 | › Circulant sur trottoir | 1 | 0 | 0 | 0 | 0 |
 | › Autres manœuvres | 64 | 0 | 2 | 10 | 12 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
 
 # Page 89
 
-Piétons selon leur manœuvre avant l'accident*
-
-2022 France métropolitaine
-
 <!-- tableau id=p089-t005 feuille="Page 89" plage=B5:G19 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : Piétons selon leur manœuvre avant l'accident*, 2022 France métropolitaine
 
 |  | Piétons* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- |
@@ -5333,6 +5167,8 @@ Piétons selon leur manœuvre avant l'accident*
 | › Autre | 606 | 68 | 177 | 318 | 495 |
 | › Inconnue | 398 | 49 | 98 | 218 | 316 |
 | › EDP sans moteur | 208 | 0 | 37 | 157 | 194 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -5343,12 +5179,8 @@ ACCIDENT IMPLIQUANT AU MOINS
 
 un véhicule de catégorie donnée
 
-SELON LE MILIEU
-
-2022 France métropolitaine
-
 <!-- tableau id=p090-t005 feuille="Page 90" plage=B5:I53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : SELON LE MILIEU, 2022 France métropolitaine
 
 |  | Accidents corporels | Dont mortels | Dont graves* | Tués | Blessés hospi- talisés* | Blessés légers* | Total blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5400,6 +5232,8 @@ SELON LE MILIEU
 | › Tracteur agricole | 233 | 40 | 172 | 40 | 145 | 110 | 255 |
 | › Voiturettes | 473 | 29 | 158 | 30 | 144 | 450 | 594 |
 | › Autre véhicule | 759 | 54 | 302 | 55 | 278 | 662 | 940 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.
@@ -5414,12 +5248,8 @@ ACCIDENT IMPLIQUANT AU MOINS
 
 un véhicule de catégorie donnée
 
-selon la route*
-
-2022 France métropolitaine
-
 <!-- tableau id=p091-t005 feuille="Page 91" plage=B5:I53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : selon la route*, 2022 France métropolitaine
 
 |  | Accidents corporels* | Dont mortels* | Dont graves* | Tués* | Blessés hospi- talisés* | Blessés légers* | Total blessés* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5471,6 +5301,8 @@ selon la route*
 | › Tracteur agricole | 45 | 13 | 37 | 13 | 24 | 8 | 32 |
 | › Voiturettes | 109 | 5 | 30 | 5 | 26 | 114 | 140 |
 | › Autre véhicule | 195 | 25 | 108 | 25 | 93 | 112 | 205 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Données non labellisées.   ¹ - métropoles urbaines voir liste page 8
@@ -5481,12 +5313,8 @@ Un accident impliquant des véhicules appartenant à des catégories différente
 
 # Page 92
 
-REPARTITION DES USAGERS PIETONS (DONT EDP SANS MOTEUR) ET VEHICULES IMPLIQUES
-
-2022 France métropolitaine
-
 <!-- tableau id=p092-t005 feuille="Page 92" plage=B5:R51 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
+- **Titre** : REPARTITION DES USAGERS PIETONS (DONT EDP SANS MOTEUR) ET VEHICULES IMPLIQUES, 2022 France métropolitaine
 
 |  | En agglomération hors autoroute › EDP SM seul avec ou sans piéton | En agglomération hors autoroute › Un véhic. Seul | En agglomération hors autoroute › Un véhic. seul et un piéton | En agglomération hors autoroute › Au moins 2 véhic. | Hors agglomération hors autoroute › EDP SM seul avec ou sans piéton | Hors agglomération hors autoroute › Un véhic. Seul | Hors agglomération hors autoroute › Un véhic. seul et un piéton | Hors agglomération hors autoroute › Au moins 2 véhic. | Autoroute* › Un véhic. Seul | Autoroute* › Un véhic. seul et un piéton | Autoroute* › Au moins 2 véhic. | Tous réseaux › EDP SM seul avec ou sans piéton | Tous réseaux › Un véhic. Seul | Tous réseaux › Un véhic. seul et un piéton | Tous réseaux › Au moins 2 véhic. | Tous réseaux › Total piétons et véhicules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5534,6 +5362,8 @@ REPARTITION DES USAGERS PIETONS (DONT EDP SANS MOTEUR) ET VEHICULES IMPLIQUES
 | › Tramways | 0 | 0 | 49 | 74 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 50 | 75 | 125 |
 | › Autres ou indéterminés | 0 | 35 | 113 | 306 | 0 | 10 | 11 | 97 | 3 | 2 | 41 | 0 | 48 | 126 | 444 | 618 |
 | › Tous véhicules | - | 5 057 | 7 846 | 42 117 | - | 5 529 | 430 | 17 904 | 1 222 | 74 | 9 100 | - | 11 808 | 8 350 | 69 121 | 89 279 |
+
+- **Source** : ONISR - Fichier national des accidents corporels enregistrés par les Forces de l'ordre
 <!-- /tableau -->
 
 * Véhicules dans les accidents impliquant au moins une autoroute.

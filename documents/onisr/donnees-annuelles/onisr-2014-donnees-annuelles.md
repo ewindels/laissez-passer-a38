@@ -102,12 +102,8 @@ Année
 
 # Page 4
 
-AIDE MÉMOIRE DE L'ACCIDENTALITÉ
-
-2014 France entière
-
 <!-- tableau id=p004-t006 feuille="Page 4" plage=A6:H53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AIDE MÉMOIRE DE L'ACCIDENTALITÉ, 2014 France entière
 
 |  | Nombre de personnes tuées en 2014 | Part dans la mortalité en 2014 |  | Evolution de la mortalité 2013/2014 | Evolution de la mortalité 2014/2010 | Evolution de la mortalité 2010/2000 | Nb d'hospi-talisés pour 10 personnes tuées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -157,16 +153,14 @@ AIDE MÉMOIRE DE L'ACCIDENTALITÉ
 | › avec taux d'alcool supérieur 0,5g/l | 958 | 28,3 % | 6 | 0,6 % | -22,2 % | -51 % | - |
 | › avec test positif aux stupéfiants | 775 | 23 % | 89 | 13,0 % | -25,0 % | ND | - |
 | Total métropole | 3 384 | 100 % | 116 | 3,5 % | -15,2 % | -51,1 % | 8 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 5
 
-RESULTATS GENERAUX - SELON LE MILIEU
-
-2014 France entière
-
 <!-- tableau id=p005-t005 feuille="Page 5" plage=A5:K29 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX - SELON LE MILIEU, 2014 France entière
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -185,16 +179,14 @@ RESULTATS GENERAUX - SELON LE MILIEU
 | › Hors Agglos (hors autoroutes) | 13 967 | 2 085 | 10 270 | 2 274 | 11 117 | 8 274 | 19 391 |
 | › Autoroutes | 4 828 | 221 | 1 944 | 248 | 2 277 | 4 420 | 6 697 |
 | Total | 59 854 | 3 305 | 25 876 | 3 557 | 27 502 | 47 640 | 75 142 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 6
 
-RESULTATS GENERAUX - SELON LES FORCES DE L'ORDRE
-
-2014 France entière
-
 <!-- tableau id=p006-t005 feuille="Page 6" plage=A5:K34 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX - SELON LES FORCES DE L'ORDRE, 2014 France entière
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -218,16 +210,14 @@ RESULTATS GENERAUX - SELON LES FORCES DE L'ORDRE
 | › - dont PAF | 73 | 1 | 15 | 1 | 16 | 78 | 94 |
 | › - dont SP | 26 884 | 743 | 8 659 | 797 | 8 949 | 24 345 | 33 294 |
 | Total | 59 854 | 3 305 | 25 876 | 3 557 | 27 502 | 47 640 | 75 142 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 7
 
-RESULTATS GENERAUX - SELON LA CATEGORIE DE ROUTE
-
-2014 France entière
-
 <!-- tableau id=p007-t005 feuille="Page 7" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX - SELON LA CATEGORIE DE ROUTE, 2014 France entière
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -258,16 +248,14 @@ RESULTATS GENERAUX - SELON LA CATEGORIE DE ROUTE
 | › Parkings publics | 411 | 14 | 199 | 17 | 207 | 261 | 468 |
 | › Autres voies | 787 | 28 | 347 | 30 | 340 | 571 | 911 |
 | Total | 59 854 | 3 305 | 25 876 | 3 557 | 27 502 | 47 640 | 75 142 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 8
 
-REGIONS
-
-2014 France métropolitaine
-
 <!-- tableau id=p008-t005 feuille="Page 8" plage=A5:L31 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : REGIONS, 2014 France métropolitaine
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -294,16 +282,14 @@ REGIONS
 | 21 | Provence-Alpes-Côte-d'Azur | 7 098 | 314 | 2 434 | 337 | 2 567 | 6 510 | 9 077 |
 | 22 | Rhône-Alpes | 4 943 | 272 | 2 446 | 292 | 2 678 | 3 850 | 6 528 |
 |  | Total France métropole | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 9
 
-DEPARTEMENTS
-
-2014 France métropolitaine (1/2)
-
 <!-- tableau id=p009-t005 feuille="Page 9" plage=A5:L56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS, 2014 France métropolitaine (1/2)
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -356,16 +342,14 @@ DEPARTEMENTS
 | 46 | Lot | 110 | 17 | 92 | 17 | 86 | 25 | 111 |
 | 47 | Lot-et-Garonne | 172 | 20 | 138 | 20 | 143 | 96 | 239 |
 | 48 | Lozère | 52 | 12 | 42 | 15 | 47 | 24 | 71 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 10
 
-DEPARTEMENTS
-
-2014 France métropolitaine (2/2)
-
 <!-- tableau id=p010-t005 feuille="Page 10" plage=A5:L56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS, 2014 France métropolitaine (2/2)
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,16 +401,14 @@ DEPARTEMENTS
 | 94 | Val-de-Marne | 2 425 | 24 | 572 | 25 | 607 | 2 324 | 2 931 |
 | 95 | Val-d'Oise | 1 089 | 25 | 465 | 26 | 515 | 837 | 1 352 |
 |  | Total France métropole | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 11
 
-DEPARTEMENTS
-
-2014 DOM
-
 <!-- tableau id=p011-t005 feuille="Page 11" plage=A5:L14 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS, 2014 DOM
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -436,16 +418,14 @@ DEPARTEMENTS
 | 974 | Réunion | 658 | 43 | 212 | 49 | 188 | 586 | 774 |
 | 976 | Mayotte | 31 | 3 | 23 | 4 | 21 | 22 | 43 |
 |  | Total DOM | 1 663 | 159 | 860 | 173 | 867 | 1 227 | 2 094 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 12
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2014 France métropolitaine (1/6)
-
 <!-- tableau id=p012-t005 feuille="Page 12" plage=A5:U94 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2014 France métropolitaine (1/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -519,16 +499,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 102 | 10 | 66 | 13 | 66 | 84 | 150 |  |
 |  |  | AUTOROUTE | 14 | 1 | 14 | 1 | 19 | 9 | 28 |  |
 |  |  | ENSEMBLE | 299 | 20 | 158 | 23 | 162 | 233 | 395 |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 13
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2014 France métropolitaine (2/6)
-
 <!-- tableau id=p013-t005 feuille="Page 13" plage=A5:M90 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2014 France métropolitaine (2/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -598,16 +576,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 283 | 47 | 216 | 51 | 222 | 161 | 383 |
 |  |  | AUTOROUTE | 1 | 0 | 1 | 0 | 1 | 0 | 1 |
 |  |  | ENSEMBLE | 823 | 59 | 397 | 63 | 407 | 626 | 1 033 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 14
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2014 France métropolitaine (3/6)
-
 <!-- tableau id=p014-t005 feuille="Page 14" plage=A5:M91 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2014 France métropolitaine (3/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,16 +655,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 59 | 13 | 47 | 19 | 46 | 26 | 72 |
 |  |  | AUTOROUTE | 12 | 2 | 9 | 2 | 8 | 5 | 13 |
 |  |  | ENSEMBLE | 128 | 18 | 97 | 24 | 94 | 53 | 147 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 15
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2014 France métropolitaine (4/6)
-
 <!-- tableau id=p015-t005 feuille="Page 15" plage=A5:M90 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2014 France métropolitaine (4/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -759,16 +733,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 336 | 19 | 151 | 21 | 174 | 316 | 490 |
 |  |  | AUTOROUTE | 219 | 2 | 51 | 2 | 62 | 262 | 324 |
 |  |  | ENSEMBLE | 2 193 | 44 | 613 | 48 | 669 | 2 133 | 2 802 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 16
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2014 France métropolitaine (5/6)
-
 <!-- tableau id=p016-t005 feuille="Page 16" plage=A5:M90 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2014 France métropolitaine (5/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -839,16 +811,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 123 | 17 | 85 | 20 | 103 | 83 | 186 |
 |  |  | AUTOROUTE | 11 | 2 | 10 | 2 | 14 | 4 | 18 |
 |  |  | ENSEMBLE | 389 | 24 | 180 | 27 | 201 | 333 | 534 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 17
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2014 France métropolitaine  (6/6)
-
 <!-- tableau id=p017-t005 feuille="Page 17" plage=A5:M50 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2014 France métropolitaine  (6/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -887,16 +857,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 206 | 10 | 104 | 11 | 118 | 157 | 275 |
 |  |  | AUTOROUTE | 297 | 4 | 132 | 4 | 160 | 215 | 375 |
 |  |  | ENSEMBLE | 1 089 | 25 | 465 | 26 | 515 | 837 | 1 352 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 18
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2014 DOM
-
 <!-- tableau id=p018-t005 feuille="Page  18" plage=A5:M27 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2014 DOM
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,16 +884,14 @@ DEPARTEMENTS - SELON LE MILIEU
 | 976 | MAYOTTE | EN AGGLO | 13 | 1 | 10 | 1 | 9 | 6 | 15 |
 |  |  | HORS AGGLO | 18 | 2 | 13 | 3 | 12 | 16 | 28 |
 |  |  | ENSEMBLE | 31 | 3 | 23 | 4 | 21 | 22 | 43 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 19
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2014 France métropolitaine (1/5)
-
 <!-- tableau id=p019-t005 feuille="Page 19" plage=A5:M92 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2014 France métropolitaine (1/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -994,16 +960,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | › 20B | HAUTE CORSE | G.N. | 92 | 8 | 76 | 11 | 93 | 64 | 157 |
 |  |  | S.P. | 208 | 1 | 22 | 1 | 22 | 263 | 285 |
 |  |  | ENSEMBLE | 300 | 9 | 98 | 12 | 115 | 327 | 442 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 20
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2014 France métropolitaine (2/5)
-
 <!-- tableau id=p020-t005 feuille="Page 20" plage=A5:M92 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2014 France métropolitaine (2/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1072,16 +1036,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | 41 | LOIR ET CHER | G.N. | 166 | 31 | 150 | 37 | 145 | 58 | 203 |
 |  |  | S.P. | 84 | 6 | 43 | 6 | 40 | 55 | 95 |
 |  |  | ENSEMBLE | 250 | 37 | 193 | 43 | 185 | 113 | 298 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 21
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2014 France métropolitaine (3/5)
-
 <!-- tableau id=p021-t005 feuille="Page 21" plage=A5:M91 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2014 France métropolitaine (3/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1150,16 +1112,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | 61 | ORNE | G.N. | 108 | 18 | 92 | 18 | 84 | 63 | 147 |
 |  |  | S.P. | 47 | 3 | 33 | 3 | 33 | 24 | 57 |
 |  |  | ENSEMBLE | 155 | 21 | 125 | 21 | 117 | 87 | 204 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 22
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2014 France métropolitaine (4/5)
-
 <!-- tableau id=p022-t005 feuille="Page 22" plage=A5:M89 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2014 France métropolitaine (4/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1227,16 +1187,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | 80 | SOMME | G.N. | 189 | 40 | 169 | 42 | 193 | 47 | 240 |
 |  |  | S.P. | 253 | 5 | 27 | 5 | 24 | 288 | 312 |
 |  |  | ENSEMBLE | 442 | 45 | 196 | 47 | 217 | 335 | 552 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 23
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2014 France métropolitaine (5/5)
-
 <!-- tableau id=p023-t005 feuille="Page 23" plage=A5:M72 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2014 France métropolitaine (5/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1291,16 +1249,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 |  |  | P.A.F. | 22 | 0 | 3 | 0 | 3 | 24 | 27 |
 |  |  | S.P. | 594 | 11 | 224 | 12 | 240 | 493 | 733 |
 |  |  | ENSEMBLE | 1 089 | 25 | 465 | 26 | 515 | 837 | 1 352 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 24
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2014 DOM
-
 <!-- tableau id=p024-t006 feuille="Page 24" plage=A6:M26 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2014 DOM
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1318,14 +1274,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 |  |  | ENSEMBLE | 658 | 43 | 212 | 49 | 188 | 586 | 774 |
 | 976 | MAYOTTE | G.N. | 31 | 3 | 23 | 4 | 21 | 22 | 43 |
 | › |  | ENSEMBLE | 31 | 3 | 23 | 4 | 21 | 22 | 43 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 25
 
-DEPARTEMENTS - INDICATEURS (1/2)
-
 <!-- tableau id=p025-t003 feuille="Page 25" plage=A3:M61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - INDICATEURS (1/2)
 
 |  |  |  | Personnes tuées › Evolution 2014/2010 | Personnes tuées › total 2014 | Personnes tuées › Evolution 2014/2013 | Personnes tuées › taux moyen 2012-2014 › tous âges pour 1 million habitants (pop. 2014) | Personnes tuées › taux moyen 2012-2014 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2014) | en moyenne 2012-2014 part dans la mortalité des personnes tuées › en 2RM | en moyenne 2012-2014 part dans la mortalité des personnes tuées › dans un accident avec conducteur novice moins de 2 ans | en moyenne 2012-2014 part dans la mortalité des personnes tuées › dans un accident avec conducteur alcoolisé / alcool connu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1385,16 +1341,16 @@ DEPARTEMENTS - INDICATEURS (1/2)
 | 53 | - | Mayenne | -38 % | 16 | -16 % | 64 | 213 | 25 % | 29 % | 19 % |
 | 54 | - | Meurthe-et-Moselle | 24 % | 41 | 3 % | 51 | 121 | 18 % | 22 % | 22 % |
 | 55 | - | Meuse | -12 % | 15 | 114 % | 63 | 214 | 11 % | 22 % | 42 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 Population 2014 : source INSEE
 
 # Page 26
 
-DEPARTEMENTS - INDICATEURS (2/2)
-
 <!-- tableau id=p026-t003 feuille="Page 26" plage=A3:M61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - INDICATEURS (2/2)
 
 |  |  |  | Personnes tuées › Evolution 2014/2010 | Personnes tuées › total 2014 | Personnes tuées › Evolution 2014/2013 | Personnes tuées › taux moyen 2012-2014 › tous âges pour 1 million habitants (pop. 2014) | Personnes tuées › taux moyen 2012-2014 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2014) | en moyenne 2012-2014 part dans la mortalité des personnes tuées › en 2RM | en moyenne 2012-2014 part dans la mortalité des personnes tuées › dans un accident avec conducteur novice moins de 2 ans | en moyenne 2012-2014 part dans la mortalité des personnes tuées › dans un accident avec conducteur alcoolisé / alcool connu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1452,6 +1408,8 @@ DEPARTEMENTS - INDICATEURS (2/2)
 | 987 | - | Polynésie Française | -50 % | 17 | -37 % | 96 | 133 | 43 % | 6 % | 53 % |
 | 988 | - | Nouvelle Calédonie | 5 % | 66 | 83 % | 177 | 499 | 5 % | 15 % | 55 % |
 | Total COM/POM |  |  | -13 % | 89 | 31 % | 133 | 278 | 22 % | 12 % | 55 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 Population 2014 : source INSEE
@@ -1460,12 +1418,8 @@ Population 2012 : source INSEE
 
 # Page 27
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2014 France entière
-
 <!-- tableau id=p027-t005 feuille="Page 27" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2014 France entière
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1510,16 +1464,14 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteurs | 2 466 | 18 034 | 31 457 | 49 491 |
 |  | Passagers | 548 | 5 015 | 9 103 | 14 118 |
 |  | Ensemble | 3 557 | 27 502 | 47 640 | 75 142 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 28
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2014 France métropolitaine
-
 <!-- tableau id=p028-t005 feuille="Page 28" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1564,18 +1516,16 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteurs | 2 364 | 17 461 | 30 673 | 48 134 |
 |  | Passagers | 521 | 4 851 | 8 842 | 13 693 |
 |  | Ensemble | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 29
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-GENDARMERIE
-
-2014 France métropolitaine
-
 <!-- tableau id=p029-t005 feuille="Page 29" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : GENDARMERIE, 2014 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1595,18 +1545,16 @@ GENDARMERIE
 | Piétons | 214 | 1 104 | 229 | 1 333 |
 | Usagers de véhicules | 2 237 | 12 740 | 5 987 | 18 727 |
 | Ensemble | 2 451 | 13 844 | 6 216 | 20 060 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 30
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-SP - Sécurité Publique
-
-2014 France métropolitaine
-
 <!-- tableau id=p030-t005 feuille="Page 30" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SP - Sécurité Publique, 2014 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1626,18 +1574,16 @@ SP - Sécurité Publique
 | Piétons | 215 | 2 357 | 3 833 | 6 190 |
 | Usagers de véhicules | 526 | 6 221 | 19 506 | 25 727 |
 | Ensemble | 741 | 8 578 | 23 339 | 31 917 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 31
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-CRS - Compagnies Républicaines de Sécurité
-
-2014 France métropolitaine
-
 <!-- tableau id=p031-t005 feuille="Page 31" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : CRS - Compagnies Républicaines de Sécurité, 2014 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1657,18 +1603,16 @@ CRS - Compagnies Républicaines de Sécurité
 | Piétons | 23 | 13 | 4 | 17 |
 | Usagers de véhicules | 59 | 1 338 | 4 270 | 5 608 |
 | Ensemble | 82 | 1 351 | 4 274 | 5 625 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 32
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-PAF - Police Aux Frontières
-
-2014 France métropolitaine
-
 <!-- tableau id=p032-t005 feuille="Page 32" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PAF - Police Aux Frontières, 2014 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1688,18 +1632,16 @@ PAF - Police Aux Frontières
 | Piétons | 0 | 2 | 5 | 7 |
 | Usagers de véhicules | 1 | 14 | 73 | 87 |
 | Ensemble | 1 | 16 | 78 | 94 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 33
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-PP - Préfecture de Police
-
-2014 France métropolitaine
-
 <!-- tableau id=p033-t005 feuille="Page 33" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PP - Préfecture de Police, 2014 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1719,18 +1661,16 @@ PP - Préfecture de Police
 | Piétons | 47 | 847 | 2 827 | 3 674 |
 | Usagers de véhicules | 62 | 1 999 | 9 679 | 11 678 |
 | Ensemble | 109 | 2 846 | 12 506 | 15 352 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 34
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AGGLOMERATIONS hors Autoroutes
-
-2014 France métropolitaine
-
 <!-- tableau id=p034-t005 feuille="Page 34" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AGGLOMERATIONS hors Autoroutes, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1775,18 +1715,16 @@ AGGLOMERATIONS hors Autoroutes
 |  | Conducteurs | 554 | 8 071 | 22 097 | 30 168 |
 |  | Passagers | 96 | 1 653 | 5 451 | 7 104 |
 |  | Ensemble | 992 | 13 696 | 34 304 | 48 000 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 35
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HORS AGGLOMERATIONS hors Autoroutes
-
-2014 France métropolitaine
-
 <!-- tableau id=p035-t005 feuille="Page 35" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HORS AGGLOMERATIONS hors Autoroutes, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1831,18 +1769,16 @@ HORS AGGLOMERATIONS hors Autoroutes
 |  | Conducteurs | 1 670 | 7 848 | 5 321 | 13 169 |
 |  | Passagers | 367 | 2 509 | 2 259 | 4 768 |
 |  | Ensemble | 2 150 | 10 669 | 7 716 | 18 385 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 36
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTOROUTES
-
-2014 France métropolitaine
-
 <!-- tableau id=p036-t005 feuille="Page 36" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTOROUTES, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1887,18 +1823,16 @@ AUTOROUTES
 |  | Conducteurs | 140 | 1 542 | 3 255 | 4 797 |
 |  | Passagers | 58 | 689 | 1 132 | 1 821 |
 |  | Ensemble | 242 | 2 270 | 4 393 | 6 663 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 37
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES NATIONALES
-
-2014 France métropolitaine
-
 <!-- tableau id=p037-t005 feuille="Page 37" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES NATIONALES, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1943,18 +1877,16 @@ ROUTES NATIONALES
 |  | Conducteurs | 167 | 1 070 | 1 776 | 2 846 |
 |  | Passagers | 56 | 407 | 665 | 1 072 |
 |  | Ensemble | 250 | 1 606 | 2 561 | 4 167 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 38
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES DEPARTEMENTALES
-
-2014 France métropolitaine
-
 <!-- tableau id=p038-t005 feuille="Page 38" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES DEPARTEMENTALES, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1999,18 +1931,16 @@ ROUTES DEPARTEMENTALES
 |  | Conducteurs | 1 702 | 9 431 | 8 375 | 17 806 |
 |  | Passagers | 350 | 2 711 | 2 913 | 5 624 |
 |  | Ensemble | 2 265 | 13 335 | 12 329 | 25 664 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 39
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-VOIES COMMUNALES
-
-2014 France métropolitaine
-
 <!-- tableau id=p039-t005 feuille="Page 39" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VOIES COMMUNALES, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2055,18 +1985,16 @@ VOIES COMMUNALES
 |  | Conducteurs | 335 | 5 167 | 16 775 | 21 942 |
 |  | Passagers | 51 | 1 000 | 4 021 | 5 021 |
 |  | Ensemble | 575 | 8 831 | 26 251 | 35 082 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 40
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTRES VOIES
-
-2014 France métropolitaine
-
 <!-- tableau id=p040-t005 feuille="Page 40" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTRES VOIES, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2111,18 +2039,16 @@ AUTRES VOIES
 |  | Conducteurs | 20 | 251 | 492 | 743 |
 |  | Passagers | 6 | 44 | 111 | 155 |
 |  | Ensemble | 52 | 593 | 879 | 1 472 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 41
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-JOUR
-
-2014 France métropolitaine
-
 <!-- tableau id=p041-t005 feuille="Page 41" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : JOUR, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2167,18 +2093,16 @@ JOUR
 |  | Conducteurs | 1 443 | 11 922 | 21 398 | 33 320 |
 |  | Passagers | 294 | 2 873 | 5 487 | 8 360 |
 |  | Ensemble | 2 003 | 17 859 | 31 968 | 49 827 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 42
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-NUIT
-
-2014 France métropolitaine
-
 <!-- tableau id=p042-t005 feuille="Page 42" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : NUIT, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2223,18 +2147,16 @@ NUIT
 |  | Conducteurs | 921 | 5 539 | 9 275 | 14 814 |
 |  | Passagers | 227 | 1 978 | 3 355 | 5 333 |
 |  | Ensemble | 1 381 | 8 776 | 14 445 | 23 221 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 43
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HOMMES
-
-2014 France métropolitaine
-
 <!-- tableau id=p043-t005 feuille="Page 43" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HOMMES, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2279,18 +2201,16 @@ HOMMES
 |  | Conducteurs | 1 981 | 13 528 | 20 882 | 34 410 |
 |  | Passagers | 282 | 2 173 | 3 667 | 5 840 |
 |  | Ensemble | 2 541 | 17 694 | 27 737 | 45 431 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 44
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-FEMMES
-
-2014 France métropolitaine
-
 <!-- tableau id=p044-t005 feuille="Page 44" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FEMMES, 2014 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2335,18 +2255,16 @@ FEMMES
 |  | Conducteurs | 383 | 3 933 | 9 791 | 13 724 |
 |  | Passagers | 239 | 2 678 | 5 175 | 7 853 |
 |  | Ensemble | 843 | 8 941 | 18 676 | 27 617 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 45
 
 VICTIMES SELON L'AGE
 
-TOUS USAGERS
-
-2014 France métropolitaine
-
 <!-- tableau id=p045-t006 feuille="Page 45" plage=A6:G19 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : TOUS USAGERS, 2014 France métropolitaine
 
 |  | Tous usagers › Tués | Tous usagers | Tous usagers › Blessés › hospi-talisés | Tous usagers › Blessés › légers | Tous usagers › Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2359,18 +2277,16 @@ TOUS USAGERS
 | 75 ans et + | 488 |  | 1 900 | 1 612 | 3 512 |
 | Age indét. | 1 |  | 7 | 2 | 9 |
 | Total | 3 384 |  | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 46
 
 VICTIMES SELON L'AGE
 
-TOUS Usagers, Dont PIETONS
-
-2014 France métropolitaine
-
 <!-- tableau id=p046-t005 feuille="Page 46" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : TOUS Usagers, Dont PIETONS, 2014 France métropolitaine
 
 |  | Tous usagers › Tués | Tous usagers | Tous usagers › Blessés › hospi-talisés | Tous usagers › Blessés › légers | Tous usagers › Blessés › tous | Dont piétons › Tués | Dont piétons | Dont piétons › Blessés › hospi-talisés | Dont piétons › Blessés › légers | Dont piétons › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2427,18 +2343,16 @@ TOUS Usagers, Dont PIETONS
 | › 27 ans | 58 |  | 516 | 1 083 | 1 599 | 4 |  | 35 | 61 | 96 |
 | › 28 ans | 67 |  | 486 | 1 040 | 1 526 | 8 |  | 29 | 82 | 111 |
 | › 29 ans | 66 |  | 486 | 954 | 1 440 | 3 |  | 36 | 77 | 113 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 47
 
 VICTIMES SELON L'AGE
 
-Usagers de VELOS
-
-2014 France métropolitaine
-
 <!-- tableau id=p047-t005 feuille="Page 47" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de VELOS, 2014 France métropolitaine
 
 |  | Cyclistes › Tués | Cyclistes | Cyclistes › Blessés › hospi-talisés | Cyclistes › Blessés › légers | Cyclistes › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2495,18 +2409,16 @@ Usagers de VELOS
 | › 27 ans |  |  | 10 | 55 | 65 |  |  | 10 | 55 | 65 |
 | › 28 ans | 3 |  | 16 | 44 | 60 | 3 |  | 16 | 44 | 60 |
 | › 29 ans |  |  | 19 | 35 | 54 |  |  | 19 | 35 | 54 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 48
 
 VICTIMES SELON L'AGE
 
-Usagers de deux roues motorisés (2RM)
-
-2014 France métropolitaine
-
 <!-- tableau id=p048-t005 feuille="Page 48" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de deux roues motorisés (2RM), 2014 France métropolitaine
 
 |  | 2 RM › Tués | 2 RM | 2 RM › Blessés › hospi-talisés | 2 RM › Blessés › légers | 2 RM › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2563,18 +2475,16 @@ Usagers de deux roues motorisés (2RM)
 | › 27 ans | 21 |  | 198 | 376 | 574 | 21 |  | 188 | 342 | 530 |
 | › 28 ans | 21 |  | 197 | 341 | 538 | 21 |  | 186 | 319 | 505 |
 | › 29 ans | 22 |  | 189 | 311 | 500 | 22 |  | 174 | 287 | 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 49
 
 VICTIMES SELON L'AGE
 
-Usagers de 2RM : CYCLOS
-
-2014 France métropolitaine
-
 <!-- tableau id=p049-t005 feuille="Page 49" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de 2RM : CYCLOS, 2014 France métropolitaine
 
 |  | Cyclomotoristes › Tués | Cyclomotoristes | Cyclomotoristes › Blessés › hospi-talisés | Cyclomotoristes › Blessés › légers | Cyclomotoristes › Blessés › tous | dont conducteurs › Tués | dont conducteurs | dont conducteurs › Blessés › hospi-talisés | dont conducteurs › Blessés › légers | dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2631,18 +2541,16 @@ Usagers de 2RM : CYCLOS
 | › 27 ans | 1 |  | 45 | 109 | 154 | 1 |  | 43 | 100 | 143 |
 | › 28 ans | 1 |  | 53 | 91 | 144 | 1 |  | 51 | 86 | 137 |
 | › 29 ans | 2 |  | 39 | 107 | 146 | 2 |  | 38 | 99 | 137 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 50
 
 VICTIMES SELON L'AGE
 
-Usagers de 2RM : MOTOS
-
-2014 France métropolitaine
-
 <!-- tableau id=p050-t005 feuille="Page 50" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de 2RM : MOTOS, 2014 France métropolitaine
 
 |  | Motocycliste › Tués | Motocycliste | Motocycliste › Blessés › hospi-talisés | Motocycliste › Blessés › légers | Motocycliste › Blessés › tous | dont conducteurs › Tués | dont conducteurs | dont conducteurs › Blessés › hospi-talisés | dont conducteurs › Blessés › légers | dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2699,18 +2607,16 @@ Usagers de 2RM : MOTOS
 | › 27 ans | 20 |  | 153 | 267 | 420 | 20 |  | 145 | 242 | 387 |
 | › 28 ans | 20 |  | 144 | 250 | 394 | 20 |  | 135 | 233 | 368 |
 | › 29 ans | 20 |  | 150 | 204 | 354 | 20 |  | 136 | 188 | 324 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 51
 
 VICTIMES SELON L'AGE
 
-Usagers de véhicules de tourisme (VT)
-
-2014 France métropolitaine
-
 <!-- tableau id=p051-t005 feuille="Page 51" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de véhicules de tourisme (VT), 2014 France métropolitaine
 
 |  | Tous usagers de VT › Tués | Tous usagers de VT | Tous usagers de VT › Blessés › hospi-talisés | Tous usagers de VT › Blessés › légers | Tous usagers de VT › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2767,18 +2673,16 @@ Usagers de véhicules de tourisme (VT)
 | › 27 ans | 28 |  | 236 | 541 | 777 | 22 |  | 177 | 403 | 580 |
 | › 28 ans | 29 |  | 210 | 515 | 725 | 25 |  | 160 | 400 | 560 |
 | › 29 ans | 35 |  | 201 | 470 | 671 | 29 |  | 152 | 356 | 508 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 52
 
 VICTIMES SELON L'AGE
 
-Usagers de véhicules utilitaires (VU)
-
-2014 France métropolitaine
-
 <!-- tableau id=p052-t005 feuille="Page 52" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de véhicules utilitaires (VU), 2014 France métropolitaine
 
 |  | Tous usagers de VU › Tués | Tous usagers de VU | Tous usagers de VU › Blessés › hospi-talisés | Tous usagers de VU › Blessés › légers | Tous usagers de VU › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2835,18 +2739,16 @@ Usagers de véhicules utilitaires (VU)
 | › 27 ans | 3 |  | 23 | 30 | 53 | 3 |  | 16 | 24 | 40 |
 | › 28 ans | 3 |  | 20 | 30 | 50 | 3 |  | 12 | 22 | 34 |
 | › 29 ans | 2 |  | 23 | 37 | 60 |  |  | 15 | 31 | 46 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 53
 
 VICTIMES SELON L'AGE
 
-Usagers de poids lourds (PL)
-
-2014 France métropolitaine
-
 <!-- tableau id=p053-t005 feuille="Page 53" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de poids lourds (PL), 2014 France métropolitaine
 
 |  | Tous usagers de PL › Tués | Tous usagers de PL | Tous usagers de PL › Blessés › hospi-talisés | Tous usagers de PL › Blessés › légers | Tous usagers de PL › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2903,18 +2805,16 @@ Usagers de poids lourds (PL)
 | › 27 ans |  |  | 3 | 12 | 15 |  |  | 2 | 12 | 14 |
 | › 28 ans | 1 |  | 8 | 8 | 16 |  |  | 8 | 6 | 14 |
 | › 29 ans | 2 |  | 9 | 9 | 18 | 2 |  | 7 | 7 | 14 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 54
 
 VICTIMES SELON L'AGE
 
-Usagers de transports en commun (TC)
-
-2014 France métropolitaine
-
 <!-- tableau id=p054-t005 feuille="Page 54" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de transports en commun (TC), 2014 France métropolitaine
 
 |  | Tous usagers de TC › Tués | Tous usagers de TC | Tous usagers de TC › Blessés › hospi-talisés | Tous usagers de TC › Blessés › légers | Tous usagers de TC › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2971,18 +2871,16 @@ Usagers de transports en commun (TC)
 | › 27 ans |  |  | 2 | 3 | 5 |  |  |  |  |  |
 | › 28 ans |  |  | 1 | 7 | 8 |  |  |  | 2 | 2 |
 | › 29 ans | 1 |  | 1 | 8 | 9 |  |  |  | 3 | 3 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 55
 
 VICTIMES SELON L'AGE
 
-Usagers d'autres véhicules
-
-2014 France métropolitaine
-
 <!-- tableau id=p055-t005 feuille="Page 55" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers d'autres véhicules, 2014 France métropolitaine
 
 |  | Autres usagers › Tués | Autres usagers | Autres usagers › Blessés › hospi-talisés | Autres usagers › Blessés › légers | Autres usagers › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3039,18 +2937,16 @@ Usagers d'autres véhicules
 | › 27 ans | 2 |  | 9 | 5 | 14 | 2 |  | 8 | 3 | 11 |
 | › 28 ans | 2 |  | 5 | 13 | 18 | 2 |  | 4 | 8 | 12 |
 | › 29 ans | 1 |  | 8 | 7 | 15 | 1 |  | 6 | 3 | 9 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 56
 
 VICTIMES SELON L'AGE
 
-HOMMES
-
-2014 France métropolitaine
-
 <!-- tableau id=p056-t005 feuille="Page 56" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HOMMES, 2014 France métropolitaine
 
 |  | Hommes › Tués | Hommes | Hommes › Blessés › hospi-talisés | Hommes › Blessés › légers | Hommes › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3107,18 +3003,16 @@ HOMMES
 | › 27 ans | 50 |  | 368 | 673 | 1 041 | 42 |  | 312 | 558 | 870 |
 | › 28 ans | 59 |  | 356 | 595 | 951 | 51 |  | 300 | 499 | 799 |
 | › 29 ans | 61 |  | 367 | 594 | 961 | 52 |  | 311 | 494 | 805 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 57
 
 VICTIMES SELON L'AGE
 
-FEMMES
-
-2014 France métropolitaine
-
 <!-- tableau id=p057-t005 feuille="Page 57" plage=A5:M63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FEMMES, 2014 France métropolitaine
 
 |  | Femmes › Tués | Femmes | Femmes › Blessés › hospi-talisés | Femmes › Blessés › légers | Femmes › Blessés › tous | Dont conductrices › Tués | Dont conductrices | Dont conductrices › Blessés › hospi-talisés | Dont conductrices › Blessés › légers | Dont conductrices › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3175,20 +3069,20 @@ FEMMES
 | › 27 ans | 8 |  | 148 | 410 | 558 | 6 |  | 89 | 281 | 370 |
 | › 28 ans | 8 |  | 130 | 445 | 575 | 3 |  | 86 | 302 | 388 |
 | › 29 ans | 5 |  | 119 | 360 | 479 | 2 |  | 62 | 228 | 290 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 58
 
-ACCIDENTS SELON LE MOIS
-
-2014 France métropolitaine
-
 <!-- tableau id=p058-t005 feuille="Page 58" plage=C5:K6 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE MOIS, 2014 France métropolitaine
 
 | Accidents | Accidents | Accidents | Tués | Blessés | Blessés | Blessés |
 | --- | --- | --- | --- | --- | --- | --- |
 | corporels | dont mortels | dont graves |  | hospi-talisés | légers | tous |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 <!-- tableau id=p058-t009 feuille="Page 58" plage=A9:K22 -->
@@ -3211,12 +3105,8 @@ ACCIDENTS SELON LE MOIS
 
 # Page 59
 
-ACCIDENTS SELON LE MOIS
-
-2014 France métropolitaine
-
 <!-- tableau id=p059-t005 feuille="Page 59" plage=A5:K56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE MOIS, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3262,16 +3152,14 @@ ACCIDENTS SELON LE MOIS
 | › Novembre | 1 085 | 156 | 777 | 171 | 843 | 674 | 1 517 |
 | › Décembre | 1 051 | 166 | 769 | 184 | 854 | 660 | 1 514 |
 | Total | 13 201 | 1 968 | 9 831 | 2 150 | 10 669 | 7 716 | 18 385 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 60
 
-ACCIDENTS SELON LE TYPE DE JOUR
-
-2014 France métropolitaine
-
 <!-- tableau id=p060-t005 feuille="Page 60" plage=A5:K61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TYPE DE JOUR, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3319,16 +3207,14 @@ ACCIDENTS SELON LE TYPE DE JOUR
 | › Veille de fête | 1 702 | 89 | 760 | 95 | 823 | 1 409 | 2 232 |
 | › Fête | 1 455 | 92 | 762 | 98 | 868 | 1 125 | 1 993 |
 | Total | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 61
 
-ACCIDENTS SELON L'HEURE
-
-2014 France métropolitaine
-
 <!-- tableau id=p061-t005 feuille="Page 61" plage=A5:K63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON L'HEURE, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3384,16 +3270,14 @@ ACCIDENTS SELON L'HEURE
 | › 22 - 23 h | 102 | 6 | 51 | 8 | 67 | 82 | 149 |
 | › 23 - 24 h | 84 | 5 | 45 | 5 | 53 | 58 | 111 |
 | TOTAL | 4 796 | 216 | 1 933 | 242 | 2 270 | 4 393 | 6 663 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 62
 
-ACCIDENTS SELON L'HEURE
-
-2014 France métropolitaine
-
 <!-- tableau id=p062-t005 feuille="Page 62" plage=A5:K63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON L'HEURE, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3449,16 +3333,14 @@ ACCIDENTS SELON L'HEURE
 | › 22 - 23 h | 317 | 58 | 253 | 62 | 263 | 157 | 420 |
 | › 23 - 24 h | 263 | 58 | 209 | 64 | 206 | 138 | 344 |
 | TOTAL | 13 201 | 1 968 | 9 831 | 2 150 | 10 669 | 7 716 | 18 385 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 63
 
-ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
-
-2014 France métropolitaine
-
 <!-- tableau id=p063-t005 feuille="Page 63" plage=A5:K32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA ROUTE, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3484,16 +3366,14 @@ ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 | › Voies communales | 29 654 | 558 | 8 604 | 575 | 8 831 | 26 251 | 35 082 |
 | › Autres voies | 1 288 | 47 | 592 | 52 | 593 | 879 | 1 472 |
 | › Ensemble des réseaux | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 64
 
-ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE
-
-2014 France métropolitaine
-
 <!-- tableau id=p064-t005 feuille="Page 64" plage=A5:K61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3533,16 +3413,14 @@ ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE
 | › à 4 voies et + | 3 440 | 51 | 799 | 57 | 882 | 3 341 | 4 223 |
 | › Indéterminés | 9 803 | 565 | 4 538 | 611 | 4 759 | 7 471 | 12 230 |
 | › Ensemble des réseaux | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 65
 
-ACCIDENTS SELON LE TRACE EN PLAN
-
-2014 France métropolitaine
-
 <!-- tableau id=p065-t005 feuille="Page 65" plage=A5:K45 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TRACE EN PLAN, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3574,16 +3452,14 @@ ACCIDENTS SELON LE TRACE EN PLAN
 | › "en s" | 665 | 85 | 457 | 94 | 487 | 433 | 920 |
 | › indeterminé | 4 071 | 99 | 1 586 | 107 | 1 715 | 3 180 | 4 895 |
 | › Ensemble des réseaux | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 66
 
-SELON LES CONDITIONS ATMOSPHERIQUES
-
-2014 France métropolitaine
-
 <!-- tableau id=p066-t005 feuille="Page 66" plage=A5:K65 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LES CONDITIONS ATMOSPHERIQUES, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3635,16 +3511,14 @@ SELON LES CONDITIONS ATMOSPHERIQUES
 | › Autre | 397 | 28 | 199 | 32 | 222 | 291 | 513 |
 | › Indéterminé | 4 | 3 | 4 | 3 | 1 | 0 | 1 |
 | › Ensemble des réseaux | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 67
 
-SELON L'ETAT DE LA SURFACE DE LA CHAUSSEE
-
-2014 France métropolitaine
-
 <!-- tableau id=p067-t005 feuille="Page 67" plage=A5:K65 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON L'ETAT DE LA SURFACE DE LA CHAUSSEE, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3696,16 +3570,14 @@ SELON L'ETAT DE LA SURFACE DE LA CHAUSSEE
 | › Autre | 257 | 23 | 169 | 23 | 170 | 134 | 304 |
 | › Indéterminé | 1 887 | 56 | 795 | 57 | 849 | 1 416 | 2 265 |
 | › Ensemble des réseaux | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 68
 
-ACCIDENTS SELON LE TYPE DE COLLISION
-
-2014 France métropolitaine
-
 <!-- tableau id=p068-t005 feuille="Page 68" plage=A5:K69 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TYPE DE COLLISION, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3757,18 +3629,16 @@ ACCIDENTS SELON LE TYPE DE COLLISION
 | › Collisions multiples | 1 883 | 185 | 995 | 216 | 1 332 | 2 235 | 3 567 |
 | › Autres accidents | 3 583 | 91 | 813 | 99 | 838 | 3 604 | 4 442 |
 | › Ensemble des réseaux | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 69
 
 ACCIDENTS SELON LE NOMBRE
 
-DE VEHICULES IMPLIQUES
-
-2014 France métropolitaine
-
 <!-- tableau id=p069-t005 feuille="Page 69" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DE VEHICULES IMPLIQUES, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3796,18 +3666,16 @@ DE VEHICULES IMPLIQUES
 | › Trois | 3 319 | 184 | 1 225 | 217 | 1 575 | 3 977 | 5 552 |
 | › Quatre et plus | 824 | 53 | 326 | 60 | 493 | 1 313 | 1 806 |
 | › Ensemble des réseaux | 58 191 | 3 146 | 25 016 | 3 384 | 26 635 | 46 413 | 73 048 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 70
 
 ACCIDENTS AVEC PIETONS
 
-SELON LE NOMBRE DE VEHICULES IMPLIQUES
-
-2014 France métropolitaine
-
 <!-- tableau id=p070-t005 feuille="Page 70" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LE NOMBRE DE VEHICULES IMPLIQUES, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3835,18 +3703,16 @@ SELON LE NOMBRE DE VEHICULES IMPLIQUES
 | › Trois | 26 | 5 | 13 | 5 | 14 | 30 | 44 |
 | › Quatre et plus | 7 | 1 | 7 | 1 | 13 | 7 | 20 |
 | › Ensemble des réseaux | 11 216 | 499 | 4 718 | 504 | 4 510 | 7 653 | 12 163 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 71
 
 ACCIDENTS SANS PIETON
 
-SELON LE NOMBRE DE VEHICULES IMPLIQUES
-
-2014 France métropolitaine
-
 <!-- tableau id=p071-t005 feuille="Page 71" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LE NOMBRE DE VEHICULES IMPLIQUES, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3874,18 +3740,16 @@ SELON LE NOMBRE DE VEHICULES IMPLIQUES
 | › Trois | 3 293 | 179 | 1 212 | 212 | 1 561 | 3 947 | 5 508 |
 | › Quatre et plus | 817 | 52 | 319 | 59 | 480 | 1 306 | 1 786 |
 | › Ensemble des réseaux | 46 975 | 2 647 | 20 298 | 2 880 | 22 125 | 38 760 | 60 885 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 72
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-SELON LA CATEGORIE DU VEHICULE
-
-2014 France métropolitaine
-
 <!-- tableau id=p072-t005 feuille="Page 72" plage=A5:K57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LA CATEGORIE DU VEHICULE, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3929,18 +3793,16 @@ SELON LA CATEGORIE DU VEHICULE
 | › Transport en commun | 33 | 3 | 11 | 4 | 14 | 61 | 75 |
 | › Autre véhicule | 255 | 39 | 188 | 39 | 175 | 113 | 288 |
 | › Ensemble des réseaux | 11 832 | 1 160 | 6 750 | 1 223 | 6 653 | 6 815 | 13 468 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 73
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE                  AUTOROUTES
-
-2014 France métropolitaine
-
 <!-- tableau id=p073-t005 feuille="Page 73" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE                  AUTOROUTES, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3979,18 +3841,16 @@ FIXE HEURTE                  AUTOROUTES
 | › Autre obstacle sur trottoir | 8 | 0 | 5 | 5 | 10 |
 | Total obstacles fixes | 1 041 | 77 | 560 | 721 | 1 281 |
 | Sortie de chaus. sans obst. | 41 | 2 | 21 | 24 | 45 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 74
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE            AGGLOMERATIONS Hors Autoroutes
-
-2014 France métropolitaine
-
 <!-- tableau id=p074-t005 feuille="Page 74" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE            AGGLOMERATIONS Hors Autoroutes, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4029,18 +3889,16 @@ FIXE HEURTE            AGGLOMERATIONS Hors Autoroutes
 | › Autre obstacle sur trottoir | 193 | 15 | 90 | 130 | 220 |
 | Total obstacles fixes | 3 357 | 275 | 1 616 | 2 363 | 3 979 |
 | Sortie de chaus. sans obst. | 99 | 4 | 41 | 64 | 105 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 75
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE         HORS AGGLO Hors Autoroutes
-
-2014 France métropolitaine
-
 <!-- tableau id=p075-t005 feuille="Page 75" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE         HORS AGGLO Hors Autoroutes, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4079,18 +3937,16 @@ FIXE HEURTE         HORS AGGLO Hors Autoroutes
 | › Autre obstacle sur trottoir | 66 | 8 | 50 | 22 | 72 |
 | Total obstacles fixes | 3 397 | 686 | 2 612 | 1 144 | 3 756 |
 | Sortie de chaus. sans obst. | 217 | 29 | 168 | 80 | 248 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 76
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT              AUTOROUTES
-
-2014 France métropolitaine
-
 <!-- tableau id=p076-t005 feuille="Page 76" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT              AUTOROUTES, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4119,18 +3975,16 @@ PRINCIPALE AVANT L'ACCIDENT              AUTOROUTES
 | › Ouverture de porte | 1 | 0 | 0 | 0 | 0 |
 | › Arrêté (hors stationnement) | 257 | 5 | 30 | 118 | 148 |
 | › En stationnement (avec occupants) | 23 | 0 | 6 | 9 | 15 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 77
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT  AGGLO Hors Autoroutes
-
-2014 France métropolitaine
-
 <!-- tableau id=p077-t005 feuille="Page 77" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT  AGGLO Hors Autoroutes, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4159,18 +4013,16 @@ PRINCIPALE AVANT L'ACCIDENT  AGGLO Hors Autoroutes
 | › Ouverture de porte | 333 | 0 | 3 | 16 | 19 |
 | › Arrêté (hors stationnement) | 2 106 | 2 | 94 | 1 152 | 1 246 |
 | › En stationnement (avec occupants) | 232 | 0 | 19 | 64 | 83 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 78
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT HORS AGGLO Hors Autoroutes
-
-2014 France métropolitaine
-
 <!-- tableau id=p078-t005 feuille="Page 78" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT HORS AGGLO Hors Autoroutes, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4199,18 +4051,16 @@ PRINCIPALE AVANT L'ACCIDENT HORS AGGLO Hors Autoroutes
 | › Ouverture de porte | 5 | 0 | 1 | 1 | 2 |
 | › Arrêté (hors stationnement) | 379 | 6 | 65 | 163 | 228 |
 | › En stationnement (avec occupants) | 43 | 4 | 16 | 5 | 21 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 79
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT               VELOS
-
-2014 France métropolitaine
-
 <!-- tableau id=p079-t005 feuille="Page 79" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT               VELOS, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4239,18 +4089,16 @@ PRINCIPALE AVANT L'ACCIDENT               VELOS
 | › Ouverture de porte | 0 | 0 | 0 | 0 | 0 |
 | › Arrêté (hors stationnement) | 21 | 1 | 4 | 13 | 17 |
 | › En stationnement (avec occupants) | 0 | 0 | 0 | 0 | 0 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 80
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT               MOTOS
-
-2014 France métropolitaine
-
 <!-- tableau id=p080-t005 feuille="Page 80" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT               MOTOS, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4279,18 +4127,16 @@ PRINCIPALE AVANT L'ACCIDENT               MOTOS
 | › Ouverture de porte | 1 | 0 | 0 | 0 | 0 |
 | › Arrêté (hors stationnement) | 203 | 0 | 28 | 161 | 189 |
 | › En stationnement (avec occupants) | 2 | 0 | 2 | 1 | 3 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 81
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT                       VT
-
-2014 France métropolitaine
-
 <!-- tableau id=p081-t005 feuille="Page 81" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT                       VT, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4319,18 +4165,16 @@ PRINCIPALE AVANT L'ACCIDENT                       VT
 | › Ouverture de porte | 301 | 0 | 3 | 14 | 17 |
 | › Arrêté (hors stationnement) | 2 115 | 10 | 129 | 1 122 | 1 251 |
 | › En stationnement (avec occupants) | 223 | 3 | 28 | 67 | 95 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 82
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT  POIDS LOURDS
-
-2014 France métropolitaine
-
 <!-- tableau id=p082-t005 feuille="Page 82" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT  POIDS LOURDS, 2014 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4359,18 +4203,16 @@ PRINCIPALE AVANT L'ACCIDENT  POIDS LOURDS
 | › Ouverture de porte | 6 | 0 | 1 | 0 | 1 |
 | › Arrêté (hors stationnement) | 79 | 0 | 1 | 4 | 5 |
 | › En stationnement (avec occupants) | 35 | 0 | 4 | 3 | 7 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 83
 
 PIETONS SELON LEUR MANŒUVRE
 
-AVANT L'ACCIDENT
-
-2014 France métropolitaine
-
 <!-- tableau id=p083-t005 feuille="Page 83" plage=A5:I15 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AVANT L'ACCIDENT, 2014 France métropolitaine
 
 |  | Piétons | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4382,18 +4224,16 @@ AVANT L'ACCIDENT
 | › Jouant - courant | 677 | 2 | 231 | 437 | 668 |
 | › Avec animal | 24 | 4 | 13 | 7 | 20 |
 | › Autre | 697 | 49 | 269 | 359 | 628 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 84
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2014 France métropolitaine
-
 <!-- tableau id=p084-t005 feuille="Page 84" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4437,6 +4277,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 919 | 52 | 369 | 57 | 408 | 923 | 1 331 |
 | › Tracteur agricole | 214 | 43 | 184 | 43 | 168 | 64 | 232 |
 | › Autre véhicule | 1 302 | 92 | 678 | 97 | 677 | 900 | 1 577 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES
@@ -4449,12 +4291,8 @@ Les nombres de victimes indiqués pour chaque accident concernent l'ensemble des
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2014 France métropolitaine
-
 <!-- tableau id=p085-t005 feuille="Page 85" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2014 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4498,6 +4336,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 591 | 16 | 195 | 18 | 203 | 574 | 777 |
 | › Tracteur agricole | 39 | 14 | 35 | 14 | 22 | 6 | 28 |
 | › Autre véhicule | 793 | 33 | 340 | 33 | 342 | 617 | 959 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES
@@ -4508,12 +4348,8 @@ Les nombres de victimes indiqués pour chaque accident concernent l'ensemble des
 
 # Page 86
 
-REPARTITION DES VEHICULES IMPLIQUES
-
-2014 France métropolitaine
-
 <!-- tableau id=p086-t005 feuille="Page 86" plage=A5:N41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : REPARTITION DES VEHICULES IMPLIQUES, 2014 France métropolitaine
 
 |  |  | Agglo Hors autoroutes › Nombre | Agglo Hors autoroutes › % | Hors Agglo hors autoroutes › Nombre | Hors Agglo hors autoroutes › % | Autoroutes › Nombre | Autoroutes › % | Tous réseaux › Nombre | Tous réseaux › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4551,6 +4387,8 @@ REPARTITION DES VEHICULES IMPLIQUES
 | › | Tramways | 147 | 0,22 | 2 | 0,01 | . | . | 149 | 0,15 |
 | › | Autres ou indéterminés | 284 | 0,42 | 91 | 0,4 | 59 | 0,62 | 434 | 0,44 |
 | › | Tous véhicules | 66 871 | 100.00 | 22 529 | 100.00 | 9 548 | 100.00 | 98 948 | 100.00 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 87

@@ -1,0 +1,325 @@
+lieu	position	valeur	facteur	tags
+p070-t005	*			statut:realisation territoire:france-metropolitaine
+p070-t005	*:1			grandeur:accidents-corporels unite:nombre
+p070-t005	*:2			accident:mortel grandeur:accidents-corporels unite:nombre
+p070-t005	*:3			accident:grave grandeur:accidents-corporels unite:nombre
+p070-t005	*:4			grandeur:tues unite:personne
+p070-t005	*:5			grandeur:blesses-hospitalises unite:personne
+p070-t005	*:6			grandeur:blesses-legers unite:personne
+p070-t005	*:7			grandeur:blesses unite:personne
+p070-t005	1:*			chaussee:chaussees-separees exercice:2023 reseau-routier:autoroute
+p070-t005	2:*			chaussee:chaussee-simple exercice:2023 reseau-routier:autoroute
+p070-t005	3:*			chaussee:chaussee-simple-a-1-voie exercice:2023 reseau-routier:autoroute
+p070-t005	4:*			chaussee:chaussee-simple-a-2-voies exercice:2023 reseau-routier:autoroute
+p070-t005	5:*			chaussee:chaussee-simple-a-3-voies exercice:2023 reseau-routier:autoroute
+p070-t005	6:*			chaussee:chaussee-simple-a-4-voies-et-plus exercice:2023 reseau-routier:autoroute
+p070-t005	7:*			chaussee:autre-chaussee-simple exercice:2023 reseau-routier:autoroute
+p070-t005	8:*			chaussee:voie-a-affectation-variable exercice:2023 reseau-routier:autoroute
+p070-t005	9:*			chaussee:indeterminee exercice:2023 reseau-routier:autoroute
+p070-t005	10:*			exercice:2023 reseau-routier:autoroute
+p070-t005	12:*			chaussee:chaussees-separees exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	13:*			chaussee:chaussee-simple exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	14:*			chaussee:chaussee-simple-a-1-voie exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	15:*			chaussee:chaussee-simple-a-2-voies exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	16:*			chaussee:chaussee-simple-a-3-voies exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	17:*			chaussee:chaussee-simple-a-4-voies-et-plus exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	18:*			chaussee:autre-chaussee-simple exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	19:*			chaussee:voie-a-affectation-variable exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	20:*			chaussee:indeterminee exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	21:*			exercice:2023 reseau-routier:agglomeration-hors-autoroute
+p070-t005	23:*			chaussee:chaussees-separees exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	24:*			chaussee:chaussee-simple exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	25:*			chaussee:chaussee-simple-a-1-voie exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	26:*			chaussee:chaussee-simple-a-2-voies exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	27:*			chaussee:chaussee-simple-a-3-voies exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	28:*			chaussee:chaussee-simple-a-4-voies-et-plus exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	29:*			chaussee:autre-chaussee-simple exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	30:*			chaussee:voie-a-affectation-variable exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	31:*			chaussee:indeterminee exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	32:*			exercice:2023 reseau-routier:hors-agglomeration-hors-autoroute
+p070-t005	34:*			chaussee:chaussees-separees exercice:2022
+p070-t005	35:*			chaussee:chaussee-simple exercice:2022
+p070-t005	36:*			chaussee:chaussee-simple-a-1-voie exercice:2022
+p070-t005	37:*			chaussee:chaussee-simple-a-2-voies exercice:2022
+p070-t005	38:*			chaussee:chaussee-simple-a-3-voies exercice:2022
+p070-t005	39:*			chaussee:chaussee-simple-a-4-voies-et-plus exercice:2022
+p070-t005	40:*			chaussee:autre-chaussee-simple exercice:2022
+p070-t005	41:*			chaussee:voie-a-affectation-variable exercice:2022
+p070-t005	42:*			chaussee:indeterminee exercice:2022
+p070-t005	43:*			exercice:2022
+p070-t005	1:1	2715		
+p070-t005	1:2	228		
+p070-t005	1:3	819		
+p070-t005	1:4	252		
+p070-t005	1:5	766		
+p070-t005	1:6	3074		
+p070-t005	1:7	3840		
+p070-t005	2:1	1728		
+p070-t005	2:2	16		
+p070-t005	2:3	302		
+p070-t005	2:4	17		
+p070-t005	2:5	334		
+p070-t005	2:6	2139		
+p070-t005	2:7	2473		
+p070-t005	3:1	114		
+p070-t005	3:2	7		
+p070-t005	3:3	28		
+p070-t005	3:4	8		
+p070-t005	3:5	25		
+p070-t005	3:6	115		
+p070-t005	3:7	140		
+p070-t005	4:1	586		
+p070-t005	4:2	8		
+p070-t005	4:3	123		
+p070-t005	4:4	8		
+p070-t005	4:5	138		
+p070-t005	4:6	723		
+p070-t005	4:7	861		
+p070-t005	5:1	672		
+p070-t005	5:3	101		
+p070-t005	5:4	0		
+p070-t005	5:5	118		
+p070-t005	5:6	847		
+p070-t005	5:7	965		
+p070-t005	6:1	327		
+p070-t005	6:2	1		
+p070-t005	6:3	40		
+p070-t005	6:4	1		
+p070-t005	6:5	41		
+p070-t005	6:6	423		
+p070-t005	6:7	464		
+p070-t005	7:1	29		
+p070-t005	7:3	10		
+p070-t005	7:4	0		
+p070-t005	7:5	12		
+p070-t005	7:6	31		
+p070-t005	7:7	43		
+p070-t005	8:1	9		
+p070-t005	8:3	2		
+p070-t005	8:4	0		
+p070-t005	8:5	3		
+p070-t005	8:6	9		
+p070-t005	8:7	12		
+p070-t005	9:1	559		
+p070-t005	9:3	81		
+p070-t005	9:4	0		
+p070-t005	9:5	85		
+p070-t005	9:6	632		
+p070-t005	9:7	717		
+p070-t005	10:1	5011		
+p070-t005	10:2	244		
+p070-t005	10:3	1204		
+p070-t005	10:4	269		
+p070-t005	10:5	1188		
+p070-t005	10:6	5854		
+p070-t005	10:7	7042		
+p070-t005	12:1	2860		
+p070-t005	12:2	82		
+p070-t005	12:3	648		
+p070-t005	12:4	87		
+p070-t005	12:5	628		
+p070-t005	12:6	2928		
+p070-t005	12:7	3556		
+p070-t005	13:1	27123		
+p070-t005	13:2	836		
+p070-t005	13:3	7322		
+p070-t005	13:4	863		
+p070-t005	13:5	7013		
+p070-t005	13:6	24882		
+p070-t005	13:7	31895		
+p070-t005	14:1	3944		
+p070-t005	14:2	108		
+p070-t005	14:3	886		
+p070-t005	14:4	111		
+p070-t005	14:5	828		
+p070-t005	14:6	3630		
+p070-t005	14:7	4458		
+p070-t005	15:1	17460		
+p070-t005	15:2	637		
+p070-t005	15:3	5471		
+p070-t005	15:4	657		
+p070-t005	15:5	5214		
+p070-t005	15:6	15357		
+p070-t005	15:7	20571		
+p070-t005	16:1	1888		
+p070-t005	16:2	31		
+p070-t005	16:3	352		
+p070-t005	16:4	32		
+p070-t005	16:5	351		
+p070-t005	16:6	1889		
+p070-t005	16:7	2240		
+p070-t005	17:1	3035		
+p070-t005	17:2	46		
+p070-t005	17:3	456		
+p070-t005	17:4	49		
+p070-t005	17:5	465		
+p070-t005	17:6	3183		
+p070-t005	17:7	3648		
+p070-t005	18:1	796		
+p070-t005	18:2	14		
+p070-t005	18:3	157		
+p070-t005	18:4	14		
+p070-t005	18:5	155		
+p070-t005	18:6	823		
+p070-t005	18:7	978		
+p070-t005	19:1	261		
+p070-t005	19:2	5		
+p070-t005	19:3	53		
+p070-t005	19:4	5		
+p070-t005	19:5	51		
+p070-t005	19:6	267		
+p070-t005	19:7	318		
+p070-t005	20:1	2121		
+p070-t005	20:2	66		
+p070-t005	20:3	511		
+p070-t005	20:4	66		
+p070-t005	20:5	467		
+p070-t005	20:6	1936		
+p070-t005	20:7	2403		
+p070-t005	21:1	32365		
+p070-t005	21:2	989		
+p070-t005	21:3	8534		
+p070-t005	21:4	1021		
+p070-t005	21:5	8159		
+p070-t005	21:6	30013		
+p070-t005	21:7	38172		
+p070-t005	23:1	1575		
+p070-t005	23:2	141		
+p070-t005	23:3	601		
+p070-t005	23:4	155		
+p070-t005	23:5	549		
+p070-t005	23:6	1582		
+p070-t005	23:7	2131		
+p070-t005	24:1	12028		
+p070-t005	24:2	1559		
+p070-t005	24:3	7909		
+p070-t005	24:4	1670		
+p070-t005	24:5	7860		
+p070-t005	24:6	8638		
+p070-t005	24:7	16498		
+p070-t005	25:1	515		
+p070-t005	25:2	44		
+p070-t005	25:3	270		
+p070-t005	25:4	44		
+p070-t005	25:5	265		
+p070-t005	25:6	401		
+p070-t005	25:7	666		
+p070-t005	26:1	10782		
+p070-t005	26:2	1452		
+p070-t005	26:3	7307		
+p070-t005	26:4	1550		
+p070-t005	26:5	7251		
+p070-t005	26:6	7525		
+p070-t005	26:7	14776		
+p070-t005	27:1	369		
+p070-t005	27:2	35		
+p070-t005	27:3	178		
+p070-t005	27:4	43		
+p070-t005	27:5	189		
+p070-t005	27:6	370		
+p070-t005	27:7	559		
+p070-t005	28:1	189		
+p070-t005	28:2	10		
+p070-t005	28:3	63		
+p070-t005	28:4	13		
+p070-t005	28:5	62		
+p070-t005	28:6	200		
+p070-t005	28:7	262		
+p070-t005	29:1	173		
+p070-t005	29:2	18		
+p070-t005	29:3	91		
+p070-t005	29:4	20		
+p070-t005	29:5	93		
+p070-t005	29:6	142		
+p070-t005	29:7	235		
+p070-t005	30:1	55		
+p070-t005	30:2	4		
+p070-t005	30:3	21		
+p070-t005	30:4	4		
+p070-t005	30:5	23		
+p070-t005	30:6	47		
+p070-t005	30:7	70		
+p070-t005	31:1	607		
+p070-t005	31:2	47		
+p070-t005	31:3	288		
+p070-t005	31:4	48		
+p070-t005	31:5	272		
+p070-t005	31:6	489		
+p070-t005	31:7	761		
+p070-t005	32:1	14265		
+p070-t005	32:2	1751		
+p070-t005	32:3	8819		
+p070-t005	32:4	1877		
+p070-t005	32:5	8704		
+p070-t005	32:6	10756		
+p070-t005	32:7	19460		
+p070-t005	34:1	7439		
+p070-t005	34:2	414		
+p070-t005	34:3	2049		
+p070-t005	34:4	447		
+p070-t005	34:5	1963		
+p070-t005	34:6	7970		
+p070-t005	34:7	9933		
+p070-t005	35:1	41678		
+p070-t005	35:2	2548		
+p070-t005	35:3	15595		
+p070-t005	35:4	2702		
+p070-t005	35:5	15139		
+p070-t005	35:6	36496		
+p070-t005	35:7	51635		
+p070-t005	36:1	4745		
+p070-t005	36:2	148		
+p070-t005	36:3	1325		
+p070-t005	36:4	150		
+p070-t005	36:5	1292		
+p070-t005	36:6	4213		
+p070-t005	36:7	5505		
+p070-t005	37:1	29005		
+p070-t005	37:2	2141		
+p070-t005	37:3	12739		
+p070-t005	37:4	2277		
+p070-t005	37:5	12366		
+p070-t005	37:6	23891		
+p070-t005	37:7	36257		
+p070-t005	38:1	3117		
+p070-t005	38:2	129		
+p070-t005	38:3	655		
+p070-t005	38:4	134		
+p070-t005	38:5	625		
+p070-t005	38:6	3404		
+p070-t005	38:7	4029		
+p070-t005	39:1	4040		
+p070-t005	39:2	107		
+p070-t005	39:3	690		
+p070-t005	39:4	118		
+p070-t005	39:5	682		
+p070-t005	39:6	4255		
+p070-t005	39:7	4937		
+p070-t005	40:1	771		
+p070-t005	40:2	23		
+p070-t005	40:3	186		
+p070-t005	40:4	23		
+p070-t005	40:5	174		
+p070-t005	40:6	733		
+p070-t005	40:7	907		
+p070-t005	41:1	304		
+p070-t005	41:2	5		
+p070-t005	41:3	101		
+p070-t005	41:4	5		
+p070-t005	41:5	99		
+p070-t005	41:6	268		
+p070-t005	41:7	367		
+p070-t005	42:1	2959		
+p070-t005	42:2	110		
+p070-t005	42:3	867		
+p070-t005	42:4	113		
+p070-t005	42:5	823		
+p070-t005	42:6	2672		
+p070-t005	42:7	3495		
+p070-t005	43:1	52380		
+p070-t005	43:2	3077		
+p070-t005	43:3	18612		
+p070-t005	43:4	3267		
+p070-t005	43:5	18024		
+p070-t005	43:6	47406		
+p070-t005	43:7	65430		

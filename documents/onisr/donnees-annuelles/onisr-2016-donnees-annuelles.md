@@ -106,12 +106,8 @@ Aide mémoire
 
 # Page 4
 
-AIDE MÉMOIRE DE L'ACCIDENTALITÉ
-
-2016 France entière - Tués
-
 <!-- tableau id=p004-t006 feuille="Page 4" plage=A6:G54 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AIDE MÉMOIRE DE L'ACCIDENTALITÉ, 2016 France entière - Tués
 
 |  | Nombre de personnes tuées en 2016 | Part dans la mortalité en 2016 | Evolution de la mortalité 2016/2015 › Nombre | Evolution de la mortalité 2016/2015 › % | Evolution de la mortalité 2016/2010 | Evolution de la mortalité 2010/2000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -161,16 +157,14 @@ AIDE MÉMOIRE DE L'ACCIDENTALITÉ
 | › avec taux d'alcool supérieur 0,5g/l | 1 009 | 29,0 % | -47 | -4,5 % | -18,0 % | -51,0 % |
 | › avec test positif aux stupéfiants | 752 | 21,6 % | -38 | -4,8 % | -27,2 % | ND |
 | Total métropole | 3 477 | 100 % | \+ 16 | 0,5 % | -12,9 % | -51,1 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 5
 
-AIDE MÉMOIRE DE L'ACCIDENTALITÉ
-
-2016 France entière - Blessés hospitalisés
-
 <!-- tableau id=p005-t006 feuille="Page 5" plage=A6:I54 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AIDE MÉMOIRE DE L'ACCIDENTALITÉ, 2016 France entière - Blessés hospitalisés
 
 |  | Nombre de blessés hospitalisés (BH) en 2016 | Part dans la totalité des BH en 2016 | Evolution des BH 2016/2015 › Nombre | Evolution des BH 2016/2015 › % | Evolution des BH 2016/2010 | Evolution de la mortalité 2010/2000 | Nb d'hospi-talisés pour 1 personne tuée |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -220,16 +214,14 @@ AIDE MÉMOIRE DE L'ACCIDENTALITÉ
 | avec taux d'alcool supérieur 0,5g/l | - | - | - | - | - |  | - |
 | avec test positif aux stupéfiants | - | - | - | - | - |  | - |
 | Total métropole | 27 187 | 100 % | 592 | 0 | -10,5 % | 781,9 % | 8 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 6
 
-RESULTATS GENERAUX - SELON LE MILIEU
-
-2016 France entière
-
 <!-- tableau id=p006-t005 feuille="Page 6" plage=A5:K29 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX - SELON LE MILIEU, 2016 France entière
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -248,16 +240,14 @@ RESULTATS GENERAUX - SELON LE MILIEU
 | › Hors Agglos (hors autoroutes) | 15 405 | 2 119 | 11 086 | 2 317 | 12 113 | 9 310 | 21 423 |
 | › Autoroutes | 5 777 | 243 | 1 760 | 271 | 2 028 | 6 075 | 8 103 |
 | Total | 59 432 | 3 393 | 26 568 | 3 655 | 28 376 | 46 751 | 75 127 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 7
 
-RESULTATS GENERAUX - SELON LES FORCES DE L'ORDRE
-
-2016 France entière
-
 <!-- tableau id=p007-t005 feuille="Page 7" plage=A5:K34 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX - SELON LES FORCES DE L'ORDRE, 2016 France entière
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -281,16 +271,14 @@ RESULTATS GENERAUX - SELON LES FORCES DE L'ORDRE
 | › - dont PAF | 45 | 2 | 14 | 2 | 12 | 49 | 61 |
 | › - dont SP | 24 498 | 771 | 9 149 | 810 | 9 636 | 20 912 | 30 548 |
 | Total | 59 432 | 3 393 | 26 568 | 3 655 | 28 376 | 46 751 | 75 127 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 8
 
-RESULTATS GENERAUX - SELON LA CATEGORIE DE ROUTE
-
-2016 France entière
-
 <!-- tableau id=p008-t005 feuille="Page 8" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX - SELON LA CATEGORIE DE ROUTE, 2016 France entière
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -321,16 +309,14 @@ RESULTATS GENERAUX - SELON LA CATEGORIE DE ROUTE
 | › Parkings publics | 401 | 14 | 210 | 14 | 206 | 237 | 443 |
 | › Autres voies | 692 | 31 | 308 | 34 | 303 | 486 | 789 |
 | Total | 59 432 | 3 393 | 26 568 | 3 655 | 28 376 | 46 751 | 75 127 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 9
 
-REGIONS
-
-2016 France métropolitaine - Nouvelles régions
-
 <!-- tableau id=p009-t005 feuille="Page 9" plage=A5:K22 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : REGIONS, 2016 France métropolitaine - Nouvelles régions
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -348,12 +334,12 @@ REGIONS
 | Pays-de-la-Loire | 2 091 | 204 | 1 290 | 225 | 1 349 | 1 300 | 2 649 |
 | Provence-Alpes-Côte d'Azur | 6 826 | 311 | 3 115 | 333 | 3 471 | 5 617 | 9 088 |
 | Total France métropole | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
-2016 France métropolitaine - Anciennes régions
-
 <!-- tableau id=p009-t029 feuille="Page 9" plage=A29:K55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2016 France métropolitaine - Anciennes régions
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -380,16 +366,14 @@ REGIONS
 | Provence-Alpes-Côte-d'Azur | 6 826 | 311 | 3 115 | 333 | 3 471 | 5 617 | 9 088 |
 | Rhône-Alpes | 4 736 | 333 | 2 650 | 356 | 2 843 | 3 440 | 6 283 |
 | Total France métropole | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 10
 
-DEPARTEMENTS
-
-2016 France métropolitaine (1/2)
-
 <!-- tableau id=p010-t005 feuille="Page 10" plage=A5:L56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS, 2016 France métropolitaine (1/2)
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -442,16 +426,14 @@ DEPARTEMENTS
 | 46 | Lot | 105 | 22 | 93 | 23 | 95 | 18 | 113 |
 | 47 | Lot-et-Garonne | 197 | 24 | 160 | 25 | 163 | 116 | 279 |
 | 48 | Lozère | 59 | 6 | 51 | 7 | 52 | 21 | 73 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 11
 
-DEPARTEMENTS
-
-2016 France métropolitaine (2/2)
-
 <!-- tableau id=p011-t005 feuille="Page 11" plage=A5:L56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS, 2016 France métropolitaine (2/2)
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -503,16 +485,14 @@ DEPARTEMENTS
 | 94 | Val-de-Marne | 2 721 | 27 | 562 | 27 | 595 | 2 690 | 3 285 |
 | 95 | Val-d'Oise | 1 120 | 19 | 318 | 19 | 370 | 1 146 | 1 516 |
 |  | Total France métropole | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 12
 
-DEPARTEMENTS
-
-2016 DOM
-
 <!-- tableau id=p012-t005 feuille="Page 12" plage=A5:L14 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS, 2016 DOM
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,16 +502,14 @@ DEPARTEMENTS
 | 974 | Réunion | 538 | 50 | 361 | 50 | 385 | 307 | 692 |
 | 976 | Mayotte | 195 | 8 | 46 | 8 | 45 | 178 | 223 |
 |  | Total DOM | 1 910 | 165 | 1 131 | 178 | 1 189 | 1 293 | 2 482 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 13
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2016 France métropolitaine (1/6)
-
 <!-- tableau id=p013-t005 feuille="Page 13" plage=A5:M94 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2016 France métropolitaine (1/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,16 +583,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 87 | 8 | 65 | 8 | 69 | 46 | 115 |
 |  |  | AUTOROUTE | 5 | 0 | 4 | 0 | 4 | 4 | 8 |
 |  |  | ENSEMBLE | 172 | 14 | 136 | 14 | 135 | 73 | 208 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 14
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2016 France métropolitaine (2/6)
-
 <!-- tableau id=p014-t005 feuille="Page 14" plage=A5:M91 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2016 France métropolitaine (2/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -685,16 +661,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 261 | 36 | 176 | 37 | 191 | 166 | 357 |
 |  |  | AUTOROUTE | 5 | 0 | 3 | 0 | 6 | 5 | 11 |
 |  |  | ENSEMBLE | 862 | 53 | 332 | 54 | 346 | 744 | 1 090 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 15
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2016 France métropolitaine (3/6)
-
 <!-- tableau id=p015-t005 feuille="Page 15" plage=A5:M91 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2016 France métropolitaine (3/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -766,16 +740,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 55 | 9 | 51 | 9 | 48 | 22 | 70 |
 |  |  | AUTOROUTE | 10 | 1 | 6 | 1 | 5 | 7 | 12 |
 |  |  | ENSEMBLE | 103 | 11 | 80 | 11 | 75 | 51 | 126 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 16
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2016 France métropolitaine (4/6)
-
 <!-- tableau id=p016-t005 feuille="Page 16" plage=A5:S90 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2016 France métropolitaine (4/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -846,16 +818,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 291 | 18 | 147 | 19 | 162 | 238 | 400 |  |
 |  |  | AUTOROUTE | 157 | 7 | 40 | 8 | 41 | 206 | 247 |  |
 |  |  | ENSEMBLE | 2 026 | 59 | 778 | 62 | 829 | 1 694 | 2 523 |  |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 17
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2016 France métropolitaine (5/6)
-
 <!-- tableau id=p017-t005 feuille="Page 17" plage=A5:M90 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2016 France métropolitaine (5/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,16 +896,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 143 | 21 | 95 | 23 | 99 | 91 | 190 |
 |  |  | AUTOROUTE | 12 | 3 | 12 | 3 | 18 | 9 | 27 |
 |  |  | ENSEMBLE | 423 | 27 | 176 | 29 | 195 | 375 | 570 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 18
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2016 France métropolitaine  (6/6)
-
 <!-- tableau id=p018-t005 feuille="Page 18" plage=A5:M51 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2016 France métropolitaine  (6/6)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -975,16 +943,14 @@ DEPARTEMENTS - SELON LE MILIEU
 |  |  | HORS AGGLO | 207 | 5 | 64 | 5 | 82 | 216 | 298 |
 |  |  | AUTOROUTE | 405 | 6 | 36 | 6 | 39 | 536 | 575 |
 |  |  | ENSEMBLE | 1 120 | 19 | 318 | 19 | 370 | 1 146 | 1 516 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 19
 
-DEPARTEMENTS - SELON LE MILIEU
-
-2016 DOM
-
 <!-- tableau id=p019-t005 feuille="Page  19" plage=A5:M28 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LE MILIEU, 2016 DOM
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1005,16 +971,14 @@ DEPARTEMENTS - SELON LE MILIEU
 | 976 | MAYOTTE | EN AGGLO | 173 | 5 | 35 | 5 | 35 | 164 | 199 |
 |  |  | HORS AGGLO | 22 | 3 | 11 | 3 | 10 | 14 | 24 |
 |  |  | ENSEMBLE | 195 | 8 | 46 | 8 | 45 | 178 | 223 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 20
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2016 France métropolitaine (1/5)
-
 <!-- tableau id=p020-t005 feuille="Page 20" plage=A5:M93 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2016 France métropolitaine (1/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1084,16 +1048,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | › 20B | HAUTE CORSE | G.N. | 146 | 18 | 109 | 18 | 115 | 88 | 203 |
 |  |  | S.P. | 184 | 2 | 88 | 2 | 109 | 139 | 248 |
 |  |  | ENSEMBLE | 330 | 20 | 197 | 20 | 224 | 227 | 451 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 21
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2016 France métropolitaine (2/5)
-
 <!-- tableau id=p021-t005 feuille="Page 21" plage=A5:M92 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2016 France métropolitaine (2/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1162,16 +1124,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | 41 | LOIR ET CHER | G.N. | 153 | 25 | 131 | 26 | 129 | 60 | 189 |
 |  |  | S.P. | 94 | 5 | 32 | 5 | 34 | 71 | 105 |
 |  |  | ENSEMBLE | 247 | 30 | 163 | 31 | 163 | 131 | 294 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 22
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2016 France métropolitaine (3/5)
-
 <!-- tableau id=p022-t005 feuille="Page 22" plage=A5:M91 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2016 France métropolitaine (3/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1240,16 +1200,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | 61 | ORNE | G.N. | 128 | 18 | 116 | 23 | 117 | 33 | 150 |
 |  |  | S.P. | 61 | 3 | 33 | 3 | 32 | 43 | 75 |
 |  |  | ENSEMBLE | 189 | 21 | 149 | 26 | 149 | 76 | 225 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 23
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2016 France métropolitaine (4/5)
-
 <!-- tableau id=p023-t005 feuille="Page 23" plage=A5:M89 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2016 France métropolitaine (4/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1317,16 +1275,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | 80 | SOMME | G.N. | 281 | 35 | 217 | 39 | 259 | 125 | 384 |
 |  |  | S.P. | 163 | 5 | 29 | 5 | 27 | 188 | 215 |
 |  |  | ENSEMBLE | 444 | 40 | 246 | 44 | 286 | 313 | 599 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 24
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2016 France métropolitaine (5/5)
-
 <!-- tableau id=p024-t005 feuille="Page 24" plage=A5:M71 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2016 France métropolitaine (5/5)
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1380,16 +1336,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 |  |  | P.A.F. | 18 | 0 | 4 | 0 | 4 | 20 | 24 |
 |  |  | S.P. | 496 | 9 | 209 | 9 | 245 | 392 | 637 |
 |  |  | ENSEMBLE | 1 120 | 19 | 318 | 19 | 370 | 1 146 | 1 516 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 25
 
-DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
-
-2016 DOM
-
 <!-- tableau id=p025-t006 feuille="Page 25" plage=A6:M27 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - SELON LES FORCES DE L'ORDRE, 2016 DOM
 
 |  |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,14 +1362,14 @@ DEPARTEMENTS - SELON LES FORCES DE L'ORDRE
 | 976 | MAYOTTE | G.N. | 31 | 2 | 25 | 2 | 28 | 13 | 41 |
 |  |  | S.P. | 164 | 6 | 21 | 6 | 17 | 165 | 182 |
 |  |  | ENSEMBLE | 195 | 8 | 46 | 8 | 45 | 178 | 223 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 26
 
-DEPARTEMENTS - INDICATEURS (1/4)
-
 <!-- tableau id=p026-t004 feuille="Page 26" plage=A4:K62 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - INDICATEURS (1/4)
 
 |  |  |  | Personnes tuées › Evolution 2016/2010 | Personnes tuées › Total 2016 | Personnes tuées › Evolution 2016/2015 | Personnes tuées › taux moyen 2012-2016 › tous âges pour 1 million habitants (pop. 2016) | Personnes tuées › taux moyen 2012-2016 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2016) | Personnes tuées › taux moyen 2012-2016 › des 65-74 ans pour 1 million de 65-74 ans (pop. 2016) | Personnes tuées › taux moyen 2012-2016 › des plus de 74 ans pour 1 million de plus de 74 ans (pop. 2016) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1475,6 +1429,8 @@ DEPARTEMENTS - INDICATEURS (1/4)
 | 53 | - | Mayenne | -19 % | 21 | 11 % | 65 | 213 | 60 | 90 |
 | 54 | - | Meurthe-et-Moselle | 3 % | 34 | 26 % | 48 | 108 | 32 | 84 |
 | 55 | - | Meuse | -29 % | 12 | -14 % | 65 | 198 | 50 | 60 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 Accidentalité : source ONISR (fichier BAAC)
@@ -1483,10 +1439,8 @@ Population 2016 : source INSEE
 
 # Page 27
 
-DEPARTEMENTS - INDICATEURS (2/4)
-
 <!-- tableau id=p027-t004 feuille="Page 27" plage=A4:K62 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - INDICATEURS (2/4)
 
 |  |  |  | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1547,6 +1501,8 @@ DEPARTEMENTS - INDICATEURS (2/4)
 | › 53 | - | Mayenne | 20 % | 25 % | 20 % | 21 % | 19 % | 10 % |
 | › 54 | - | Meurthe-et-Moselle | 18 % | 20 % | 26 % | 29 % | 22 % | 3 % |
 | › 55 | - | Meuse | 11 % | 24 % | 36 % | 19 % | 17 % | 29 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 Accidentalité : source ONISR (fichier BAAC)
@@ -1555,10 +1511,8 @@ Population 2016 : source INSEE
 
 # Page 28
 
-DEPARTEMENTS - INDICATEURS (3/4)
-
 <!-- tableau id=p028-t004 feuille="Page 28" plage=A4:R61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - INDICATEURS (3/4)
 
 |  |  |  | Personnes tuées › Evolution 2016/2010 | Personnes tuées › Total 2016 | Personnes tuées › Evolution 2016/2015 | Personnes tuées › taux moyen 2012-2016 › tous âges pour 1 million habitants (pop. 2016) | Personnes tuées › taux moyen 2012-2016 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2016) | Personnes tuées › taux moyen 2012-2016 › des 65-74 ans pour 1 million de 65-74 ans (pop. 2016) | Personnes tuées › taux moyen 2012-2016 › des plus de 74 ans pour 1 million de plus de 74 ans (pop. 2016) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1616,6 +1570,8 @@ DEPARTEMENTS - INDICATEURS (3/4)
 | 987 | - | Polynésie Française* | -24 % | 26 | 73 % | 89 | 155 | 118 | 32 |  |  |  |  |  |  |  |
 | 988 | - | Nouvelle Calédonie* | -28 % | 51 | 4 % | 190 | 518 | 95 | 140 |  |  |  |  |  |  |  |
 | Total COM/POM |  |  | -25 % | 83 | 17 % | 136 | 322 | 102 | 1 | 0 | 2 | 2 | 2 | 1,4 | 16176 | 86,54797230464887 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 Accidentalité : source ONISR (fichier BAAC)
@@ -1628,10 +1584,8 @@ Population 2016 : source INSEE
 
 # Page 29
 
-DEPARTEMENTS - INDICATEURS (4/4)
-
 <!-- tableau id=p029-t004 feuille="Page 29" plage=A4:K61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS - INDICATEURS (4/4)
 
 |  |  |  | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées | en moyenne 2012-2016 part dans la mortalité des personnes tuées |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,6 +1644,8 @@ DEPARTEMENTS - INDICATEURS (4/4)
 | › 987 | - | Polynésie Française* | 41 % | 6 % | 52 % | 57 % | 56 % | 33 % |
 | › 988 | - | Nouvelle Calédonie* | 7 % | 16 % | 58 % | 45 % | 74 % | 7 % |
 | Total COM/POM |  |  | 21 % | 13 % | 57 % | 50 % | 71 % | 32 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 Accidentalité : source ONISR (fichier BAAC)
@@ -1702,12 +1658,8 @@ Population 2016 : source INSEE
 
 # Page 30
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2016 France entière
-
 <!-- tableau id=p030-t005 feuille="Page 30" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2016 France entière
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1761,16 +1713,14 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteurs | 2 479 | 18 668 | 30 647 | 49 315 |
 |  | Passagers | 575 | 5 242 | 9 562 | 14 804 |
 |  | Ensemble | 3 655 | 28 376 | 46 751 | 75 127 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 31
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2016 France métropolitaine
-
 <!-- tableau id=p031-t005 feuille="Page 31" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1815,18 +1765,16 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteurs | 2 374 | 17 889 | 29 893 | 47 782 |
 |  | Passagers | 544 | 5 009 | 9 237 | 14 246 |
 |  | Ensemble | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 32
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-GENDARMERIE
-
-2016 France métropolitaine
-
 <!-- tableau id=p032-t005 feuille="Page 32" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : GENDARMERIE, 2016 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1846,18 +1794,16 @@ GENDARMERIE
 | Piétons | 236 | 1 045 | 280 | 1 325 |
 | Usagers de véhicules | 2 275 | 13 336 | 6 829 | 20 165 |
 | Ensemble | 2 511 | 14 381 | 7 109 | 21 490 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 33
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-SP - Sécurité Publique
-
-2016 France métropolitaine
-
 <!-- tableau id=p033-t005 feuille="Page 33" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SP - Sécurité Publique, 2016 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1877,18 +1823,16 @@ SP - Sécurité Publique
 | Piétons | 242 | 2 400 | 3 090 | 5 490 |
 | Usagers de véhicules | 520 | 6 624 | 16 819 | 23 443 |
 | Ensemble | 762 | 9 024 | 19 909 | 28 933 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 34
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-CRS - Compagnies Républicaines de Sécurité
-
-2016 France métropolitaine
-
 <!-- tableau id=p034-t005 feuille="Page 34" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : CRS - Compagnies Républicaines de Sécurité, 2016 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1908,18 +1852,16 @@ CRS - Compagnies Républicaines de Sécurité
 | Piétons | 19 | 12 | 8 | 20 |
 | Usagers de véhicules | 77 | 988 | 5 767 | 6 755 |
 | Ensemble | 96 | 1 000 | 5 775 | 6 775 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 35
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-PAF - Police Aux Frontières
-
-2016 France métropolitaine
-
 <!-- tableau id=p035-t005 feuille="Page 35" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PAF - Police Aux Frontières, 2016 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1939,18 +1881,16 @@ PAF - Police Aux Frontières
 | Piétons | 0 | 0 | 9 | 9 |
 | Usagers de véhicules | 2 | 12 | 40 | 52 |
 | Ensemble | 2 | 12 | 49 | 61 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 36
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-PP - Préfecture de Police
-
-2016 France métropolitaine
-
 <!-- tableau id=p036-t005 feuille="Page 36" plage=A5:G36 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PP - Préfecture de Police, 2016 France métropolitaine
 
 |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- |
@@ -1970,18 +1910,16 @@ PP - Préfecture de Police
 | Piétons | 62 | 832 | 2 941 | 3 773 |
 | Usagers de véhicules | 44 | 1 938 | 9 675 | 11 613 |
 | Ensemble | 106 | 2 770 | 12 616 | 15 386 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 37
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AGGLOMERATIONS hors Autoroutes
-
-2016 France métropolitaine
-
 <!-- tableau id=p037-t005 feuille="Page 37" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AGGLOMERATIONS hors Autoroutes, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2026,18 +1964,16 @@ AGGLOMERATIONS hors Autoroutes
 |  | Conducteurs | 547 | 8 075 | 19 523 | 27 598 |
 |  | Passagers | 87 | 1 656 | 5 058 | 6 714 |
 |  | Ensemble | 1 019 | 13 608 | 30 667 | 44 275 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 38
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HORS AGGLOMERATIONS hors Autoroutes
-
-2016 France métropolitaine
-
 <!-- tableau id=p038-t005 feuille="Page 38" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HORS AGGLOMERATIONS hors Autoroutes, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2082,18 +2018,16 @@ HORS AGGLOMERATIONS hors Autoroutes
 |  | Conducteurs | 1 665 | 8 485 | 5 986 | 14 471 |
 |  | Passagers | 397 | 2 694 | 2 544 | 5 238 |
 |  | Ensemble | 2 188 | 11 560 | 8 757 | 20 317 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 39
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTOROUTES
-
-2016 France métropolitaine
-
 <!-- tableau id=p039-t005 feuille="Page 39" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTOROUTES, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2138,18 +2072,16 @@ AUTOROUTES
 |  | Conducteurs | 162 | 1 329 | 4 384 | 5 713 |
 |  | Passagers | 60 | 659 | 1 635 | 2 294 |
 |  | Ensemble | 270 | 2 019 | 6 034 | 8 053 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 40
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES NATIONALES
-
-2016 France métropolitaine
-
 <!-- tableau id=p040-t005 feuille="Page 40" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES NATIONALES, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2194,18 +2126,16 @@ ROUTES NATIONALES
 |  | Conducteurs | 187 | 1 012 | 1 912 | 2 924 |
 |  | Passagers | 68 | 397 | 667 | 1 064 |
 |  | Ensemble | 302 | 1 512 | 2 679 | 4 191 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 41
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES DEPARTEMENTALES
-
-2016 France métropolitaine
-
 <!-- tableau id=p041-t005 feuille="Page 41" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES DEPARTEMENTALES, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2250,18 +2180,16 @@ ROUTES DEPARTEMENTALES
 |  | Conducteurs | 1 656 | 9 899 | 8 122 | 18 021 |
 |  | Passagers | 359 | 2 783 | 3 003 | 5 786 |
 |  | Ensemble | 2 242 | 13 921 | 12 151 | 26 072 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 42
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-VOIES COMMUNALES
-
-2016 France métropolitaine
-
 <!-- tableau id=p042-t005 feuille="Page 42" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VOIES COMMUNALES, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2306,18 +2234,16 @@ VOIES COMMUNALES
 |  | Conducteurs | 347 | 5 419 | 15 074 | 20 493 |
 |  | Passagers | 56 | 1 126 | 3 822 | 4 948 |
 |  | Ensemble | 612 | 9 203 | 23 840 | 33 043 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 43
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTRES VOIES
-
-2016 France métropolitaine
-
 <!-- tableau id=p043-t005 feuille="Page 43" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTRES VOIES, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2362,18 +2288,16 @@ AUTRES VOIES
 |  | Conducteurs | 22 | 230 | 401 | 631 |
 |  | Passagers | 1 | 44 | 110 | 154 |
 |  | Ensemble | 51 | 532 | 754 | 1 286 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 44
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-JOUR
-
-2016 France métropolitaine
-
 <!-- tableau id=p044-t005 feuille="Page 44" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : JOUR, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2418,18 +2342,16 @@ JOUR
 |  | Conducteurs | 1 473 | 12 038 | 20 791 | 32 829 |
 |  | Passagers | 295 | 3 011 | 5 745 | 8 756 |
 |  | Ensemble | 2 083 | 18 124 | 31 245 | 49 369 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 45
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-NUIT
-
-2016 France métropolitaine
-
 <!-- tableau id=p045-t005 feuille="Page 45" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : NUIT, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2474,18 +2396,16 @@ NUIT
 |  | Conducteurs | 901 | 5 851 | 9 102 | 14 953 |
 |  | Passagers | 249 | 1 998 | 3 492 | 5 490 |
 |  | Ensemble | 1 394 | 9 063 | 14 213 | 23 276 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 46
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HOMMES
-
-2016 France métropolitaine
-
 <!-- tableau id=p046-t005 feuille="Page 46" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HOMMES, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2530,18 +2450,16 @@ HOMMES
 |  | Conducteurs | 1 998 | 14 070 | 21 571 | 35 641 |
 |  | Passagers | 286 | 2 450 | 4 332 | 6 782 |
 |  | Ensemble | 2 639 | 18 838 | 29 169 | 48 007 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 47
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-FEMMES
-
-2016 France métropolitaine
-
 <!-- tableau id=p047-t005 feuille="Page 47" plage=A5:H61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FEMMES, 2016 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2586,18 +2504,16 @@ FEMMES
 |  | Conducteurs | 376 | 3 819 | 8 322 | 12 141 |
 |  | Passagers | 258 | 2 559 | 4 905 | 7 464 |
 |  | Ensemble | 838 | 8 349 | 16 289 | 24 638 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 48
 
 VICTIMES SELON L'AGE
 
-TOUS USAGERS
-
-2016 France métropolitaine
-
 <!-- tableau id=p048-t006 feuille="Page 48" plage=A6:G19 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : TOUS USAGERS, 2016 France métropolitaine
 
 |  | Tous usagers › Tués | Tous usagers | Tous usagers › Blessés › hospi-talisés | Tous usagers › Blessés › légers | Tous usagers › Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2610,18 +2526,16 @@ TOUS USAGERS
 | 75 ans et + | 566 |  | 1 965 | 1 531 | 3 496 |
 | Age indét. | 0 |  | 3 | 20 | 23 |
 | Total | 3 477 |  | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 49
 
 VICTIMES SELON L'AGE
 
-TOUS Usagers, Dont PIETONS
-
-2016 France métropolitaine
-
 <!-- tableau id=p049-t005 feuille="Page 49" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : TOUS Usagers, Dont PIETONS, 2016 France métropolitaine
 
 |  | Tous usagers › Tués | Tous usagers | Tous usagers › Blessés › hospi-talisés | Tous usagers › Blessés › légers | Tous usagers › Blessés › tous | Dont piétons › Tués | Dont piétons | Dont piétons › Blessés › hospi-talisés | Dont piétons › Blessés › légers | Dont piétons › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2679,18 +2593,16 @@ TOUS Usagers, Dont PIETONS
 | › 27 ans | 56 |  | 556 | 1 115 | 1 671 | 3 |  | 38 | 67 | 105 |
 | › 28 ans | 63 |  | 553 | 1 063 | 1 616 | 6 |  | 30 | 79 | 109 |
 | › 29 ans | 42 |  | 455 | 1 041 | 1 496 | 3 |  | 39 | 78 | 117 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 50
 
 VICTIMES SELON L'AGE
 
-Usagers de BICYCLETTES
-
-2016 France métropolitaine
-
 <!-- tableau id=p050-t005 feuille="Page 50" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de BICYCLETTES, 2016 France métropolitaine
 
 |  | Cyclistes › Tués | Cyclistes | Cyclistes › Blessés › hospi-talisés | Cyclistes › Blessés › légers | Cyclistes › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2748,18 +2660,16 @@ Usagers de BICYCLETTES
 | › 27 ans | 1 |  | 20 | 65 | 85 | 1 |  | 19 | 65 | 84 |
 | › 28 ans | 1 |  | 18 | 56 | 74 | 1 |  | 18 | 56 | 74 |
 | › 29 ans |  |  | 10 | 61 | 71 |  |  | 10 | 61 | 71 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 51
 
 VICTIMES SELON L'AGE
 
-Usagers de deux roues motorisés (2RM)
-
-2016 France métropolitaine
-
 <!-- tableau id=p051-t005 feuille="Page 51" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de deux roues motorisés (2RM), 2016 France métropolitaine
 
 |  | 2 RM › Tués | 2 RM | 2 RM › Blessés › hospi-talisés | 2 RM › Blessés › légers | 2 RM › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2817,18 +2727,16 @@ Usagers de deux roues motorisés (2RM)
 | › 27 ans | 17 |  | 191 | 370 | 561 | 17 |  | 172 | 334 | 506 |
 | › 28 ans | 24 |  | 204 | 312 | 516 | 23 |  | 187 | 280 | 467 |
 | › 29 ans | 17 |  | 157 | 291 | 448 | 17 |  | 145 | 270 | 415 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 52
 
 VICTIMES SELON L'AGE
 
-Usagers de 2RM : CYCLOS
-
-2016 France métropolitaine
-
 <!-- tableau id=p052-t005 feuille="Page 52" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de 2RM : CYCLOS, 2016 France métropolitaine
 
 |  | Cyclomotoristes › Tués | Cyclomotoristes | Cyclomotoristes › Blessés › hospi-talisés | Cyclomotoristes › Blessés › légers | Cyclomotoristes › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2886,18 +2794,16 @@ Usagers de 2RM : CYCLOS
 | › 27 ans | 1 |  | 37 | 97 | 134 | 1 |  | 34 | 89 | 123 |
 | › 28 ans | 1 |  | 50 | 87 | 137 | 1 |  | 47 | 82 | 129 |
 | › 29 ans |  |  | 36 | 81 | 117 |  |  | 33 | 76 | 109 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 53
 
 VICTIMES SELON L'AGE
 
-Usagers de 2RM : MOTOS
-
-2016 France métropolitaine
-
 <!-- tableau id=p053-t005 feuille="Page 53" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de 2RM : MOTOS, 2016 France métropolitaine
 
 |  | Motocyclistes › Tués | Motocyclistes | Motocyclistes › Blessés › hospi-talisés | Motocyclistes › Blessés › légers | Motocyclistes › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2955,18 +2861,16 @@ Usagers de 2RM : MOTOS
 | › 27 ans | 16 |  | 154 | 273 | 427 | 16 |  | 138 | 245 | 383 |
 | › 28 ans | 23 |  | 154 | 225 | 379 | 22 |  | 140 | 198 | 338 |
 | › 29 ans | 17 |  | 121 | 210 | 331 | 17 |  | 112 | 194 | 306 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 54
 
 VICTIMES SELON L'AGE
 
-Usagers de véhicules de tourisme (VT)
-
-2016 France métropolitaine
-
 <!-- tableau id=p054-t005 feuille="Page 54" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de véhicules de tourisme (VT), 2016 France métropolitaine
 
 |  | Tous usagers de VT › Tués | Tous usagers de VT | Tous usagers de VT › Blessés › hospi-talisés | Tous usagers de VT › Blessés › légers | Tous usagers de VT › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3024,18 +2928,16 @@ Usagers de véhicules de tourisme (VT)
 | › 27 ans | 28 |  | 278 | 559 | 837 | 23 |  | 204 | 423 | 627 |
 | › 28 ans | 28 |  | 264 | 550 | 814 | 20 |  | 206 | 430 | 636 |
 | › 29 ans | 19 |  | 216 | 548 | 764 | 17 |  | 176 | 444 | 620 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 55
 
 VICTIMES SELON L'AGE
 
-Usagers de véhicules utilitaires (VUL)
-
-2016 France métropolitaine
-
 <!-- tableau id=p055-t005 feuille="Page 55" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de véhicules utilitaires (VUL), 2016 France métropolitaine
 
 |  | Tous usagers de VUL › Tués | Tous usagers de VUL | Tous usagers de VUL › Blessés › hospi-talisés | Tous usagers de VUL › Blessés › légers | Tous usagers de VUL › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3093,18 +2995,16 @@ Usagers de véhicules utilitaires (VUL)
 | › 27 ans | 7 |  | 15 | 35 | 50 | 6 |  | 11 | 29 | 40 |
 | › 28 ans | 2 |  | 26 | 43 | 69 | 2 |  | 22 | 31 | 53 |
 | › 29 ans | 2 |  | 20 | 39 | 59 | 2 |  | 11 | 34 | 45 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 56
 
 VICTIMES SELON L'AGE
 
-Usagers de poids lourds (PL)
-
-2016 France métropolitaine
-
 <!-- tableau id=p056-t005 feuille="Page 56" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de poids lourds (PL), 2016 France métropolitaine
 
 |  | Tous usagers de PL › Tués | Tous usagers de PL | Tous usagers de PL › Blessés › hospi-talisés | Tous usagers de PL › Blessés › légers | Tous usagers de PL › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3162,18 +3062,16 @@ Usagers de poids lourds (PL)
 | › 27 ans |  |  | 4 | 6 | 10 |  |  | 2 | 6 | 8 |
 | › 28 ans | 1 |  | 5 | 10 | 15 | 1 |  | 3 | 9 | 12 |
 | › 29 ans | 1 |  | 3 | 10 | 13 | 1 |  | 2 | 10 | 12 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 57
 
 VICTIMES SELON L'AGE
 
-Usagers de transports en commun (TC)
-
-2016 France métropolitaine
-
 <!-- tableau id=p057-t005 feuille="Page 57" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers de transports en commun (TC), 2016 France métropolitaine
 
 |  | Tous usagers de TC › Tués | Tous usagers de TC | Tous usagers de TC › Blessés › hospi-talisés | Tous usagers de TC › Blessés › légers | Tous usagers de TC › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3231,18 +3129,16 @@ Usagers de transports en commun (TC)
 | › 27 ans |  |  | 1 | 9 | 10 |  |  | 1 | 5 | 6 |
 | › 28 ans |  |  | 2 | 5 | 7 |  |  | 2 | 2 | 4 |
 | › 29 ans |  |  |  | 6 | 6 |  |  |  | 3 | 3 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 58
 
 VICTIMES SELON L'AGE
 
-Usagers d'autres véhicules
-
-2016 France métropolitaine
-
 <!-- tableau id=p058-t005 feuille="Page 58" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Usagers d'autres véhicules, 2016 France métropolitaine
 
 |  | Autres usagers › Tués | Autres usagers | Autres usagers › Blessés › hospi-talisés | Autres usagers › Blessés › légers | Autres usagers › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3300,18 +3196,16 @@ Usagers d'autres véhicules
 | › 27 ans |  |  | 9 | 4 | 13 |  |  | 8 | 2 | 10 |
 | › 28 ans | 1 |  | 4 | 8 | 12 | 1 |  | 3 | 4 | 7 |
 | › 29 ans |  |  | 10 | 8 | 18 |  |  | 9 | 5 | 14 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 59
 
 VICTIMES SELON L'AGE
 
-HOMMES
-
-2016 France métropolitaine
-
 <!-- tableau id=p059-t005 feuille="Page 59" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HOMMES, 2016 France métropolitaine
 
 |  | Hommes › Tués | Hommes | Hommes › Blessés › hospi-talisés | Hommes › Blessés › légers | Hommes › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3369,18 +3263,16 @@ HOMMES
 | › 27 ans | 51 |  | 422 | 733 | 1 155 | 44 |  | 334 | 618 | 952 |
 | › 28 ans | 52 |  | 414 | 676 | 1 090 | 43 |  | 354 | 570 | 924 |
 | › 29 ans | 38 |  | 344 | 677 | 1 021 | 33 |  | 284 | 577 | 861 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 60
 
 VICTIMES SELON L'AGE
 
-FEMMES
-
-2016 France métropolitaine
-
 <!-- tableau id=p060-t005 feuille="Page 60" plage=A5:M64 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FEMMES, 2016 France métropolitaine
 
 |  | Femmes › Tués | Femmes | Femmes › Blessés › hospi-talisés | Femmes › Blessés › légers | Femmes › Blessés › tous | Dont conductrices › Tués | Dont conductrices | Dont conductrices › Blessés › hospi-talisés | Dont conductrices › Blessés › légers | Dont conductrices › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3438,20 +3330,20 @@ FEMMES
 | › 27 ans | 5 |  | 134 | 382 | 516 | 3 |  | 83 | 246 | 329 |
 | › 28 ans | 11 |  | 139 | 387 | 526 | 5 |  | 87 | 242 | 329 |
 | › 29 ans | 4 |  | 111 | 364 | 475 | 4 |  | 69 | 250 | 319 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 61
 
-ACCIDENTS SELON LE MOIS
-
-2016 France métropolitaine
-
 <!-- tableau id=p061-t005 feuille="Page 61" plage=C5:K6 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE MOIS, 2016 France métropolitaine
 
 | Accidents | Accidents | Accidents | Tués | Blessés | Blessés | Blessés |
 | --- | --- | --- | --- | --- | --- | --- |
 | corporels | dont mortels | dont graves |  | hospi-talisés | légers | tous |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 <!-- tableau id=p061-t009 feuille="Page 61" plage=A9:K22 -->
@@ -3474,12 +3366,8 @@ ACCIDENTS SELON LE MOIS
 
 # Page 62
 
-ACCIDENTS SELON LE MOIS
-
-2016 France métropolitaine
-
 <!-- tableau id=p062-t005 feuille="Page 62" plage=A5:K56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE MOIS, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3525,16 +3413,14 @@ ACCIDENTS SELON LE MOIS
 | › Novembre | 1 288 | 144 | 837 | 149 | 902 | 902 | 1 804 |
 | › Décembre | 1 332 | 173 | 916 | 199 | 1 015 | 849 | 1 864 |
 | Total | 14 601 | 2 002 | 10 550 | 2 188 | 11 560 | 8 757 | 20 317 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 63
 
-ACCIDENTS SELON LE TYPE DE JOUR
-
-2016 France métropolitaine
-
 <!-- tableau id=p063-t005 feuille="Page 63" plage=A5:K61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TYPE DE JOUR, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3582,16 +3468,14 @@ ACCIDENTS SELON LE TYPE DE JOUR
 | › Veille de fête | 1 681 | 112 | 800 | 119 | 840 | 1 307 | 2 147 |
 | › Fête | 1 516 | 103 | 780 | 111 | 915 | 1 247 | 2 162 |
 | Total | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 64
 
-ACCIDENTS SELON L'HEURE
-
-2016 France métropolitaine
-
 <!-- tableau id=p064-t005 feuille="Page 64" plage=A5:K63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON L'HEURE, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3647,16 +3531,14 @@ ACCIDENTS SELON L'HEURE
 | › 22 - 23 h | 143 | 9 | 62 | 12 | 81 | 153 | 234 |
 | › 23 - 24 h | 139 | 12 | 48 | 14 | 51 | 174 | 225 |
 | TOTAL | 5 745 | 242 | 1 751 | 270 | 2 019 | 6 034 | 8 053 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 65
 
-ACCIDENTS SELON L'HEURE
-
-2016 France métropolitaine
-
 <!-- tableau id=p065-t005 feuille="Page 65" plage=A5:K63 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON L'HEURE, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3712,16 +3594,14 @@ ACCIDENTS SELON L'HEURE
 | › 22 - 23 h | 361 | 85 | 285 | 102 | 301 | 181 | 482 |
 | › 23 - 24 h | 302 | 64 | 238 | 85 | 247 | 150 | 397 |
 | TOTAL | 14 601 | 2 002 | 10 550 | 2 188 | 11 560 | 8 757 | 20 317 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 66
 
-ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
-
-2016 France métropolitaine
-
 <!-- tableau id=p066-t005 feuille="Page 66" plage=A5:K32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA ROUTE, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3747,16 +3627,14 @@ ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 | › Voies communales | 27 959 | 596 | 8 861 | 612 | 9 203 | 23 840 | 33 043 |
 | › Autres voies | 1 142 | 50 | 546 | 51 | 532 | 754 | 1 286 |
 | › Ensemble des réseaux | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 67
 
-ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE
-
-2016 France métropolitaine
-
 <!-- tableau id=p067-t005 feuille="Page 67" plage=A5:K61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3796,16 +3674,14 @@ ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE
 | › à 4 voies et + | 3 329 | 59 | 742 | 62 | 798 | 3 289 | 4 087 |
 | › Indéterminés | 9 246 | 596 | 4 861 | 641 | 5 151 | 6 173 | 11 324 |
 | › Ensemble des réseaux | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 68
 
-ACCIDENTS SELON LE TRACE EN PLAN
-
-2016 France métropolitaine
-
 <!-- tableau id=p068-t005 feuille="Page 68" plage=A5:K45 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TRACE EN PLAN, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3837,16 +3713,14 @@ ACCIDENTS SELON LE TRACE EN PLAN
 | › "en s" | 646 | 62 | 434 | 65 | 478 | 409 | 887 |
 | › indeterminé | 5 129 | 163 | 2 193 | 172 | 2 351 | 3 888 | 6 239 |
 | › Ensemble des réseaux | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 69
 
-SELON LES CONDITIONS ATMOSPHERIQUES
-
-2016 France métropolitaine
-
 <!-- tableau id=p069-t005 feuille="Page 69" plage=A5:K61 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LES CONDITIONS ATMOSPHERIQUES, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3894,16 +3768,14 @@ SELON LES CONDITIONS ATMOSPHERIQUES
 | › Temps couvert | 1 619 | 136 | 801 | 159 | 858 | 1 244 | 2 102 |
 | › Autre | 297 | 27 | 177 | 28 | 178 | 187 | 365 |
 | › Ensemble des réseaux | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 70
 
-SELON L'ETAT DE LA SURFACE DE LA CHAUSSEE
-
-2016 France métropolitaine
-
 <!-- tableau id=p070-t005 feuille="Page 70" plage=A5:K65 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON L'ETAT DE LA SURFACE DE LA CHAUSSEE, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3955,16 +3827,14 @@ SELON L'ETAT DE LA SURFACE DE LA CHAUSSEE
 | › Autre | 261 | 30 | 173 | 30 | 174 | 128 | 302 |
 | › Indéterminé | 3 179 | 126 | 1 359 | 132 | 1 452 | 2 480 | 3 932 |
 | › Ensemble des réseaux | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 71
 
-ACCIDENTS SELON LE TYPE DE COLLISION
-
-2016 France métropolitaine
-
 <!-- tableau id=p071-t005 feuille="Page 71" plage=A5:K69 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TYPE DE COLLISION, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4016,18 +3886,16 @@ ACCIDENTS SELON LE TYPE DE COLLISION
 | › Collisions multiples | 1 982 | 200 | 995 | 234 | 1 303 | 2 367 | 3 670 |
 | › Autres accidents | 2 203 | 52 | 648 | 63 | 684 | 1 973 | 2 657 |
 | › Ensemble des réseaux | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 72
 
 ACCIDENTS SELON LE NOMBRE
 
-DE VEHICULES IMPLIQUES
-
-2016 France métropolitaine
-
 <!-- tableau id=p072-t005 feuille="Page 72" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DE VEHICULES IMPLIQUES, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4055,18 +3923,16 @@ DE VEHICULES IMPLIQUES
 | › Trois | 3 447 | 179 | 1 214 | 201 | 1 568 | 4 173 | 5 741 |
 | › Quatre et plus | 960 | 64 | 323 | 81 | 453 | 1 575 | 2 028 |
 | › Ensemble des réseaux | 57 522 | 3 228 | 25 437 | 3 477 | 27 187 | 45 458 | 72 645 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 73
 
 ACCIDENTS AVEC PIETONS
 
-SELON LE NOMBRE DE VEHICULES IMPLIQUES
-
-2016 France métropolitaine
-
 <!-- tableau id=p073-t005 feuille="Page 73" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LE NOMBRE DE VEHICULES IMPLIQUES, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4094,18 +3960,16 @@ SELON LE NOMBRE DE VEHICULES IMPLIQUES
 | › Trois | 27 | 5 | 17 | 7 | 20 | 28 | 48 |
 | › Quatre et plus | 12 | 3 | 8 | 3 | 14 | 20 | 34 |
 | › Ensemble des réseaux | 10 696 | 559 | 4 756 | 566 | 4 478 | 6 966 | 11 444 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 74
 
 ACCIDENTS SANS PIETON
 
-SELON LE NOMBRE DE VEHICULES IMPLIQUES
-
-2016 France métropolitaine
-
 <!-- tableau id=p074-t005 feuille="Page 74" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LE NOMBRE DE VEHICULES IMPLIQUES, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4133,18 +3997,16 @@ SELON LE NOMBRE DE VEHICULES IMPLIQUES
 | › Trois | 3 420 | 174 | 1 197 | 194 | 1 548 | 4 145 | 5 693 |
 | › Quatre et plus | 948 | 61 | 315 | 78 | 439 | 1 555 | 1 994 |
 | › Ensemble des réseaux | 46 826 | 2 669 | 20 681 | 2 911 | 22 709 | 38 492 | 61 201 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 75
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-SELON LA CATEGORIE DU VEHICULE
-
-2016 France métropolitaine
-
 <!-- tableau id=p075-t005 feuille="Page 75" plage=A5:K57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LA CATEGORIE DU VEHICULE, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4188,18 +4050,16 @@ SELON LA CATEGORIE DU VEHICULE
 | › Transport en commun | 32 | 3 | 10 | 4 | 28 | 68 | 96 |
 | › Autre véhicule | 200 | 32 | 159 | 33 | 144 | 58 | 202 |
 | › Ensemble des réseaux | 11 718 | 1 166 | 6 849 | 1 228 | 6 792 | 6 603 | 13 395 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 76
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE                  AUTOROUTES
-
-2016 France métropolitaine
-
 <!-- tableau id=p076-t005 feuille="Page 76" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE                  AUTOROUTES, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4238,18 +4098,16 @@ FIXE HEURTE                  AUTOROUTES
 | › Autre obstacle sur trottoir | 6 | 0 | 1 | 5 | 6 |
 | Total obstacles fixes | 1 175 | 79 | 558 | 966 | 1 524 |
 | Sortie de chaus. sans obst. | 109 | 0 | 29 | 96 | 125 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 77
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE            AGGLOMERATIONS Hors Autoroutes
-
-2016 France métropolitaine
-
 <!-- tableau id=p077-t005 feuille="Page 77" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE            AGGLOMERATIONS Hors Autoroutes, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4288,18 +4146,16 @@ FIXE HEURTE            AGGLOMERATIONS Hors Autoroutes
 | › Autre obstacle sur trottoir | 165 | 13 | 84 | 107 | 191 |
 | Total obstacles fixes | 3 063 | 253 | 1 514 | 2 108 | 3 622 |
 | Sortie de chaus. sans obst. | 160 | 4 | 55 | 114 | 169 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 78
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE         HORS AGGLO Hors Autoroutes
-
-2016 France métropolitaine
-
 <!-- tableau id=p078-t005 feuille="Page 78" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE         HORS AGGLO Hors Autoroutes, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4338,18 +4194,16 @@ FIXE HEURTE         HORS AGGLO Hors Autoroutes
 | › Autre obstacle sur trottoir | 62 | 11 | 49 | 22 | 71 |
 | Total obstacles fixes | 3 645 | 698 | 2 772 | 1 289 | 4 061 |
 | Sortie de chaus. sans obst. | 304 | 27 | 205 | 128 | 333 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 79
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT              AUTOROUTES
-
-2016 France métropolitaine
-
 <!-- tableau id=p079-t005 feuille="Page 79" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT              AUTOROUTES, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4378,18 +4232,16 @@ PRINCIPALE AVANT L'ACCIDENT              AUTOROUTES
 | › Ouverture de porte | 1 | 0 | 0 | 0 | 0 |
 | › Arrêté (hors stationnement) | 381 | 5 | 35 | 186 | 221 |
 | › En stationnement (avec occupants) | 36 | 2 | 10 | 19 | 29 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 80
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT  AGGLO Hors Autoroutes
-
-2016 France métropolitaine
-
 <!-- tableau id=p080-t005 feuille="Page 80" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT  AGGLO Hors Autoroutes, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4418,18 +4270,16 @@ PRINCIPALE AVANT L'ACCIDENT  AGGLO Hors Autoroutes
 | › Ouverture de porte | 299 | 0 | 5 | 15 | 20 |
 | › Arrêté (hors stationnement) | 1 875 | 7 | 118 | 993 | 1 111 |
 | › En stationnement (avec occupants) | 207 | 0 | 19 | 62 | 81 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 81
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT HORS AGGLO Hors Autoroutes
-
-2016 France métropolitaine
-
 <!-- tableau id=p081-t005 feuille="Page 81" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT HORS AGGLO Hors Autoroutes, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4458,18 +4308,16 @@ PRINCIPALE AVANT L'ACCIDENT HORS AGGLO Hors Autoroutes
 | › Ouverture de porte | 5 | 0 | 1 | 0 | 1 |
 | › Arrêté (hors stationnement) | 359 | 5 | 48 | 135 | 183 |
 | › En stationnement (avec occupants) | 46 | 3 | 2 | 20 | 22 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 82
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT               BICYCLETTES
-
-2016 France métropolitaine
-
 <!-- tableau id=p082-t005 feuille="Page 82" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT               BICYCLETTES, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4498,18 +4346,16 @@ PRINCIPALE AVANT L'ACCIDENT               BICYCLETTES
 | › Ouverture de porte | 0 | 0 | 0 | 0 | 0 |
 | › Arrêté (hors stationnement) | 25 | 0 | 3 | 21 | 24 |
 | › En stationnement (avec occupants) | 3 | 0 | 2 | 0 | 2 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 83
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT               MOTOS
-
-2016 France métropolitaine
-
 <!-- tableau id=p083-t005 feuille="Page 83" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT               MOTOS, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4538,18 +4384,16 @@ PRINCIPALE AVANT L'ACCIDENT               MOTOS
 | › Ouverture de porte | 2 | 0 | 0 | 2 | 2 |
 | › Arrêté (hors stationnement) | 192 | 1 | 27 | 147 | 174 |
 | › En stationnement (avec occupants) | 2 | 0 | 1 | 2 | 3 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 84
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT                       VT
-
-2016 France métropolitaine
-
 <!-- tableau id=p084-t005 feuille="Page 84" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT                       VT, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4578,18 +4422,16 @@ PRINCIPALE AVANT L'ACCIDENT                       VT
 | › Ouverture de porte | 243 | 0 | 3 | 8 | 11 |
 | › Arrêté (hors stationnement) | 1 997 | 14 | 148 | 1 016 | 1 164 |
 | › En stationnement (avec occupants) | 193 | 5 | 16 | 81 | 97 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 85
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT  POIDS LOURDS
-
-2016 France métropolitaine
-
 <!-- tableau id=p085-t005 feuille="Page 85" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT  POIDS LOURDS, 2016 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4618,18 +4460,16 @@ PRINCIPALE AVANT L'ACCIDENT  POIDS LOURDS
 | › Ouverture de porte | 6 | 0 | 1 | 1 | 2 |
 | › Arrêté (hors stationnement) | 80 | 2 | 5 | 6 | 11 |
 | › En stationnement (avec occupants) | 34 | 0 | 1 | 0 | 1 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 86
 
 PIETONS SELON LEUR MANŒUVRE
 
-AVANT L'ACCIDENT
-
-2016 France métropolitaine
-
 <!-- tableau id=p086-t005 feuille="Page 86" plage=A5:I15 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AVANT L'ACCIDENT, 2016 France métropolitaine
 
 |  | Piétons | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -4641,18 +4481,16 @@ AVANT L'ACCIDENT
 | › Jouant - courant | 651 | 10 | 232 | 402 | 634 |
 | › Avec animal | 27 | 2 | 20 | 5 | 25 |
 | › Autre | 788 | 61 | 282 | 421 | 703 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 87
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2016 France métropolitaine
-
 <!-- tableau id=p087-t005 feuille="Page 87" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4696,6 +4534,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 922 | 59 | 352 | 66 | 374 | 972 | 1 346 |
 | › Tracteur agricole | 182 | 31 | 162 | 31 | 155 | 47 | 202 |
 | › Autre véhicule | 1 020 | 95 | 578 | 98 | 571 | 680 | 1 251 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES
@@ -4708,12 +4548,8 @@ Les nombres de victimes indiqués pour chaque accident concernent l'ensemble des
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2016 France métropolitaine
-
 <!-- tableau id=p088-t005 feuille="Page 88" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2016 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4757,6 +4593,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 630 | 24 | 197 | 29 | 197 | 650 | 847 |
 | › Tracteur agricole | 36 | 7 | 35 | 7 | 33 | 6 | 39 |
 | › Autre véhicule | 576 | 32 | 267 | 32 | 274 | 434 | 708 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES
@@ -4769,12 +4607,8 @@ Un accident impliquant plusieurs routes de catégories différentes n'apparaît 
 
 # Page 89
 
-REPARTITION DES VEHICULES IMPLIQUES
-
-2016 France métropolitaine
-
 <!-- tableau id=p089-t005 feuille="Page 89" plage=A5:N41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : REPARTITION DES VEHICULES IMPLIQUES, 2016 France métropolitaine
 
 |  |  | Agglo Hors autoroutes › Nombre | Agglo Hors autoroutes › % | Hors Agglo hors autoroutes › Nombre | Hors Agglo hors autoroutes › % | Autoroutes * › Nombre | Autoroutes * › % | Tous réseaux › Nombre | Tous réseaux › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4812,6 +4646,8 @@ REPARTITION DES VEHICULES IMPLIQUES
 | › | Tramways | 139 | 0,22 | 10 | 0,04 | 1 | 0,01 | 150 | 0,15 |
 | › | Autres ou indéterminés | 126 | 0,20 | 45 | 0,18 | 19 | 0,16 | 190 | 0,19 |
 | › | Tous véhicules | 62 073 | 100.00 | 24 907 | 100.00 | 11 715 | 100.00 | 98 695 | 100.00 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 * Véhicules dans les accidents impliquant au moins une autoroute.

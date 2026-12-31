@@ -40,3 +40,9 @@ valeurs:
     nom: "Agglomérations de 5000 habitants ou moins"
   agglomerations-de-plus-de-5000-habitants:
     nom: "Agglomérations de plus de 5000 habitants"
+  milieu-urbain:
+    nom: "Milieu urbain"
+    # dans une agglomération au sens du code de la route, autoroutes comprises
+  rase-campagne:
+    nom: "Rase campagne"
+    # hors agglomération, autoroutes comprises

@@ -148,12 +148,8 @@ Les données agrégées réunies dans le présent document sont extraites du Fic
 
 # Page 4
 
-RESULTATS GENERAUX
-
-2010 France métropolitaine
-
 <!-- tableau id=p004-t005 feuille="Page 4" plage=A5:K47 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -187,16 +183,14 @@ RESULTATS GENERAUX
 | › Milieu urbain | 46 859 | 1 089 | 15 386 | 1 133 | 15 797 | 40 418 | 56 215 |
 | › Rase campagne | 20 429 | 2 617 | 13 372 | 2 859 | 14 596 | 13 650 | 28 246 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 5
 
-RESULTATS GENERAUX
-
-2010 France métropolitaine
-
 <!-- tableau id=p005-t005 feuille="Page 5" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RESULTATS GENERAUX, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -230,16 +224,14 @@ RESULTATS GENERAUX
 | › Bretelles | 1 039 | 49 | 369 | 55 | 397 | 991 | 1 388 |
 | › Autres voies | 931 | 33 | 484 | 33 | 516 | 632 | 1 148 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 6
 
-REGIONS
-
-2010 France métropolitaine
-
 <!-- tableau id=p006-t005 feuille="Page 6" plage=A5:L31 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : REGIONS, 2010 France métropolitaine
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -266,16 +258,14 @@ REGIONS
 | 21 | Provence-Alpes-Côte-d'Azur | 8 383 | 370 | 3 277 | 386 | 3 525 | 7 146 | 10 671 |
 | 22 | Rhône-Alpes | 5 567 | 359 | 2 866 | 381 | 3 152 | 4 276 | 7 428 |
 |  | Total France métropole | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 7
 
-DEPARTEMENTS (1/2)
-
-2010 France métropolitaine
-
 <!-- tableau id=p007-t005 feuille="Page 7" plage=A5:L105 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS (1/2), 2010 France métropolitaine
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,16 +366,14 @@ DEPARTEMENTS (1/2)
 | 94 | Val-de-Marne | 2 359 | 25 | 489 | 27 | 500 | 2 267 | 2 767 |
 | 95 | Val-d'Oise | 1 154 | 31 | 333 | 33 | 342 | 1 071 | 1 413 |
 |  | Total France métropole | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 8
 
-DEPARTEMENTS (2/2)
-
-2010 France métropolitaine
-
 <!-- tableau id=p008-t005 feuille="Page 8" plage=A5:L105 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DEPARTEMENTS (2/2), 2010 France métropolitaine
 
 |  |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -486,16 +474,14 @@ DEPARTEMENTS (2/2)
 | 94 | Val-de-Marne | 2 359 | 25 | 489 | 27 | 500 | 2 267 | 2 767 |
 | 95 | Val-d'Oise | 1 154 | 31 | 333 | 33 | 342 | 1 071 | 1 413 |
 |  | Total France métropole | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 9
 
-REPARTITION DES VEHICULES IMPLIQUES
-
-2010 France métropolitaine
-
 <!-- tableau id=p009-t005 feuille="Page 9" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : REPARTITION DES VEHICULES IMPLIQUES, 2010 France métropolitaine
 
 |  |  | Milieu urbain › Nombre | Milieu urbain › % | Rase campagne › Nombre | Rase campagne › % | Tous réseaux › Nombre | Tous réseaux › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -533,16 +519,14 @@ REPARTITION DES VEHICULES IMPLIQUES
 | › | Tramways | 151 | 0,19 | 1 | 0,00 | 152 | 0,13 |
 | › | Autres ou indéterminés | 270 | 0,34 | 133 | 0,37 | 403 | 0,35 |
 | › | Tous véhicules | 78 572 | 100,00 | 35 649 | 100,00 | 114 221 | 100,00 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 10
 
-VICTIMES PAR CATEGORIES D'USAGERS
-
-2010 France métropolitaine
-
 <!-- tableau id=p010-t005 feuille="Page 10" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VICTIMES PAR CATEGORIES D'USAGERS, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -585,18 +569,16 @@ VICTIMES PAR CATEGORIES D'USAGERS
 |  | Conducteurs | 2 835 | 20 035 | 35 603 | 55 638 |
 |  | Passagers | 672 | 5 774 | 10 963 | 16 737 |
 |  | Ensemble | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 11
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-MILIEU URBAIN
-
-2010 France métropolitaine
-
 <!-- tableau id=p011-t005 feuille="Page 11" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : MILIEU URBAIN, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -638,18 +620,16 @@ MILIEU URBAIN
 |  | Conducteurs | 672 | 9 578 | 26 157 | 35 735 |
 |  | Passagers | 115 | 1 957 | 6 975 | 8 932 |
 |  | Ensemble | 1 133 | 15 797 | 40 418 | 56 215 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 12
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-RASE CAMPAGNE
-
-2010 France métropolitaine
-
 <!-- tableau id=p012-t005 feuille="Page 12" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RASE CAMPAGNE, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -691,18 +671,16 @@ RASE CAMPAGNE
 |  | Conducteurs | 2 163 | 10 457 | 9 446 | 19 903 |
 |  | Passagers | 557 | 3 817 | 3 988 | 7 805 |
 |  | Ensemble | 2 859 | 14 596 | 13 650 | 28 246 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 13
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTOROUTES
-
-2010 France métropolitaine
-
 <!-- tableau id=p013-t005 feuille="Page 13" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTOROUTES, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -744,18 +722,16 @@ AUTOROUTES
 |  | Conducteurs | 140 | 1 269 | 2 858 | 4 127 |
 |  | Passagers | 76 | 689 | 1 093 | 1 782 |
 |  | Ensemble | 238 | 1 981 | 3 959 | 5 940 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 14
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES NATIONALES
-
-2010 France métropolitaine
-
 <!-- tableau id=p014-t005 feuille="Page 14" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES NATIONALES, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -797,18 +773,16 @@ ROUTES NATIONALES
 |  | Conducteurs | 219 | 1 386 | 2 172 | 3 558 |
 |  | Passagers | 87 | 505 | 910 | 1 415 |
 |  | Ensemble | 350 | 2 099 | 3 277 | 5 376 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 15
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-ROUTES DEPARTEMENTALES
-
-2010 France métropolitaine
-
 <!-- tableau id=p015-t005 feuille="Page 15" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ROUTES DEPARTEMENTALES, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -850,18 +824,16 @@ ROUTES DEPARTEMENTALES
 |  | Conducteurs | 2 036 | 10 527 | 9 232 | 19 759 |
 |  | Passagers | 413 | 3 170 | 3 387 | 6 557 |
 |  | Ensemble | 2 644 | 14 921 | 13 654 | 28 575 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 16
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-VOIES COMMUNALES
-
-2010 France métropolitaine
-
 <!-- tableau id=p016-t005 feuille="Page 16" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VOIES COMMUNALES, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -903,18 +875,16 @@ VOIES COMMUNALES
 |  | Conducteurs | 379 | 6 175 | 20 049 | 26 224 |
 |  | Passagers | 81 | 1 224 | 5 148 | 6 372 |
 |  | Ensemble | 667 | 10 237 | 31 170 | 41 407 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 17
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-AUTRES VOIES
-
-2010 France métropolitaine
-
 <!-- tableau id=p017-t005 feuille="Page 17" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : AUTRES VOIES, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -956,18 +926,16 @@ AUTRES VOIES
 |  | Conducteurs | 61 | 678 | 1 292 | 1 970 |
 |  | Passagers | 15 | 186 | 425 | 611 |
 |  | Ensemble | 93 | 1 155 | 2 008 | 3 163 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 18
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-JOUR
-
-2010 France métropolitaine
-
 <!-- tableau id=p018-t005 feuille="Page 18" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : JOUR, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1009,18 +977,16 @@ JOUR
 |  | Conducteurs | 1 630 | 13 650 | 25 064 | 38 714 |
 |  | Passagers | 348 | 3 482 | 6 771 | 10 253 |
 |  | Ensemble | 2 235 | 20 491 | 37 535 | 58 026 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 19
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-NUIT
-
-2010 France métropolitaine
-
 <!-- tableau id=p019-t005 feuille="Page 19" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : NUIT, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1062,18 +1028,16 @@ NUIT
 |  | Conducteurs | 1 205 | 6 385 | 10 539 | 16 924 |
 |  | Passagers | 324 | 2 292 | 4 192 | 6 484 |
 |  | Ensemble | 1 757 | 9 902 | 16 533 | 26 435 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 20
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HORS INTERSECTIONS
-
-2010 France métropolitaine
-
 <!-- tableau id=p020-t005 feuille="Page 20" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HORS INTERSECTIONS, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1115,18 +1079,16 @@ HORS INTERSECTIONS
 |  | Conducteurs | 2 505 | 15 239 | 23 393 | 38 632 |
 |  | Passagers | 609 | 4 688 | 7 436 | 12 124 |
 |  | Ensemble | 3 519 | 23 533 | 36 015 | 59 548 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 21
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-EN INTERSECTION
-
-2010 France métropolitaine
-
 <!-- tableau id=p021-t005 feuille="Page 21" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : EN INTERSECTION, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1168,18 +1130,16 @@ EN INTERSECTION
 |  | Conducteurs | 330 | 4 796 | 12 210 | 17 006 |
 |  | Passagers | 63 | 1 086 | 3 527 | 4 613 |
 |  | Ensemble | 473 | 6 860 | 18 053 | 24 913 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 22
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-HOMMES
-
-2010 France métropolitaine
-
 <!-- tableau id=p022-t005 feuille="Page 22" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : HOMMES, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1221,18 +1181,16 @@ HOMMES
 |  | Conducteurs | 2 400 | 15 586 | 24 325 | 39 911 |
 |  | Passagers | 366 | 2 600 | 4 424 | 7 024 |
 |  | Ensemble | 3 039 | 20 409 | 32 129 | 52 538 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 23
 
 VICTIMES PAR CATEGORIES D'USAGERS
 
-FEMMES
-
-2010 France métropolitaine
-
 <!-- tableau id=p023-t005 feuille="Page 23" plage=A5:H57 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FEMMES, 2010 France métropolitaine
 
 |  |  | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1274,16 +1232,14 @@ FEMMES
 |  | Conducteurs | 435 | 4 449 | 11 278 | 15 727 |
 |  | Passagers | 306 | 3 174 | 6 539 | 9 713 |
 |  | Ensemble | 953 | 9 984 | 21 939 | 31 923 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 24
 
-VICTIMES SELON L'AGE
-
-2010 France métropolitaine
-
 <!-- tableau id=p024-t005 feuille="Page 24" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VICTIMES SELON L'AGE, 2010 France métropolitaine
 
 |  | Tous usagers › Tués | Tous usagers | Tous usagers › Blessés › hospi-talisés | Tous usagers › Blessés › légers | Tous usagers › Blessés › tous | Dont piétons › Tués | Dont piétons | Dont piétons › Blessés › hospi-talisés | Dont piétons › Blessés › légers | Dont piétons › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,18 +1288,16 @@ VICTIMES SELON L'AGE
 | › 22 ans | 135 |  | 819 | 1 671 | 2 490 | 9 |  | 54 | 119 | 173 |
 | › 23 ans | 107 |  | 837 | 1 625 | 2 462 | 3 |  | 48 | 108 | 156 |
 | › 24 ans | 107 |  | 766 | 1 539 | 2 305 | 8 |  | 38 | 106 | 144 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 25
 
 VICTIMES SELON L'AGE
 
-VELOS
-
-2010 France métropolitaine
-
 <!-- tableau id=p025-t005 feuille="Page 25" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : VELOS, 2010 France métropolitaine
 
 |  | Cyclistes › Tués | Cyclistes | Cyclistes › Blessés › hospi-talisés | Cyclistes › Blessés › légers | Cyclistes › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1392,18 +1346,16 @@ VELOS
 | › 22 ans | 2 |  | 10 | 32 | 42 | 2 |  | 10 | 31 | 41 |
 | › 23 ans | 1 |  | 16 | 57 | 73 | 1 |  | 16 | 57 | 73 |
 | › 24 ans | 3 |  | 13 | 47 | 60 | 3 |  | 13 | 47 | 60 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 26
 
 VICTIMES SELON L'AGE
 
-CYCLOS
-
-2010 France métropolitaine
-
 <!-- tableau id=p026-t005 feuille="Page 26" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : CYCLOS, 2010 France métropolitaine
 
 |  | CYCLOMOTORISTES › Tués | CYCLOMOTORISTES | CYCLOMOTORISTES › Blessés › hospi-talisés | CYCLOMOTORISTES › Blessés › légers | CYCLOMOTORISTES › Blessés › tous | DONT CONDUCTEURS › Tués | DONT CONDUCTEURS | DONT CONDUCTEURS › Blessés › hospi-talisés | DONT CONDUCTEURS › Blessés › légers | DONT CONDUCTEURS › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1452,18 +1404,16 @@ CYCLOS
 | › 22 ans | 3 |  | 107 | 320 | 427 | 3 |  | 99 | 275 | 374 |
 | › 23 ans | 6 |  | 92 | 272 | 364 | 6 |  | 82 | 247 | 329 |
 | › 24 ans | 3 |  | 94 | 231 | 325 | 3 |  | 88 | 210 | 298 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 27
 
 VICTIMES SELON L'AGE
 
-MOTOS
-
-2010 France métropolitaine
-
 <!-- tableau id=p027-t005 feuille="Page 27" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : MOTOS, 2010 France métropolitaine
 
 |  | MOTOCYCLISTES › Tués | MOTOCYCLISTES | MOTOCYCLISTES › Blessés › hospi-talisés | MOTOCYCLISTES › Blessés › légers | MOTOCYCLISTES › Blessés › tous | DONT CONDUCTEURS › Tués | DONT CONDUCTEURS | DONT CONDUCTEURS › Blessés › hospi-talisés | DONT CONDUCTEURS › Blessés › légers | DONT CONDUCTEURS › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,18 +1462,16 @@ MOTOS
 | › 22 ans | 33 |  | 217 | 293 | 510 | 30 |  | 198 | 251 | 449 |
 | › 23 ans | 26 |  | 246 | 309 | 555 | 26 |  | 218 | 284 | 502 |
 | › 24 ans | 28 |  | 223 | 301 | 524 | 27 |  | 210 | 263 | 473 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 28
 
 VICTIMES SELON L'AGE
 
-TOUS USAGERS DE 2-ROUES
-
-2010 France métropolitaine
-
 <!-- tableau id=p028-t005 feuille="Page 28" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : TOUS USAGERS DE 2-ROUES, 2010 France métropolitaine
 
 |  | TOUS USAGERS DE 2-ROUES › Tués | TOUS USAGERS DE 2-ROUES | TOUS USAGERS DE 2-ROUES › Blessés › hospi-talisés | TOUS USAGERS DE 2-ROUES › Blessés › légers | TOUS USAGERS DE 2-ROUES › Blessés › tous | DONT CONDUCTEURS › Tués | DONT CONDUCTEURS | DONT CONDUCTEURS › Blessés › hospi-talisés | DONT CONDUCTEURS › Blessés › légers | DONT CONDUCTEURS › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1572,6 +1520,8 @@ TOUS USAGERS DE 2-ROUES
 | › 22 ans | 38 |  | 334 | 645 | 979 | 35 |  | 307 | 557 | 864 |
 | › 23 ans | 33 |  | 354 | 638 | 992 | 33 |  | 316 | 588 | 904 |
 | › 24 ans | 34 |  | 330 | 579 | 909 | 33 |  | 311 | 520 | 831 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 29
@@ -1580,10 +1530,8 @@ VICTIMES SELON L'AGE
 
 VL
 
-2010 France métropolitaine
-
 <!-- tableau id=p029-t005 feuille="Page 29" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2010 France métropolitaine
 
 |  | Tous usagers de VL › Tués | Tous usagers de VL | Tous usagers de VL › Blessés › hospi-talisés | Tous usagers de VL › Blessés › légers | Tous usagers de VL › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1632,6 +1580,8 @@ VL
 | › 22 ans | 83 |  | 373 | 846 | 1 219 | 65 |  | 244 | 599 | 843 |
 | › 23 ans | 68 |  | 399 | 803 | 1 202 | 55 |  | 281 | 563 | 844 |
 | › 24 ans | 58 |  | 343 | 761 | 1 104 | 48 |  | 235 | 546 | 781 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 30
@@ -1640,10 +1590,8 @@ VICTIMES SELON L'AGE
 
 VU
 
-2010 France métropolitaine
-
 <!-- tableau id=p030-t005 feuille="Page 30" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2010 France métropolitaine
 
 |  | Tous usagers de VU › Tués | Tous usagers de VU | Tous usagers de VU › Blessés › hospi-talisés | Tous usagers de VU › Blessés › légers | Tous usagers de VU › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1692,6 +1640,8 @@ VU
 | › 22 ans | 1 |  | 39 | 37 | 76 | 1 |  | 29 | 23 | 52 |
 | › 23 ans | 3 |  | 20 | 43 | 63 | 1 |  | 12 | 31 | 43 |
 | › 24 ans | 5 |  | 33 | 62 | 95 | 4 |  | 25 | 46 | 71 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 31
@@ -1700,10 +1650,8 @@ VICTIMES SELON L'AGE
 
 PL
 
-2010 France métropolitaine
-
 <!-- tableau id=p031-t005 feuille="Page 31" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2010 France métropolitaine
 
 |  | Tous usagers de poids lourds › Tués | Tous usagers de poids lourds | Tous usagers de poids lourds › Blessés › hospi-talisés | Tous usagers de poids lourds › Blessés › légers | Tous usagers de poids lourds › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1752,6 +1700,8 @@ PL
 | › 22 ans | 1 |  | 5 | 8 | 13 | 1 |  | 2 | 5 | 7 |
 | › 23 ans | 0 |  | 3 | 14 | 17 | 0 |  | 2 | 11 | 13 |
 | › 24 ans | 1 |  | 5 | 11 | 16 | 1 |  | 3 | 9 | 12 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 32
@@ -1760,10 +1710,8 @@ VICTIMES SELON L'AGE
 
 TC
 
-2010 France métropolitaine
-
 <!-- tableau id=p032-t005 feuille="Page 32" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : 2010 France métropolitaine
 
 |  | Usagers de TC › Tués | Usagers de TC | Usagers de TC › Blessés › hospi-talisés | Usagers de TC › Blessés › légers | Usagers de TC › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1812,18 +1760,16 @@ TC
 | › 22 ans | 0 |  | 1 | 5 | 6 | 0 |  | 1 | 1 | 2 |
 | › 23 ans | 0 |  | 1 | 6 | 7 | 0 |  | 0 | 1 | 1 |
 | › 24 ans | 0 |  | 2 | 4 | 6 | 0 |  | 1 | 1 | 2 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 33
 
 VICTIMES SELON L'AGE
 
-Autres usagers
-
-2010 France métropolitaine
-
 <!-- tableau id=p033-t005 feuille="Page 33" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Autres usagers, 2010 France métropolitaine
 
 |  | Autres usagers › Tués | Autres usagers | Autres usagers › Blessés › hospi-talisés | Autres usagers › Blessés › légers | Autres usagers › Blessés › tous | Dont conducteurs › Tués | Dont conducteurs | Dont conducteurs › Blessés › hospi-talisés | Dont conducteurs › Blessés › légers | Dont conducteurs › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,18 +1818,16 @@ Autres usagers
 | › 22 ans | 3 |  | 13 | 11 | 24 | 2 |  | 12 | 7 | 19 |
 | › 23 ans | 0 |  | 12 | 13 | 25 | 0 |  | 7 | 11 | 18 |
 | › 24 ans | 1 |  | 15 | 16 | 31 | 1 |  | 11 | 11 | 22 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 34
 
 VICTIMES SELON L'AGE
 
-Selon sexe
-
-2010 France métropolitaine
-
 <!-- tableau id=p034-t005 feuille="Page 34" plage=A5:M55 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : Selon sexe, 2010 France métropolitaine
 
 |  | Hommes › Tués | Hommes | Hommes › Blessés › hospi-talisés | Hommes › Blessés › légers | Hommes › Blessés › tous | Femmes › Tués | Femmes | Femmes › Blessés › hospi-talisés | Femmes › Blessés › légers | Femmes › Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1932,16 +1876,14 @@ Selon sexe
 | › 22 ans | 108 |  | 616 | 981 | 1 597 | 27 |  | 203 | 690 | 893 |
 | › 23 ans | 98 |  | 620 | 1 011 | 1 631 | 9 |  | 217 | 614 | 831 |
 | › 24 ans | 90 |  | 553 | 917 | 1 470 | 17 |  | 213 | 622 | 835 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 35
 
-ACCIDENTS SELON LE MOIS
-
-2010 France métropolitaine
-
 <!-- tableau id=p035-t005 feuille="Page 35" plage=A5:K56 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE MOIS, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1987,16 +1929,14 @@ ACCIDENTS SELON LE MOIS
 | › Novembre | 5 929 | 314 | 2 404 | 339 | 2 501 | 4 824 | 7 325 |
 | › Décembre | 4 460 | 272 | 1 803 | 295 | 1 931 | 3 706 | 5 637 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 36
 
-ACCIDENTS SELON LE TYPE DE JOUR
-
-2010 France métropolitaine
-
 <!-- tableau id=p036-t005 feuille="Page 36" plage=A5:K47 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TYPE DE JOUR, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2033,16 +1973,14 @@ ACCIDENTS SELON LE TYPE DE JOUR
 | › Veille de fête | 2 052 | 125 | 916 | 130 | 981 | 1 585 | 2 566 |
 | › Fête | 1 846 | 130 | 915 | 144 | 1 051 | 1 570 | 2 621 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 37
 
-ACCIDENTS SELON L'HEURE
-
-2010 France métropolitaine
-
 <!-- tableau id=p037-t005 feuille="Page 37" plage=A5:K33 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON L'HEURE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2071,18 +2009,16 @@ ACCIDENTS SELON L'HEURE
 | 22 - 23 h | 1 672 | 142 | 772 | 157 | 814 | 1 357 | 2 171 |
 | 23 - 24 h | 1 396 | 112 | 659 | 125 | 702 | 1 161 | 1 863 |
 | TOTAL | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 38
 
 ACCIDENTS SELON L'HEURE
 
-MILIEU URBAIN
-
-2010 France métropolitaine
-
 <!-- tableau id=p038-t005 feuille="Page 38" plage=A5:K33 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : MILIEU URBAIN, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2111,18 +2047,16 @@ MILIEU URBAIN
 | 22 - 23 h | 1 168 | 41 | 397 | 45 | 415 | 1 087 | 1 502 |
 | 23 - 24 h | 944 | 24 | 338 | 25 | 366 | 900 | 1 266 |
 | Total | 46 859 | 1 089 | 15 386 | 1 133 | 15 797 | 40 418 | 56 215 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 39
 
 ACCIDENTS SELON L'HEURE
 
-RASE CAMPAGNE
-
-2010 France métropolitaine
-
 <!-- tableau id=p039-t005 feuille="Page 39" plage=A5:K33 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : RASE CAMPAGNE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2151,16 +2085,14 @@ RASE CAMPAGNE
 | 22 - 23 h | 504 | 101 | 375 | 112 | 399 | 270 | 669 |
 | 23 - 24 h | 452 | 88 | 321 | 100 | 336 | 261 | 597 |
 | Total | 20 429 | 2 617 | 13 372 | 2 859 | 14 596 | 13 650 | 28 246 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 40
 
-ACCIDENTS SELON LA LUMIERE
-
-2010 France métropolitaine
-
 <!-- tableau id=p040-t005 feuille="Page 40" plage=A5:K35 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA LUMIERE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2185,16 +2117,14 @@ ACCIDENTS SELON LA LUMIERE
 | › Nuit éclairage éteint | 608 | 40 | 271 | 41 | 270 | 518 | 788 |
 | › Nuit éclairage allumé | 11 093 | 391 | 3 904 | 415 | 4 025 | 10 011 | 14 036 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 41
 
-ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
-
-2010 France métropolitaine
-
 <!-- tableau id=p041-t005 feuille="Page 41" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA ROUTE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2231,18 +2161,16 @@ ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 | › Rase campagne | 944 | 54 | 431 | 59 | 452 | 804 | 1 256 |
 | Total | 2 520 | 87 | 1 091 | 93 | 1 155 | 2 008 | 3 163 |
 | Ensemble des réseaux | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 42
 
 ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 
-JOUR
-
-2010 France métropolitaine
-
 <!-- tableau id=p042-t005 feuille="Page 42" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : JOUR, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2279,18 +2207,16 @@ JOUR
 | › Rase campagne | 658 | 27 | 300 | 28 | 323 | 553 | 876 |
 | Total | 1 861 | 51 | 794 | 53 | 837 | 1 473 | 2 310 |
 | Ensemble des réseaux | 46 723 | 2 086 | 19 250 | 2 235 | 20 491 | 37 535 | 58 026 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 43
 
 ACCIDENTS SELON LA CATEGORIE DE LA ROUTE
 
-NUIT
-
-2010 France métropolitaine
-
 <!-- tableau id=p043-t005 feuille="Page 43" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : NUIT, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2327,16 +2253,14 @@ NUIT
 | › Rase campagne | 286 | 27 | 131 | 31 | 129 | 251 | 380 |
 | Total | 659 | 36 | 297 | 40 | 318 | 535 | 853 |
 | Ensemble des réseaux | 20 565 | 1 620 | 9 508 | 1 757 | 9 902 | 16 533 | 26 435 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 44
 
-ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE
-
-2010 France métropolitaine
-
 <!-- tableau id=p044-t005 feuille="Page 44" plage=A5:K47 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2367,16 +2291,14 @@ ACCIDENTS SELON LA CATEGORIE DE LA CHAUSSEE
 | › à 4 voies et + | 3 950 | 52 | 852 | 54 | 875 | 4 020 | 4 895 |
 | › Indéterminés | 9 272 | 592 | 4 738 | 644 | 5 003 | 6 427 | 11 430 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 45
 
-ACCIDENTS SELON LE PROFIL EN LONG
-
-2010 France métropolitaine
-
 <!-- tableau id=p045-t005 feuille="Page 45" plage=A5:K35 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE PROFIL EN LONG, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2401,16 +2323,14 @@ ACCIDENTS SELON LE PROFIL EN LONG
 | › bas de côte | 886 | 88 | 508 | 95 | 515 | 614 | 1 129 |
 | › indeterminé | 4 349 | 329 | 2 421 | 356 | 2 608 | 2 948 | 5 556 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 46
 
-ACCIDENTS SELON LE TRACE EN PLAN
-
-2010 France métropolitaine
-
 <!-- tableau id=p046-t005 feuille="Page 46" plage=A5:K35 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TRACE EN PLAN, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2435,16 +2355,14 @@ ACCIDENTS SELON LE TRACE EN PLAN
 | › "en s" | 853 | 78 | 560 | 83 | 629 | 531 | 1 160 |
 | › indeterminé | 4 442 | 86 | 1 640 | 90 | 1 729 | 3 542 | 5 271 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 47
 
-SELON INTEMPERIES
-
-2010 France métropolitaine
-
 <!-- tableau id=p047-t005 feuille="Page 47" plage=A5:K50 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON INTEMPERIES, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2484,16 +2402,14 @@ SELON INTEMPERIES
 | › Autre | 605 | 69 | 325 | 74 | 329 | 486 | 815 |
 | › Indéterminé | 3 | 0 | 2 | 0 | 2 | 1 | 3 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 48
 
-SELON ETAT DE LA SURFACE
-
-2010 France métropolitaine
-
 <!-- tableau id=p048-t005 feuille="Page 48" plage=A5:K50 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON ETAT DE LA SURFACE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2533,16 +2449,14 @@ SELON ETAT DE LA SURFACE
 | › Autre | 374 | 41 | 224 | 44 | 225 | 216 | 441 |
 | › Indéterminé | 1 836 | 67 | 730 | 70 | 763 | 1 476 | 2 239 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 49
 
-ACCIDENTS SELON LE TYPE DE COLLISION
-
-2010 France métropolitaine
-
 <!-- tableau id=p049-t005 feuille="Page 49" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : ACCIDENTS SELON LE TYPE DE COLLISION, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2582,18 +2496,16 @@ ACCIDENTS SELON LE TYPE DE COLLISION
 | › Collisions multiples | 2 045 | 226 | 1 084 | 261 | 1 392 | 2 203 | 3 595 |
 | › Autres accidents | 3 920 | 78 | 1 021 | 81 | 1 054 | 3 815 | 4 869 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 50
 
 ACCIDENTS SELON LE NOMBRE
 
-DE VEHICULES IMPLIQUES
-
-2010 France métropolitaine
-
 <!-- tableau id=p050-t005 feuille="Page 50" plage=A5:K32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : DE VEHICULES IMPLIQUES, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2615,18 +2527,16 @@ DE VEHICULES IMPLIQUES
 | › Trois | 3 529 | 217 | 1 325 | 246 | 1 660 | 4 085 | 5 745 |
 | › Quatre et plus | 831 | 57 | 323 | 68 | 467 | 1 270 | 1 737 |
 | Total | 67 288 | 3 706 | 28 758 | 3 992 | 30 393 | 54 068 | 84 461 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 51
 
 ACCIDENTS AVEC PIETONS
 
-SELON LE NOMBRE DE VEHICULES IMPLIQUES
-
-2010 France métropolitaine
-
 <!-- tableau id=p051-t005 feuille="Page 51" plage=A5:K32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LE NOMBRE DE VEHICULES IMPLIQUES, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2648,18 +2558,16 @@ SELON LE NOMBRE DE VEHICULES IMPLIQUES
 | › Trois | 41 | 5 | 24 | 5 | 28 | 45 | 73 |
 | › Quatre et plus | 14 | 5 | 11 | 5 | 8 | 17 | 25 |
 | Total | 12 095 | 481 | 4 993 | 491 | 4 766 | 8 325 | 13 091 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 52
 
 ACCIDENTS SANS PIETON
 
-SELON LE NOMBRE DE VEHICULES IMPLIQUES
-
-2010 France métropolitaine
-
 <!-- tableau id=p052-t005 feuille="Page 52" plage=A5:K32 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LE NOMBRE DE VEHICULES IMPLIQUES, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2681,18 +2589,16 @@ SELON LE NOMBRE DE VEHICULES IMPLIQUES
 | › Trois | 3 488 | 212 | 1 301 | 241 | 1 632 | 4 040 | 5 672 |
 | › Quatre et plus | 817 | 52 | 312 | 63 | 459 | 1 253 | 1 712 |
 | Total | 55 193 | 3 225 | 23 765 | 3 501 | 25 627 | 45 743 | 71 370 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 53
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-SELON LA CATEGORIE DU VEHICULE
-
-2010 France métropolitaine
-
 <!-- tableau id=p053-t005 feuille="Page 53" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LA CATEGORIE DU VEHICULE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2726,18 +2632,16 @@ SELON LA CATEGORIE DU VEHICULE
 | › Transport en commun | 40 | 2 | 15 | 3 | 42 | 154 | 196 |
 | › Autre véhicule | 249 | 40 | 184 | 41 | 167 | 97 | 264 |
 | Total | 14 178 | 1 438 | 7 877 | 1 537 | 7 793 | 8 577 | 16 370 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 54
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-SELON LA CATEGORIE DU VEHICULE          JOUR
-
-2010 France métropolitaine
-
 <!-- tableau id=p054-t005 feuille="Page 54" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LA CATEGORIE DU VEHICULE          JOUR, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2771,18 +2675,16 @@ SELON LA CATEGORIE DU VEHICULE          JOUR
 | › Transport en commun | 31 | 2 | 12 | 3 | 39 | 113 | 152 |
 | › Autre véhicule | 168 | 28 | 126 | 28 | 114 | 65 | 179 |
 | Total | 7 652 | 625 | 4 069 | 662 | 4 060 | 4 598 | 8 658 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 55
 
 ACCIDENTS A UN SEUL VEHICULE SANS PIETON
 
-SELON LA CATEGORIE DU VEHICULE          NUIT
-
-2010 France métropolitaine
-
 <!-- tableau id=p055-t005 feuille="Page 55" plage=A5:K44 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON LA CATEGORIE DU VEHICULE          NUIT, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2816,18 +2718,16 @@ SELON LA CATEGORIE DU VEHICULE          NUIT
 | › Transport en commun | 9 | 0 | 3 | 0 | 3 | 41 | 44 |
 | › Autre véhicule | 81 | 12 | 58 | 13 | 53 | 32 | 85 |
 | Total | 6 526 | 813 | 3 808 | 875 | 3 733 | 3 979 | 7 712 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 56
 
 VEHICULES ET VICTIMES
 
-SELON L'OBSTACLE FIXE HEURTE
-
-2010 France métropolitaine
-
 <!-- tableau id=p056-t005 feuille="Page 56" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : SELON L'OBSTACLE FIXE HEURTE, 2010 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2866,18 +2766,16 @@ SELON L'OBSTACLE FIXE HEURTE
 | › Autre obstacle sur trottoir | 357 | 41 | 201 | 211 | 412 |
 | Total obstacles fixes | 9 413 | 1 309 | 5 678 | 5 314 | 10 992 |
 | Sortie de chaussée sans obstacle | 612 | 72 | 388 | 329 | 717 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 57
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE                              MILIEU URBAIN
-
-2010 France métropolitaine
-
 <!-- tableau id=p057-t005 feuille="Page 57" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE                              MILIEU URBAIN, 2010 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2916,18 +2814,16 @@ FIXE HEURTE                              MILIEU URBAIN
 | › Autre obstacle sur trottoir | 255 | 23 | 128 | 162 | 290 |
 | Total obstacles fixes | 4 121 | 341 | 1 959 | 2 891 | 4 850 |
 | Sortie de chaus. sans obst. | 199 | 4 | 67 | 158 | 225 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 58
 
 VEHICULES ET VICTIMES SELON L'OBSTACLE
 
-FIXE HEURTE                        RASE CAMPAGNE
-
-2010 France métropolitaine
-
 <!-- tableau id=p058-t005 feuille="Page 58" plage=A5:I48 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : FIXE HEURTE                        RASE CAMPAGNE, 2010 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -2966,18 +2862,16 @@ FIXE HEURTE                        RASE CAMPAGNE
 | › Autre obstacle sur trottoir | 102 | 18 | 73 | 49 | 122 |
 | Total obstacles fixes | 5 292 | 968 | 3 719 | 2 423 | 6 142 |
 | Sortie de chaus. sans obst. | 413 | 68 | 321 | 171 | 492 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 59
 
 VEHICULES ET VICTIMES SELON
 
-L'OBSTACLE MOBILE HEURTE
-
-2010 France métropolitaine
-
 <!-- tableau id=p059-t005 feuille="Page 59" plage=A5:I38 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : L'OBSTACLE MOBILE HEURTE, 2010 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3005,18 +2899,16 @@ L'OBSTACLE MOBILE HEURTE
 | › Animal sauvage | 151 | 13 | 114 | 54 | 168 |
 | › Autre obstacle mobile | 1 419 | 20 | 149 | 258 | 407 |
 | Total | 89 182 | 1 765 | 16 294 | 34 194 | 50 488 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 60
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT
-
-2010 France métropolitaine
-
 <!-- tableau id=p060-t005 feuille="Page 60" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT, 2010 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3045,18 +2937,16 @@ PRINCIPALE AVANT L'ACCIDENT
 | › Ouverture de porte | 355 | 1 | 10 | 18 | 28 |
 | › Arrêté (hors stationnement) | 3 124 | 23 | 246 | 1 572 | 1 818 |
 | › En stationnement (avec occupants) | 384 | 9 | 32 | 124 | 156 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 61
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT        MILIEU URBAIN
-
-2010 France métropolitaine
-
 <!-- tableau id=p061-t005 feuille="Page 61" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT        MILIEU URBAIN, 2010 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3085,18 +2975,16 @@ PRINCIPALE AVANT L'ACCIDENT        MILIEU URBAIN
 | › Ouverture de porte | 341 | 0 | 7 | 16 | 23 |
 | › Arrêté (hors stationnement) | 2 455 | 4 | 141 | 1 288 | 1 429 |
 | › En stationnement (avec occupants) | 270 | 0 | 13 | 78 | 91 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 62
 
 VEHICULES ET VICTIMES SELON LA MANŒUVRE
 
-PRINCIPALE AVANT L'ACCIDENT     RASE CAMPAGNE
-
-2010 France métropolitaine
-
 <!-- tableau id=p062-t005 feuille="Page 62" plage=A5:I42 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : PRINCIPALE AVANT L'ACCIDENT     RASE CAMPAGNE, 2010 France métropolitaine
 
 |  | Véhi-cules | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3125,18 +3013,16 @@ PRINCIPALE AVANT L'ACCIDENT     RASE CAMPAGNE
 | › Ouverture de porte | 14 | 1 | 3 | 2 | 5 |
 | › Arrêté (hors stationnement) | 669 | 19 | 105 | 284 | 389 |
 | › En stationnement (avec occupants) | 114 | 9 | 19 | 46 | 65 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 63
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2010 France métropolitaine
-
 <!-- tableau id=p063-t005 feuille="Page 63" plage=A5:K41 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3170,6 +3056,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 1 063 | 59 | 401 | 60 | 421 | 1 114 | 1 535 |
 | › Tracteur agricole | 237 | 43 | 202 | 43 | 191 | 63 | 254 |
 | › Autre véhicule | 1 298 | 101 | 726 | 107 | 758 | 912 | 1 670 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES
@@ -3182,12 +3070,8 @@ Les nombres de victimes indiqués pour chaque catégorie d'accident concernent l
 
 ACCIDENT IMPLIQUANT AU MOINS
 
-UN VEHICULE DE CATEGORIE DONNEE
-
-2010 France métropolitaine
-
 <!-- tableau id=p064-t005 feuille="Page 64" plage=A5:K53 -->
-- **Titre** : Source ONISR - Fichier national des accidents corporels
+- **Titre** : UN VEHICULE DE CATEGORIE DONNEE, 2010 France métropolitaine
 
 |  | Accidents › corporels | Accidents › dont mortels | Accidents › dont graves | Tués | Blessés › hospi-talisés | Blessés › légers | Blessés › tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3231,6 +3115,8 @@ UN VEHICULE DE CATEGORIE DONNEE
 | › Transport en commun | 744 | 20 | 230 | 20 | 226 | 788 | 1 014 |
 | › Tracteur agricole | 41 | 12 | 38 | 12 | 27 | 6 | 33 |
 | › Autre véhicule | 748 | 45 | 341 | 50 | 341 | 555 | 896 |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 REMARQUES
@@ -4170,12 +4056,8 @@ Source : ONISR - Fichier national des accidents corporels
 
 # Page 79
 
-PAR REGIONS
-
-Evolution 2000-2010 de la mortalité
-
 <!-- tableau id=p079-t005 feuille="Page 79" plage=A5:E31 -->
-- **Titre** : Source : ONISR - Fichier national des accidents corporels
+- **Titre** : PAR REGIONS, Evolution 2000-2010 de la mortalité
 
 | Région | Personnes tuées à 30 jours › 2010 | Personnes tuées à 30 jours › 2000 | Personnes tuées à 30 jours › Delta 2010 - 2000 | Personnes tuées à 30 jours › Delta % |
 | --- | --- | --- | --- | --- |
@@ -4204,16 +4086,14 @@ Evolution 2000-2010 de la mortalité
 | Métropole | 3 992 | 8 170 | -4 178 | -51,1 % |
 | Ensemble 4 DOM | 180 | 322 | -142 | -44,1 % |
 | France entière | 4 172 | 8 492 | -4 320 | -50,9 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 80
 
-PAR REGIONS
-
-Mortalité 2010 par tranche d'âges
-
 <!-- tableau id=p080-t005 feuille="Page 80" plage=A5:H31 -->
-- **Titre** : Source : ONISR - Fichier national des accidents corporels
+- **Titre** : PAR REGIONS, Mortalité 2010 par tranche d'âges
 
 | Région | Personnes tuées à 30 jours › <18 ans | Personnes tuées à 30 jours › 18-24 ans | Personnes tuées à 30 jours › 25-64 ans | Personnes tuées à 30 jours › 65 et + | Personnes tuées à 30 jours › Indéter- minés | Personnes tuées à 30 jours › TOTAL | Personnes tuées à 30 jours › % 18-24 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4242,16 +4122,14 @@ Mortalité 2010 par tranche d'âges
 | Métropole | 291 | 831 | 2105 | 764 | 1 | 3992 | 20,8 % |
 | Ensemble 4 DOM | 22 | 53 | 92 | 13 | 0 | 180 | 29,4 % |
 | France entière | 313 | 884 | 2197 | 777 | 1 | 4172 | 21,2 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 81
 
-PAR REGIONS
-
-Mortalité 2010 par catégories d'usagers
-
 <!-- tableau id=p081-t005 feuille="Page 81" plage=A5:I31 -->
-- **Titre** : Source : ONISR - Fichier national des accidents corporels
+- **Titre** : PAR REGIONS, Mortalité 2010 par catégories d'usagers
 
 | Région | Personnes tuées à 30 jours › Piétons | Personnes tuées à 30 jours › Vélos | Personnes tuées à 30 jours › Cyclos | Personnes tuées à 30 jours › Motos | Personnes tuées à 30 jours › VL | Personnes tuées à 30 jours › Autres | Personnes tuées à 30 jours › TOTAL | Personnes tuées à 30 jours › % 2RM |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4280,16 +4158,14 @@ Mortalité 2010 par catégories d'usagers
 | Métropole | 485 | 147 | 248 | 704 | 2117 | 291 | 3992 | 23,8 % |
 | Ensemble 4 DOM | 28 | 6 | 36 | 46 | 50 | 14 | 180 | 45,6 % |
 | France entière | 513 | 153 | 284 | 750 | 2167 | 305 | 4172 | 24,8 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 82
 
-PAR REGIONS
-
-Facteur alcool dans les accidents mortels 2010
-
 <!-- tableau id=p082-t005 feuille="Page 82" plage=A5:E31 -->
-- **Titre** : Source : ONISR - Fichier national des accidents corporels
+- **Titre** : PAR REGIONS, Facteur alcool dans les accidents mortels 2010
 
 | Région | Accidents mortels › avec taux d'alcool positif | Accidents mortels › avec taux d'alcool négatif | Accidents mortels › TOTAL | Accidents mortels › % taux positif |
 | --- | --- | --- | --- | --- |
@@ -4318,16 +4194,14 @@ Facteur alcool dans les accidents mortels 2010
 | Métropole | 884 | 2025 | 2909 | 30,4 % |
 | Ensemble 4 DOM | 45 | 68 | 113 | 39,8 % |
 | France entière | 929 | 2093 | 3022 | 30,7 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 83
 
-PAR REGIONS
-
-Evolution 2000-2010 de la mortalité des 18-24 ans
-
 <!-- tableau id=p083-t005 feuille="Page 83" plage=A5:D31 -->
-- **Titre** : Source : ONISR - Fichier national des accidents corporels
+- **Titre** : PAR REGIONS, Evolution 2000-2010 de la mortalité des 18-24 ans
 
 | Région | Tués 18-24 ans 2000 | Tués 18-24 ans 2010 | Delta% |
 | --- | --- | --- | --- |
@@ -4356,16 +4230,14 @@ Evolution 2000-2010 de la mortalité des 18-24 ans
 | Métropole | 1746 | 831 | -52,4 % |
 | Ensemble 4 DOM | 72 | 53 | -26,0 % |
 | France entière | 1817 | 884 | -51,4 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 84
 
-PAR REGIONS
-
-Evolution 2000-2010 de la mortalité des 2RM
-
 <!-- tableau id=p084-t005 feuille="Page 84" plage=A5:D31 -->
-- **Titre** : Source : ONISR - Fichier national des accidents corporels
+- **Titre** : PAR REGIONS, Evolution 2000-2010 de la mortalité des 2RM
 
 | Région | Tués 2RM 2000 | Tués 2RM 2010 | Delta% |
 | --- | --- | --- | --- |
@@ -4394,16 +4266,14 @@ Evolution 2000-2010 de la mortalité des 2RM
 | Métropole | 1408 | 952 | -32,4 % |
 | Ensemble 4 DOM | 88 | 82 | -6,5 % |
 | France entière | 1496 | 1034 | -30,9 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Page 85
 
-PAR REGIONS
-
-Facteur alcool dans les accidents mortels sur la période 2006 à 2010
-
 <!-- tableau id=p085-t005 feuille="Page 85" plage=A5:E29 -->
-- **Titre** : Source : ONISR - Fichier national des accidents corporels
+- **Titre** : PAR REGIONS, Facteur alcool dans les accidents mortels sur la période 2006 à 2010
 
 | Région | Accidents mortels 2006 à 2010 › avec taux d'alcool positif | Accidents mortels 2006 à 2010 › avec taux d'alcool négatif | Accidents mortels 2006 à 2010 › TOTAL | Accidents mortels 2006 à 2010 › % taux positif |
 | --- | --- | --- | --- | --- |
@@ -4430,6 +4300,8 @@ Facteur alcool dans les accidents mortels sur la période 2006 à 2010
 | Provence-Alpes-Côtes d'Azur | 301 | 981 | 1282 | 23,5 % |
 | Rhône-Alpes | 464 | 1 033 | 1497 | 31,0 % |
 | Ensemble | 4 546 | 11 073 | 15 619 | 29,1 % |
+
+- **Source** : ONISR - Fichier national des accidents corporels
 <!-- /tableau -->
 
 # Dos

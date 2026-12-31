@@ -154,3 +154,9 @@ valeurs:
     nom: "Véhicule seul avec piéton"
   deux-vehicules-ou-plus:
     nom: "Deux véhicules ou plus"
+  mortel:
+    nom: "Mortel"
+    # au moins une personne tuée
+  grave:
+    nom: "Grave"
+    # au moins une personne tuée ou blessée hospitalisée
