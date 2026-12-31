@@ -17,7 +17,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: "Figure complémentaire 2"
+    tableau: p007-t002
+    cellule: ["8", "Loyer (hors charges) brut médian (en euros)"]
+    imprime: "670"
+    motif: "Zone 8 : le loyer médian brut (670 €) est inférieur au loyer net des aides (950 €), ce qui est impossible"
 ---
 
 # Sommaire
@@ -134,9 +139,8 @@ Documentation
 
 # Figure 2
 
-Figure 2 : Loyer moyen des logements loués vides dans le parc privé parisien selon les zones définies par l’Olap, en 2022
-
 <!-- tableau id=p003-t003 feuille="Figure 2" plage=A3:B18 -->
+- **Titre** : Figure 2 : Loyer moyen des logements loués vides dans le parc privé parisien selon les zones définies par l’Olap, en 2022
 - **Unité** : (en euros)
 
 | Zone | Loyer moyen |
@@ -164,9 +168,8 @@ Figure 2 : Loyer moyen des logements loués vides dans le parc privé parisien 
 
 # Figure 3
 
-Figure 3 : Répartition des ménages locataires du parc privé parisien selon le taux d’effort brut en 2022
-
 <!-- tableau id=p004-t003 feuille="Figure 3" plage=A3:I11 -->
+- **Titre** : Figure 3 : Répartition des ménages locataires du parc privé parisien selon le taux d’effort brut en 2022
 - **Unité** : (en %)
 
 | Catégorie de ménages | Taux d’effort brut › Inférieur à 21 % | Taux d’effort brut › De 21 % à moins de 29 % | Taux d’effort brut › De 29 % à moins de 40 % | Taux d’effort brut › De 40 % à moins de 67 % | Taux d’effort brut › Égal ou supérieur à 67 % | Taux d’effort brut › Ensemble | Taux d’effort brut inférieur à 34 % | Part des ménages dont le taux d’effort médian est inférieur à 34 % |
@@ -186,10 +189,9 @@ Figure 3 : Répartition des ménages locataires du parc privé parisien selon l
 
 # Figure encadré
 
-Figure encadré : Évolution des loyers et de l’indice du coût à la construction des immeubles à usage d’habitation (ICC) puis de l’indice de référence des loyers (IRL)
-
 <!-- tableau id=p005-t003 feuille="Figure encadré" plage=A3:E40 -->
-- **Titre** : (indice base 100 en 1987)
+- **Titre** : Figure encadré : Évolution des loyers et de l’indice du coût à la construction des immeubles à usage d’habitation (ICC) puis de l’indice de référence des loyers (IRL)
+- **Unité** : (indice base 100 en 1987)
 
 | Année | Indice du coût de la construction (ICC) | Indice de référence des loyers (IRL) | Loyers du parc privé parisien | Lois |
 | --- | --- | --- | --- | --- |
@@ -287,9 +289,8 @@ Figure encadré : Évolution des loyers et de l’indice du coût à la constru
 
 # Figure complémentaire 3
 
-Figure complémentaire 3 : Part des locataires dépensant en 2022 un loyer inférieur au loyer minoré, supérieur au loyer majoré ou compris dans la fourchette par zone Olap
-
 <!-- tableau id=p008-t003 feuille="Figure complémentaire 3" plage=A3:E18 -->
+- **Titre** : Figure complémentaire 3 : Part des locataires dépensant en 2022 un loyer inférieur au loyer minoré, supérieur au loyer majoré ou compris dans la fourchette par zone Olap
 - **Unité** : (en %)
 
 | Zone Olap | Part des ménages dont le loyer est inférieur au loyer de référence minoré | Part des ménages dont le loyer est compris dans la fourchette | Part des ménages dont le loyer est supérieur au loyer de référence majoré | Ensemble des ménages |
