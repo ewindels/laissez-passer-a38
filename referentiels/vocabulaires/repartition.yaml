@@ -19,6 +19,9 @@ valeurs:
     nom: Répartition par niveau de diplôme
   ensemble:
     nom: Total (100 %) d'une répartition conditionnelle partagée entre plusieurs axes
+  financeur:
+    nom: Répartition par financeur
+    # la part de chaque financeur dans la dépense du panier
   formation:
     nom: Répartition par formation ou domaine de formation
   modalite-pedagogique:

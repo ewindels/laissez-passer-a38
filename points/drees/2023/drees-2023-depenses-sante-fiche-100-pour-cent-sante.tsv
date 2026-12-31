@@ -113,11 +113,11 @@ p002-f02	0:0	39		panier:100-pour-cent-sante
 p002-f02	0:1	61		panier:tarifs-libres
 p003-t474	*			exercice:2022 grandeur:depense soin:audioprotheses
 p003-t474	*:1			unite:euro
-p003-t474	*:2			calcul:part
+p003-t474	*:2			calcul:part repartition:financeur
 p003-t474	*:3			panier:100-pour-cent-sante unite:euro
-p003-t474	*:4			calcul:part panier:100-pour-cent-sante
+p003-t474	*:4			calcul:part panier:100-pour-cent-sante repartition:financeur
 p003-t474	*:5			panier:tarifs-libres unite:euro
-p003-t474	*:6			calcul:part panier:tarifs-libres
+p003-t474	*:6			calcul:part panier:tarifs-libres repartition:financeur
 p003-t474	0:*			financeur:securite-sociale
 p003-t474	1:*			financeur:etat
 p003-t474	2:*			financeur:organismes-complementaires
@@ -183,11 +183,11 @@ p005-f02	1:1	17
 p005-f02	1:2	83		
 p006-t484	*			exercice:2022 grandeur:depense soin:optique-medicale-hors-lentilles
 p006-t484	*:1			unite:euro
-p006-t484	*:2			calcul:part
+p006-t484	*:2			calcul:part repartition:financeur
 p006-t484	*:3			panier:100-pour-cent-sante unite:euro
-p006-t484	*:4			calcul:part panier:100-pour-cent-sante
+p006-t484	*:4			calcul:part panier:100-pour-cent-sante repartition:financeur
 p006-t484	*:5			panier:tarifs-libres unite:euro
-p006-t484	*:6			calcul:part panier:tarifs-libres
+p006-t484	*:6			calcul:part panier:tarifs-libres repartition:financeur
 p006-t484	0:*			financeur:securite-sociale
 p006-t484	1:*			financeur:etat
 p006-t484	2:*			financeur:organismes-complementaires
@@ -248,13 +248,13 @@ p008-f02	0:2	22		panier:tarifs-maitrises
 p008-f02	0:3	21		panier:tarifs-libres
 p009-t251	*			exercice:2022 grandeur:depense soin:protheses-dentaires
 p009-t251	*:1			unite:euro
-p009-t251	*:2			calcul:part
+p009-t251	*:2			calcul:part repartition:financeur
 p009-t251	*:3			panier:100-pour-cent-sante unite:euro
-p009-t251	*:4			calcul:part panier:100-pour-cent-sante
+p009-t251	*:4			calcul:part panier:100-pour-cent-sante repartition:financeur
 p009-t251	*:5			panier:tarifs-maitrises unite:euro
-p009-t251	*:6			calcul:part panier:tarifs-maitrises
+p009-t251	*:6			calcul:part panier:tarifs-maitrises repartition:financeur
 p009-t251	*:7			panier:tarifs-libres unite:euro
-p009-t251	*:8			calcul:part panier:tarifs-libres
+p009-t251	*:8			calcul:part panier:tarifs-libres repartition:financeur
 p009-t251	0:*			financeur:securite-sociale
 p009-t251	1:*			financeur:etat
 p009-t251	2:*			financeur:organismes-complementaires

@@ -8,6 +8,8 @@
 {"controle": "chevron-seul", "tableau": "p114-t032"}
 {"controle": "chevron-seul", "tableau": "p186-t006"}
 {"controle": "chevron-seul", "tableau": "p199-t010"}
+{"controle": "contradiction", "tableaux": ["placss-2025-repss-maladie#p121-t324", "placss-2025-repss-maladie-donnees#p151-t008", "senat-2022-r832-100-pour-cent-sante#p058-t138", "senat-2022-r832-100-pour-cent-sante#p099-t161"]}
+{"controle": "contradiction", "tableaux": ["placss-2025-repss-maladie-donnees#p149-t007", "senat-2022-r832-100-pour-cent-sante#p054-t137", "senat-2022-r832-100-pour-cent-sante#p101-t189"]}
 {"controle": "donnee-en-tete", "tableau": "p111-t010"}
 {"controle": "donnee-en-tete", "tableau": "p177-t006"}
 {"controle": "donnee-en-tete", "tableau": "p199-t010"}
