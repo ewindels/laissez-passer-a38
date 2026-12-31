@@ -164,6 +164,12 @@ valeurs:
   taux-de-non-recours:
     nom: Taux de non-recours
     # la part des foyers éligibles à une prestation qui ne la touchent pas
+  taux-de-non-recours-perenne:
+    nom: Taux de non-recours pérenne
+    # la part des foyers éligibles un trimestre donné qui ne recourent pas à la prestation trois trimestres de suite
+  taux-de-non-recours-durable:
+    nom: Taux de non-recours durable
+    # la part des foyers éligibles deux ou trois trimestres de l'année qui n'y recourent à aucun d'eux
   taux-de-non-recours-en-montant:
     nom: Taux de non-recours en montant
     # la part des droits qui n'est pas versée, faute de recours

@@ -243,3 +243,127 @@ valeurs:
     nom: Taux de représentativité des jeunes en QPV
     # la part des jeunes de quartiers prioritaires dans les séjours de cohésion du SNU, rapportée à leur part dans la
     # population du même âge
+  taux-d-acces-a-l-emploi-a-6-mois-de-tous-les-publics:
+    nom: "Taux d'accès à l'emploi à 6 mois de tous les publics"
+  taux-d-acces-a-l-emploi-a-6-mois-des-beneficiaires-du-rsa-et-de-l-ass:
+    nom: "Taux d'accès à l'emploi à 6 mois des bénéficiaires du RSA et de l'ASS"
+  taux-d-acces-a-l-emploi-a-6-mois-des-demandeurs-d-emploi-de-longue-duree:
+    nom: "Taux d'accès à l'emploi à 6 mois des demandeurs d'emploi de longue durée"
+  taux-d-acces-a-l-emploi-a-6-mois-des-femmes:
+    nom: "Taux d'accès à l'emploi à 6 mois des femmes"
+  taux-d-acces-a-l-emploi-a-6-mois-des-jeunes-de-moins-de-25-ans:
+    nom: "Taux d'accès à l'emploi à 6 mois des jeunes de moins de 25 ans"
+  taux-d-acces-a-l-emploi-a-6-mois-des-personnes-residant-en-qpv:
+    nom: "Taux d'accès à l'emploi à 6 mois des personnes résidant en QPV"
+  taux-d-acces-a-l-emploi-a-6-mois-des-seniors-de-plus-de-50-ans:
+    nom: "Taux d'accès à l'emploi à 6 mois des seniors de plus de 50 ans"
+  taux-d-acces-a-l-emploi-a-6-mois-des-travailleurs-handicapes:
+    nom: "Taux d'accès à l'emploi à 6 mois des travailleurs handicapés"
+  taux-de-retour-a-l-emploi-de-tous-les-publics:
+    nom: "Taux mensuel de retour à l'emploi de tous les publics, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-de-tous-les-publics-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi de tous les publics, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-de-tous-les-publics-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi de tous les publics, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass:
+    nom: "Taux mensuel de retour à l'emploi des bénéficiaires de l'ASS, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass-donnees-brutes:
+    nom: "Taux mensuel de retour à l'emploi des bénéficiaires de l'ASS, enquête Sortants, données brutes des quatre mois d'enquête"
+  taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa:
+    nom: "Taux mensuel de retour à l'emploi des bénéficiaires du RSA, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-donnees-brutes:
+    nom: "Taux mensuel de retour à l'emploi des bénéficiaires du RSA, enquête Sortants, données brutes des quatre mois d'enquête"
+  taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass:
+    nom: "Taux mensuel de retour à l'emploi des bénéficiaires du RSA et de l'ASS, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi des bénéficiaires du RSA et de l'ASS, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi des bénéficiaires du RSA et de l'ASS, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-des-demandeurs-d-emploi-de-longue-duree-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi des demandeurs d'emploi de longue durée, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-des-demandeurs-d-emploi-de-longue-duree-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi des demandeurs d'emploi de longue durée, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-des-femmes:
+    nom: "Taux mensuel de retour à l'emploi des femmes, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-femmes-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi des femmes, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-des-femmes-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi des femmes, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans:
+    nom: "Taux mensuel de retour à l'emploi des jeunes de moins de 25 ans, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi des jeunes de moins de 25 ans, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi des jeunes de moins de 25 ans, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv:
+    nom: "Taux mensuel de retour à l'emploi des personnes résidant en QPV, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi des personnes résidant en QPV, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi des personnes résidant en QPV, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-des-personnes-residant-en-zus:
+    nom: "Taux mensuel de retour à l'emploi des personnes résidant en ZUS, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-personnes-residant-en-zus-donnees-brutes:
+    nom: "Taux mensuel de retour à l'emploi des personnes résidant en ZUS, enquête Sortants, données brutes des quatre mois d'enquête"
+  taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans:
+    nom: "Taux mensuel de retour à l'emploi des seniors de plus de 50 ans, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi des seniors de plus de 50 ans, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-donnees-brutes:
+    nom: "Taux mensuel de retour à l'emploi des seniors de plus de 50 ans, enquête Sortants, données brutes des quatre mois d'enquête"
+  taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi des seniors de plus de 50 ans, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-des-travailleurs-handicapes:
+    nom: "Taux mensuel de retour à l'emploi des travailleurs handicapés, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi des travailleurs handicapés, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-brutes:
+    nom: "Taux mensuel de retour à l'emploi des travailleurs handicapés, enquête Sortants, données brutes des quatre mois d'enquête"
+  taux-de-retour-a-l-emploi-des-travailleurs-handicapes-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi des travailleurs handicapés, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-durable-de-tous-les-publics:
+    nom: "Taux mensuel de retour à l'emploi durable de tous les publics, enquête Sortants, moyenne annuelle"
+  taux-de-retour-a-l-emploi-durable-de-tous-les-publics-donnees-administratives:
+    nom: "Taux mensuel de retour à l'emploi durable de tous les publics, données administratives, catégories A et B"
+  taux-de-retour-a-l-emploi-durable-de-tous-les-publics-en-septembre:
+    nom: "Taux mensuel de retour à l'emploi durable de tous les publics, enquête Sortants, mois de septembre"
+  taux-de-retour-a-l-emploi-durable-des-beneficiaires-de-l-ass:
+    nom: "Taux de retour à l'emploi durable des bénéficiaires de l'ASS (inscrits à l'ANPE)"
+  taux-de-retour-a-l-emploi-durable-des-beneficiaires-du-rmi:
+    nom: "Taux de retour à l'emploi durable des bénéficiaires du RMI (inscrits à l'ANPE)"
+  taux-de-retour-a-l-emploi-durable-des-personnes-residant-en-zus:
+    nom: "Taux de retour à l'emploi durable des personnes résidant en ZUS (inscrits à l'ANPE)"
+  taux-de-retour-a-l-emploi-durable-des-travailleurs-handicapes:
+    nom: "Taux de retour à l'emploi durable des travailleurs handicapés (inscrits à l'ANPE)"
+  part-des-beneficiaires-du-rsa-sans-emploi-qui-reprennent-une-activite:
+    nom: "Part des bénéficiaires du RSA sans emploi qui reprennent une activité"
+    # sur l'année ; remplacé au RAP 2011 par un taux trimestriel moyen, compté en foyers
+  part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme:
+    nom: "Part des couples allocataires du RSA sans emploi dont au moins un des membres accédant à la prime d'activité est une femme"
+    # parmi les couples dont un membre reprend une activité
+  part-des-familles-monoparentales-allocataires-du-rsa-sans-emploi-qui-reprennent-une-activite-et-accedent-a-la-prime-d-activite:
+    nom: "Part des familles monoparentales, allocataires du RSA sans emploi, qui reprennent une activité et accèdent à la prime d'activité"
+  part-des-foyers-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-reprend-une-activite-est-une-femme:
+    nom: "Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprenant une activité est une femme"
+    alias:
+    - "Part des foyers allocataires du RSA sans emploi où au moins un des membres reprenant une activité est une femme"
+    # parmi les foyers en couple dont un membre reprend une activité
+  part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite:
+    nom: "Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité"
+    alias:
+    - "Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité"
+    - "Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité au cours d'année"
+    # d'un trimestre au suivant, en moyenne sur quatre trimestres
+  part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite:
+    nom: "Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité et accède à la prime d'activité"
+    # d'un trimestre au suivant, en moyenne sur quatre trimestres
+  taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite:
+    nom: "Taux de maintien dans l'emploi des travailleurs bénéficiaires de la prime d'activité"
+    # d'un trimestre au suivant
+  taux-de-sortie-du-rsa-pour-depassement-de-ressources:
+    nom: "Taux de sortie du RSA pour dépassement de ressources"
+    alias:
+    - "Taux de sortie du RSA pour dépassement de ressources pour les personnes isolées sans enfant"
+    # par trimestre, en moyenne ; le RAP 2011 corrige l'intitulé, qui parlait des seules personnes isolées sans enfant
+  taux-de-sortie-du-rsa-pour-depassement-de-ressources-personnes-isolees-sans-enfant:
+    nom: "Taux de sortie du RSA pour dépassement de ressources, personnes isolées sans enfant (méthode du RAP 2010)"

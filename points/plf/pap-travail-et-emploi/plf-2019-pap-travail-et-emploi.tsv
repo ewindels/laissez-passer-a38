@@ -135,6 +135,61 @@ p016-t243	15:1	13872016299		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p016-t243	15:2	13375433069		etape:plf exercice:2019 grandeur:ae
 p016-t243	15:4	15361558729		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p016-t243	15:5	12415918883		etape:plf exercice:2019 grandeur:cp
+p025-t227	*			point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p025-t227	*:2			edition:2019 exercice:2016 statut:realisation
+p025-t227	*:3			edition:2019 exercice:2017 statut:realisation
+p025-t227	*:4			edition:2018 exercice:2018 statut:prevision
+p025-t227	*:5			edition:2019 exercice:2018 statut:prevision
+p025-t227	*:6			edition:2019 exercice:2019 statut:prevision
+p025-t227	*:7			edition:2019 exercice:2020 statut:objectif
+p025-t227	0:2	4.2		indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-en-septembre
+p025-t227	0:3	4.5		indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-en-septembre
+p025-t227	0:4	3.9		indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics
+p025-t227	0:5	3.9		indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics
+p025-t227	0:6	4.5		indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-en-septembre
+p025-t227	0:7	5		indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-en-septembre
+p025-t227	1:2	3		indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-en-septembre
+p025-t227	1:3	3.1		indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-en-septembre
+p025-t227	1:4	2.6		indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics
+p025-t227	1:5	2.6		indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics
+p025-t227	1:6	3		indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-en-septembre
+p025-t227	1:7	3.5		indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-en-septembre
+p025-t227	2:2	2.3		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-en-septembre
+p025-t227	2:3	2.2		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-en-septembre
+p025-t227	2:4	2.4		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass
+p025-t227	2:5	2.4		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass
+p025-t227	2:6	2.5		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-en-septembre
+p025-t227	2:7	2.5		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-en-septembre
+p025-t227	3:2	2		indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-en-septembre
+p025-t227	3:3	2		indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-en-septembre
+p025-t227	3:4	2		indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans
+p025-t227	3:5	2		indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans
+p025-t227	3:6	2.1		indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-en-septembre
+p025-t227	3:7	2.2		indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-en-septembre
+p025-t227	4:2	1.9		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-en-septembre
+p025-t227	4:3	1.8		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-en-septembre
+p025-t227	4:4	1.8		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes
+p025-t227	4:5	1.8		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes
+p025-t227	4:6	1.9		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-en-septembre
+p025-t227	4:7	2.2		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-en-septembre
+p025-t227	5:2	3.7		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-en-septembre
+p025-t227	5:3	3.4		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-en-septembre
+p025-t227	5:4	3.1		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv
+p025-t227	5:5	3.2		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv
+p025-t227	5:6	3.3		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-en-septembre
+p025-t227	5:7	3.7		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-en-septembre
+p025-t227	6:2	6.9		indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-en-septembre
+p025-t227	6:3	7.6		indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-en-septembre
+p025-t227	6:4	6.7		indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans
+p025-t227	6:5	6.8		indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans
+p025-t227	6:6	6.9		indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-en-septembre
+p025-t227	6:7	7.7		indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-en-septembre
+p025-t227	7:2	4.2		indicateur:taux-de-retour-a-l-emploi-des-femmes-en-septembre
+p025-t227	7:3	4.4		indicateur:taux-de-retour-a-l-emploi-des-femmes-en-septembre
+p025-t227	7:4	3.4		indicateur:taux-de-retour-a-l-emploi-des-femmes
+p025-t227	7:5	3.5		indicateur:taux-de-retour-a-l-emploi-des-femmes
+p025-t227	7:6	3.6		indicateur:taux-de-retour-a-l-emploi-des-femmes-en-septembre
+p025-t227	7:7	4.5		indicateur:taux-de-retour-a-l-emploi-des-femmes-en-septembre
 p033-t255	*			budget:budget-general etape:plf exercice:2019 grandeur:ae unite:euro
 p033-t255	*:1			titre:t3
 p033-t255	*:2			titre:t6

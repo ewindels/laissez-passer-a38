@@ -1,0 +1,45 @@
+lieu	position	valeur	facteur	tags
+*	*			exercice:2021 prestation:rsa statut:realisation territoire:france-metropolitaine
+p003-t276	*:1			scenario:estimation-basse
+p003-t276	*:2			scenario:estimation-haute
+p003-t276	*:3			scenario:estimation-basse
+p003-t276	*:4			scenario:estimation-haute
+p003-t276	0:*			population:foyers-eligibles
+p003-t276	1:*			population:foyers-recourants
+p003-t276	2:*			population:foyers-non-recourants
+p003-t276	3:*			unite:pourcentage
+p003-t276	4:*			unite:pourcentage
+p003-t276	0:1	1683000	1000	grandeur:foyers unite:foyer
+p003-t276	0:2	1505000	1000	grandeur:foyers unite:foyer
+p003-t276	0:3	2145000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p003-t276	0:4	1981000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p003-t276	1:1	1122000	1000	grandeur:foyers unite:foyer
+p003-t276	1:2	944000	1000	grandeur:foyers unite:foyer
+p003-t276	1:3	1519000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p003-t276	1:4	1355000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p003-t276	2:1	561000	1000	grandeur:foyers unite:foyer
+p003-t276	2:2	561000	1000	grandeur:foyers unite:foyer
+p003-t276	2:3	626000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p003-t276	2:4	626000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p003-t276	3:1	33		grandeur:taux-de-non-recours
+p003-t276	3:2	37		grandeur:taux-de-non-recours
+p003-t276	3:3	29		grandeur:taux-de-non-recours-en-montant
+p003-t276	3:4	32		grandeur:taux-de-non-recours-en-montant
+p003-t276	4:1	16		grandeur:part-de-recourants-non-eligibles
+p003-t276	4:2	16		grandeur:part-de-recourants-non-eligibles
+p003-t276	4:3	11		grandeur:part-de-recourants-non-eligibles-en-montant
+p003-t276	4:4	11		grandeur:part-de-recourants-non-eligibles-en-montant
+p005-t626	*:1			scenario:estimation-basse
+p005-t626	*:2			scenario:estimation-haute
+p005-t626	0:*			grandeur:foyers population:foyers-eligibles-durables unite:foyer
+p005-t626	1:*			grandeur:foyers population:foyers-eligibles-durables-recourants unite:foyer
+p005-t626	2:*			grandeur:foyers population:foyers-eligibles-durables-non-recourants unite:foyer
+p005-t626	3:*			grandeur:taux-de-non-recours-durable unite:pourcentage
+p005-t626	0:1	1331000	1000	
+p005-t626	0:2	1164000	1000	
+p005-t626	1:1	1042000	1000	
+p005-t626	1:2	875000	1000	
+p005-t626	2:1	289000	1000	
+p005-t626	2:2	289000	1000	
+p005-t626	3:1	22		
+p005-t626	3:2	25		

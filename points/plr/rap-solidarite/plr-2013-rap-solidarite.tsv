@@ -1,5 +1,21 @@
 lieu	position	valeur	facteur	tags
-p098-t575	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157
+*	*			mission:solidarite-insertion-et-egalite-des-chances
+p010-t484	0:2	6.8		edition:2013 exercice:2013 indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite publication:plr statut:realisation unite:pourcentage
+p022-t277	*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite programme:p304 unite:pourcentage
+p022-t277	0:2	7.3		edition:2013 exercice:2011 publication:plr statut:realisation
+p022-t277	0:3	7.1		edition:2013 exercice:2012 publication:plr statut:realisation
+p022-t277	0:4	7.3		edition:2013 exercice:2013 publication:plf statut:prevision
+p022-t277	0:5	7.3		edition:2014 exercice:2013 publication:plf statut:prevision
+p022-t277	0:6	6.8		edition:2013 exercice:2013 publication:plr statut:realisation
+p022-t277	0:7	8		edition:2013 exercice:2015 publication:plf statut:objectif
+p023-t148	*			indicateur:taux-de-sortie-du-rsa-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 unite:pourcentage
+p023-t148	0:2	4.1		edition:2013 exercice:2011 publication:plr statut:realisation
+p023-t148	0:3	3.9		edition:2013 exercice:2012 publication:plr statut:realisation
+p023-t148	0:4	4.3		edition:2013 exercice:2013 publication:plf statut:prevision
+p023-t148	0:5	4.3		edition:2014 exercice:2013 publication:plf statut:prevision
+p023-t148	0:6	3.5		edition:2013 exercice:2013 publication:plr statut:realisation
+p023-t148	0:7	5		edition:2013 exercice:2015 publication:plf statut:objectif
+p098-t575	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans point-de-vue:usager programme:p157
 p098-t575	3:2	2.4		edition:2013 exercice:2011 publication:plr statut:realisation
 p098-t575	3:3	1.6		edition:2013 exercice:2012 publication:plr statut:realisation
 p098-t575	3:4	1.7		edition:2013 exercice:2013 publication:plf statut:prevision

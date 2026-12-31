@@ -303,6 +303,55 @@ p014-t239	59:2	70828762
 p014-t239	59:3	67269621		
 p014-t239	59:4	70828762		
 p014-t239	59:5	67269541		
+p025-t178	*			edition:2024 point-de-vue:citoyen programme:p102 publication:plr unite:pourcentage
+p025-t178	*:2			exercice:2022 statut:realisation
+p025-t178	*:3			exercice:2023 statut:realisation
+p025-t178	*:4			exercice:2024 statut:objectif
+p025-t178	*:5			exercice:2024 statut:realisation
+p025-t178	0:*			indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-donnees-administratives
+p025-t178	1:*			indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-donnees-administratives
+p025-t178	2:*			indicateur:taux-de-retour-a-l-emploi-des-demandeurs-d-emploi-de-longue-duree-donnees-administratives
+p025-t178	3:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-donnees-administratives
+p025-t178	4:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-donnees-administratives
+p025-t178	5:*			indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-administratives
+p025-t178	6:*			indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-donnees-administratives
+p025-t178	7:*			indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-donnees-administratives
+p025-t178	8:*			indicateur:taux-de-retour-a-l-emploi-des-femmes-donnees-administratives
+p025-t178	0:2	9.1		
+p025-t178	0:3	8.9		
+p025-t178	0:4	8.7		
+p025-t178	0:5	8.8		
+p025-t178	1:2	37		
+p025-t178	1:3	35		
+p025-t178	1:5	35		
+p025-t178	2:2	7.4		
+p025-t178	2:3	7.2		
+p025-t178	2:4	6.9		
+p025-t178	2:5	7		
+p025-t178	3:2	3.7		
+p025-t178	3:3	3.5		
+p025-t178	3:4	3.4		
+p025-t178	3:5	3.5		
+p025-t178	4:2	5.6		
+p025-t178	4:3	5.7		
+p025-t178	4:4	5.6		
+p025-t178	4:5	5.6		
+p025-t178	5:2	4.5		
+p025-t178	5:3	4.3		
+p025-t178	5:4	4.3		
+p025-t178	5:5	4.2		
+p025-t178	6:2	7.8		
+p025-t178	6:3	7.6		
+p025-t178	6:4	7.4		
+p025-t178	6:5	7.6		
+p025-t178	7:2	13.6		
+p025-t178	7:3	12.6		
+p025-t178	7:4	12.8		
+p025-t178	7:5	12.9		
+p025-t178	8:2	8.8		
+p025-t178	8:3	8.6		
+p025-t178	8:4	8.3		
+p025-t178	8:5	8.4		
 p037-t244	*			budget:budget-general exercice:2024 grandeur:ae unite:euro
 p037-t244	*:2			titre:t3
 p037-t244	*:3			titre:t5

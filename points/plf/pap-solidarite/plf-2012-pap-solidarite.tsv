@@ -1,0 +1,15 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2012 mission:solidarite-insertion-et-egalite-des-chances publication:plf unite:pourcentage
+p013-t332	0:2	8		exercice:2012 indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite statut:prevision
+p032-t624	*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite programme:p304
+p032-t624	0:2	8.1		exercice:2009 statut:realisation
+p032-t624	0:3	7.2		exercice:2010 statut:realisation
+p032-t624	0:5	7.5		exercice:2011 statut:prevision
+p032-t624	0:6	8		exercice:2012 statut:prevision
+p032-t624	0:7	8.5		comparateur:superieur-ou-egal exercice:2013 statut:objectif
+p033-t386	*			indicateur:taux-de-sortie-du-rsa-pour-depassement-de-ressources point-de-vue:citoyen programme:p304
+p033-t386	0:2	5.8		exercice:2009 statut:realisation
+p033-t386	0:3	4.7		exercice:2010 statut:realisation
+p033-t386	0:5	5.2		exercice:2011 statut:prevision
+p033-t386	0:6	5.7		exercice:2012 statut:prevision
+p033-t386	0:7	6.2		comparateur:superieur-ou-egal exercice:2013 statut:objectif

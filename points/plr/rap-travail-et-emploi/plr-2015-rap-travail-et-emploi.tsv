@@ -254,6 +254,60 @@ p012-t231	62:2	150000000
 p012-t231	62:4	150000000		
 p012-t231	63:2	126000000		
 p012-t231	63:4	126000000		
+p027-t308	*			point-de-vue:citoyen programme:p102 unite:pourcentage
+p027-t308	*:2			edition:2015 exercice:2013 publication:plr statut:realisation
+p027-t308	*:3			edition:2015 exercice:2014 publication:plr statut:realisation
+p027-t308	*:4			edition:2015 exercice:2015 publication:plf statut:prevision
+p027-t308	*:5			edition:2016 exercice:2015 publication:plf statut:prevision
+p027-t308	*:6			edition:2015 exercice:2015 publication:plr statut:realisation
+p027-t308	*:7			edition:2015 exercice:2017 publication:plf statut:objectif
+p027-t308	0:*			indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics
+p027-t308	1:*			indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics
+p027-t308	2:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa
+p027-t308	3:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans
+p027-t308	4:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass
+p027-t308	5:*			indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes
+p027-t308	6:*			indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-zus
+p027-t308	0:2	3.9		
+p027-t308	0:3	3.6		
+p027-t308	0:4	4.7		
+p027-t308	0:5	4		
+p027-t308	0:6	3.4		
+p027-t308	0:7	5		
+p027-t308	1:2	2.5		
+p027-t308	1:3	2.4		
+p027-t308	1:4	2.8		
+p027-t308	1:5	2.6		
+p027-t308	1:6	2.3		
+p027-t308	1:7	3		
+p027-t308	2:2	3		
+p027-t308	2:3	2.7		
+p027-t308	2:4	3.5		
+p027-t308	2:6	2.5		
+p027-t308	2:7	3.7		
+p027-t308	3:2	2		
+p027-t308	3:3	1.7		
+p027-t308	3:4	2.4		
+p027-t308	3:5	2		
+p027-t308	3:6	1.6		
+p027-t308	3:7	2.6		
+p027-t308	4:2	1.1		
+p027-t308	4:3	0.9		
+p027-t308	4:4	1.4		
+p027-t308	4:6	0.9		
+p027-t308	4:7	1.6		
+p027-t308	5:2	1.7		
+p027-t308	5:3	1.6		
+p027-t308	5:4	1.9		
+p027-t308	5:5	1.8		
+p027-t308	5:6	1.4		
+p027-t308	5:7	2.1		
+p027-t308	6:2	3.1		
+p027-t308	6:3	2.9		
+p027-t308	6:4	3.6		
+p027-t308	6:5	3.2		
+p027-t308	6:6	2.7		
+p027-t308	6:7	3.8		
 p036-t255	*			budget:budget-general exercice:2015 grandeur:ae unite:euro
 p036-t255	*:2			titre:t3
 p036-t255	*:3			titre:t6

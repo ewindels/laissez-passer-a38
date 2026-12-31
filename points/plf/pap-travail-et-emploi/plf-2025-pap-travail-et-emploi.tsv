@@ -346,6 +346,37 @@ p015-t239	129:2	22954942206
 p015-t239	129:5	22649222425		
 p015-t239	130:2	21479929506		
 p015-t239	130:5	21632987399		
+p026-t367	*			point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p026-t367	*:2			edition:2025 exercice:2022 statut:realisation
+p026-t367	*:3			edition:2025 exercice:2023 statut:realisation
+p026-t367	0:*			indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-donnees-administratives
+p026-t367	1:*			indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-donnees-administratives
+p026-t367	2:*			indicateur:taux-de-retour-a-l-emploi-des-demandeurs-d-emploi-de-longue-duree-donnees-administratives
+p026-t367	3:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-donnees-administratives
+p026-t367	4:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-donnees-administratives
+p026-t367	5:*			indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-administratives
+p026-t367	6:*			indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-donnees-administratives
+p026-t367	7:*			indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-donnees-administratives
+p026-t367	8:*			indicateur:taux-de-retour-a-l-emploi-des-femmes-donnees-administratives
+p026-t367	0:2	9.1		
+p026-t367	0:3	8.9		
+p026-t367	0:4	8.7		edition:2024 exercice:2024 statut:objectif
+p026-t367	1:2	37		
+p026-t367	1:3	35		
+p026-t367	2:2	7.4		
+p026-t367	2:3	7.2		
+p026-t367	3:2	3.7		
+p026-t367	3:3	3.5		
+p026-t367	4:2	5.6		
+p026-t367	4:3	5.7		
+p026-t367	5:2	4.5		
+p026-t367	5:3	4.3		
+p026-t367	6:2	7.8		
+p026-t367	6:3	7.6		
+p026-t367	7:2	13.6		
+p026-t367	7:3	12.6		
+p026-t367	8:2	8.8		
+p026-t367	8:3	8.6		
 p037-t266	*			budget:budget-general grandeur:ae unite:euro
 p037-t266	*:2			titre:t3
 p037-t266	*:3			titre:t6

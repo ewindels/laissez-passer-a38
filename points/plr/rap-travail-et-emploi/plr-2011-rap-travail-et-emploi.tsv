@@ -1,6 +1,6 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p012-t325	*			exercice:2011
+*	*			mission:travail-et-emploi
+p012-t325	*			budget:budget-general exercice:2011 unite:euro
 p012-t325	*:1			grandeur:ae
 p012-t325	*:2			grandeur:cp
 p012-t325	21:*			etape:execution
@@ -8,6 +8,7 @@ p012-t325	21:1	12284894247
 p012-t325	21:2	11745570862		
 p012-t325	22:1	12969219699		
 p012-t325	22:2	12079759153		
+p013-t230	*			budget:budget-general unite:euro
 p013-t230	*:2			exercice:2010 grandeur:ae maquette:2011
 p013-t230	*:3			exercice:2011 grandeur:ae
 p013-t230	*:4			exercice:2010 grandeur:cp maquette:2011
@@ -198,7 +199,7 @@ p013-t230	38:2	9155583
 p013-t230	38:3	8602546		
 p013-t230	38:4	9640547		
 p013-t230	38:5	10098159		
-p020-t254	*			exercice:2011 grandeur:ae
+p020-t254	*			budget:budget-general exercice:2011 grandeur:ae unite:euro
 p020-t254	*:3			titre:t3
 p020-t254	*:4			etape:execution titre:t5
 p020-t254	*:5			titre:t6
@@ -269,7 +270,7 @@ p020-t254	16:3	1643771261		etape:execution
 p020-t254	16:4	-4586		
 p020-t254	16:5	5102941753		etape:execution
 p020-t254	16:6	6746708428		etape:execution
-p021-t254	*			exercice:2011 grandeur:cp
+p021-t254	*			budget:budget-general exercice:2011 grandeur:cp unite:euro
 p021-t254	*:3			titre:t3
 p021-t254	*:4			etape:execution titre:t5
 p021-t254	*:5			titre:t6
@@ -340,7 +341,7 @@ p021-t254	16:3	1625859779		etape:execution
 p021-t254	16:4	0		
 p021-t254	16:5	4695610684		etape:execution
 p021-t254	16:6	6321470463		etape:execution
-p022-t255	*			exercice:2010 grandeur:ae maquette:2011
+p022-t255	*			budget:budget-general exercice:2010 grandeur:ae maquette:2011 unite:euro
 p022-t255	*:3			titre:t3
 p022-t255	*:4			titre:t6
 p022-t255	*:5			etape:lfi
@@ -407,7 +408,7 @@ p022-t255	12:6	5858685500		etape:lfi fonds-de-concours:inclus
 p022-t255	13:3	1660799995		
 p022-t255	13:4	5791629284		
 p022-t255	13:6	7452429279		
-p022-t524	*			exercice:2010 grandeur:cp maquette:2011
+p022-t524	*			budget:budget-general exercice:2010 grandeur:cp maquette:2011 unite:euro
 p022-t524	*:3			titre:t3
 p022-t524	*:4			titre:t6
 p022-t524	*:5			etape:lfi
@@ -474,7 +475,38 @@ p022-t524	12:6	5903445500		etape:lfi fonds-de-concours:inclus
 p022-t524	13:3	1652644722		
 p022-t524	13:4	5801952185		
 p022-t524	13:6	7454596907		
-p045-t221	*			exercice:2011
+p030-t256	*			edition:2011 point-de-vue:citoyen programme:p102 unite:pourcentage
+p030-t256	*:2			exercice:2009 publication:plr statut:realisation
+p030-t256	*:3			exercice:2010 publication:plr statut:realisation
+p030-t256	*:4			exercice:2011 publication:plf statut:prevision
+p030-t256	*:5			exercice:2011 publication:plr statut:prevision
+p030-t256	*:6			exercice:2011 publication:plr statut:realisation
+p030-t256	*:7			exercice:2013 publication:plf statut:objectif
+p030-t256	0:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa
+p030-t256	1:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans
+p030-t256	0:2	3.8		
+p030-t256	0:3	3.6		
+p030-t256	0:6	3.4		
+p030-t256	1:2	2.8		
+p030-t256	1:3	2.4		
+p030-t256	1:6	2.3		
+p030-t256	2:2	1.5		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass
+p030-t256	2:3	1.1		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass
+p030-t256	2:4	1.2		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass-donnees-brutes
+p030-t256	2:5	1.4		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass-donnees-brutes
+p030-t256	2:6	1.1		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass
+p030-t256	2:7	1.5		indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass-donnees-brutes
+p030-t256	3:2	2.3		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes
+p030-t256	3:3	2.1		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes
+p030-t256	3:4	3		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-brutes
+p030-t256	3:5	3		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-brutes
+p030-t256	3:6	1.9		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes
+p030-t256	3:7	3.5		indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-brutes
+p030-t256	4:2	3.7		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-zus
+p030-t256	4:3	3.7		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-zus
+p030-t256	4:5	4		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-zus-donnees-brutes
+p030-t256	4:6	3.7		indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-zus
+p045-t221	*			budget:budget-general exercice:2011 unite:euro
 p045-t221	*:4			grandeur:ae titre:hors-t2
 p045-t221	*:5			grandeur:ae
 p045-t221	*:7			grandeur:cp titre:hors-t2
@@ -549,7 +581,7 @@ p045-t221	15:4	6746708428
 p045-t221	15:5	6746708428		
 p045-t221	15:7	6321470463		
 p045-t221	15:8	6321470463		
-p104-t254	*			exercice:2011 grandeur:ae
+p104-t254	*			budget:budget-general exercice:2011 grandeur:ae unite:euro
 p104-t254	*:3			titre:t3
 p104-t254	*:4			etape:execution titre:t5
 p104-t254	*:5			titre:t6
@@ -642,7 +674,7 @@ p104-t254	22:3	64386752		etape:execution
 p104-t254	22:4	-3108		
 p104-t254	22:5	4520165513		etape:execution
 p104-t254	22:6	4584549157		etape:execution
-p105-t254	*			exercice:2011 grandeur:cp
+p105-t254	*			budget:budget-general exercice:2011 grandeur:cp unite:euro
 p105-t254	*:3			titre:t3
 p105-t254	*:4			etape:execution titre:t5
 p105-t254	*:5			titre:t6
@@ -735,7 +767,7 @@ p105-t254	22:3	48354532		etape:execution
 p105-t254	22:4	0		
 p105-t254	22:5	4561234010		etape:execution
 p105-t254	22:6	4609588542		etape:execution
-p106-t255	*			exercice:2010 grandeur:ae maquette:2011
+p106-t255	*			budget:budget-general exercice:2010 grandeur:ae maquette:2011 unite:euro
 p106-t255	*:3			titre:t3
 p106-t255	*:4			titre:t6
 p106-t255	*:5			etape:lfi
@@ -823,7 +855,7 @@ p106-t255	18:6	4668511006		etape:lfi fonds-de-concours:inclus
 p106-t255	19:3	-1621735		
 p106-t255	19:4	5947683225		
 p106-t255	19:6	5946061490		
-p107-t254	*			exercice:2010 grandeur:cp maquette:2011
+p107-t254	*			budget:budget-general exercice:2010 grandeur:cp maquette:2011 unite:euro
 p107-t254	*:3			titre:t3
 p107-t254	*:4			titre:t6
 p107-t254	*:5			etape:lfi
@@ -911,7 +943,7 @@ p107-t254	18:6	4668511006		etape:lfi fonds-de-concours:inclus
 p107-t254	19:3	29699162		
 p107-t254	19:4	5815662180		
 p107-t254	19:6	5845361342		
-p129-t221	*			exercice:2011
+p129-t221	*			budget:budget-general exercice:2011 unite:euro
 p129-t221	*:4			grandeur:ae titre:hors-t2
 p129-t221	*:5			grandeur:ae
 p129-t221	*:7			grandeur:cp titre:hors-t2
@@ -1016,7 +1048,7 @@ p129-t221	21:4	4584549157
 p129-t221	21:5	4584549157		
 p129-t221	21:7	4609588542		
 p129-t221	21:8	4609588542		
-p180-t254	*			exercice:2011 grandeur:ae
+p180-t254	*			budget:budget-general exercice:2011 grandeur:ae unite:euro
 p180-t254	*:3			titre:t3
 p180-t254	*:4			etape:execution titre:t5
 p180-t254	*:5			titre:t6
@@ -1066,7 +1098,7 @@ p180-t254	13:3	27630112		etape:execution
 p180-t254	13:4	760800		
 p180-t254	13:5	87011484		etape:execution
 p180-t254	13:6	115402396		etape:execution
-p180-t525	*			exercice:2011 grandeur:cp
+p180-t525	*			budget:budget-general exercice:2011 grandeur:cp unite:euro
 p180-t525	*:3			titre:t3
 p180-t525	*:4			etape:execution titre:t5
 p180-t525	*:5			titre:t6
@@ -1116,7 +1148,7 @@ p180-t525	13:3	23601011		etape:execution
 p180-t525	13:4	500979		
 p180-t525	13:5	42480962		etape:execution
 p180-t525	13:6	66582952		etape:execution
-p181-t255	*			exercice:2010 grandeur:ae maquette:2011
+p181-t255	*			budget:budget-general exercice:2010 grandeur:ae maquette:2011 unite:euro
 p181-t255	*:3			titre:t2
 p181-t255	*:4			titre:t3
 p181-t255	*:5			etape:execution titre:t5
@@ -1164,7 +1196,7 @@ p181-t255	7:4	22661325		etape:execution
 p181-t255	7:5	614111		
 p181-t255	7:6	20233801		etape:execution
 p181-t255	7:8	43509265		etape:execution
-p181-t441	*			exercice:2010 grandeur:cp maquette:2011
+p181-t441	*			budget:budget-general exercice:2010 grandeur:cp maquette:2011 unite:euro
 p181-t441	*:3			titre:t2
 p181-t441	*:4			titre:t3
 p181-t441	*:5			etape:execution titre:t5
@@ -1212,7 +1244,7 @@ p181-t441	7:4	25443801		etape:execution
 p181-t441	7:5	656298		
 p181-t441	7:6	44323924		etape:execution
 p181-t441	7:8	70424051		etape:execution
-p199-t221	*			exercice:2011
+p199-t221	*			budget:budget-general exercice:2011 unite:euro
 p199-t221	*:4			grandeur:ae titre:hors-t2
 p199-t221	*:5			grandeur:ae
 p199-t221	*:7			grandeur:cp titre:hors-t2
@@ -1267,7 +1299,7 @@ p199-t221	12:4	115402396
 p199-t221	12:5	115402396		
 p199-t221	12:7	66582952		
 p199-t221	12:8	66582952		
-p222-t254	*			exercice:2011 grandeur:ae
+p222-t254	*			budget:budget-general exercice:2011 grandeur:ae unite:euro
 p222-t254	*:3			titre:t2
 p222-t254	*:4			titre:t3
 p222-t254	*:5			titre:t5
@@ -1339,7 +1371,7 @@ p222-t254	16:4	240902879
 p222-t254	16:5	9930148		
 p222-t254	16:6	838080		
 p222-t254	16:7	838234266		
-p223-t254	*			exercice:2011 grandeur:cp
+p223-t254	*			budget:budget-general exercice:2011 grandeur:cp unite:euro
 p223-t254	*:3			titre:t2
 p223-t254	*:4			titre:t3
 p223-t254	*:5			titre:t5
@@ -1411,7 +1443,7 @@ p223-t254	16:4	152600469
 p223-t254	16:5	7887865		
 p223-t254	16:6	877412		
 p223-t254	16:7	747928905		
-p224-t255	*			exercice:2010 grandeur:ae maquette:2011
+p224-t255	*			budget:budget-general exercice:2010 grandeur:ae maquette:2011 unite:euro
 p224-t255	*:3			titre:t2
 p224-t255	*:4			titre:t3
 p224-t255	*:5			titre:t5
@@ -1481,7 +1513,7 @@ p224-t255	13:4	196316551
 p224-t255	13:5	4078206		
 p224-t255	13:6	15806375		
 p224-t255	13:8	804914230		
-p225-t254	*			exercice:2010 grandeur:cp maquette:2011
+p225-t254	*			budget:budget-general exercice:2010 grandeur:cp maquette:2011 unite:euro
 p225-t254	*:3			titre:t2
 p225-t254	*:4			titre:t3
 p225-t254	*:5			titre:t5
@@ -1551,7 +1583,7 @@ p225-t254	13:4	199130194
 p225-t254	13:5	8359790		
 p225-t254	13:6	19231576		
 p225-t254	13:8	815434658		
-p238-t221	*			exercice:2011
+p238-t221	*			budget:budget-general exercice:2011 unite:euro
 p238-t221	*:3			grandeur:ae titre:t2
 p238-t221	*:4			grandeur:ae titre:hors-t2
 p238-t221	*:5			grandeur:ae

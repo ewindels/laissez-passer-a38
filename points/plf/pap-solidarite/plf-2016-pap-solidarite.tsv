@@ -1,5 +1,47 @@
 lieu	position	valeur	facteur	tags
 *	*			mission:solidarite-insertion-et-egalite-des-chances publication:plf
+p012-t190	*			point-de-vue:citoyen unite:pourcentage
+p012-t190	*:2			edition:2016 exercice:2013 statut:realisation
+p012-t190	*:3			edition:2016 exercice:2014 statut:realisation
+p012-t190	*:4			edition:2015 exercice:2015 statut:prevision
+p012-t190	*:5			edition:2016 exercice:2015 statut:prevision
+p012-t190	*:6			edition:2016 exercice:2016 statut:prevision
+p012-t190	*:7			edition:2016 exercice:2017 statut:objectif
+p012-t190	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p012-t190	1:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-reprend-une-activite-est-une-femme
+p012-t190	0:2	6.8		
+p012-t190	0:3	7		
+p012-t190	0:4	8		
+p012-t190	0:5	7.1		
+p012-t190	0:6	7.6		
+p012-t190	0:7	9		
+p012-t190	1:2	32.2		
+p012-t190	1:3	31.8		
+p012-t190	1:4	33.9		
+p012-t190	1:5	32.2		
+p012-t190	1:6	32.3		
+p012-t190	1:7	33.9		
+p031-t221	*			point-de-vue:citoyen programme:p304 unite:pourcentage
+p031-t221	*:2			edition:2016 exercice:2013 statut:realisation
+p031-t221	*:3			edition:2016 exercice:2014 statut:realisation
+p031-t221	*:4			edition:2015 exercice:2015 statut:prevision
+p031-t221	*:5			edition:2016 exercice:2015 statut:prevision
+p031-t221	*:6			edition:2016 exercice:2016 statut:prevision
+p031-t221	*:7			edition:2016 exercice:2017 statut:objectif
+p031-t221	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p031-t221	1:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-reprend-une-activite-est-une-femme
+p031-t221	0:2	6.8		
+p031-t221	0:3	7		
+p031-t221	0:4	8		
+p031-t221	0:5	7.1		
+p031-t221	0:6	7.6		
+p031-t221	0:7	9		
+p031-t221	1:2	32.2		
+p031-t221	1:3	31.8		
+p031-t221	1:4	33.9		
+p031-t221	1:5	32.2		
+p031-t221	1:6	32.3		
+p031-t221	1:7	33.9		
 p033-t427	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 unite:pourcentage
 p033-t427	0:2	3.5		edition:2016 exercice:2013 statut:realisation
 p033-t427	0:3	3.3		edition:2016 exercice:2014 statut:realisation

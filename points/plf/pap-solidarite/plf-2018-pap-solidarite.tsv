@@ -1,5 +1,47 @@
 lieu	position	valeur	facteur	tags
 *	*			mission:solidarite-insertion-et-egalite-des-chances publication:plf
+p011-t276	*			point-de-vue:citoyen unite:pourcentage
+p011-t276	*:2			edition:2018 exercice:2015 statut:realisation
+p011-t276	*:5			edition:2018 exercice:2017 statut:prevision
+p011-t276	*:6			edition:2018 exercice:2018 statut:prevision
+p011-t276	*:7			edition:2018 exercice:2020 statut:objectif
+p011-t276	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p011-t276	1:*			indicateur:part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme
+p011-t276	2:*			indicateur:taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite
+p011-t276	0:2	7		
+p011-t276	0:3	8.5		edition:2018 exercice:2016 statut:realisation
+p011-t276	0:4	9		edition:2017 exercice:2017 statut:prevision
+p011-t276	0:5	9		
+p011-t276	0:6	9.5		
+p011-t276	0:7	10.5		
+p011-t276	1:2	31.6		
+p011-t276	1:5	30.5		
+p011-t276	1:6	31		
+p011-t276	1:7	32		
+p011-t276	2:5	79		
+p011-t276	2:6	79.5		
+p011-t276	2:7	80.5		
+p028-t289	*			point-de-vue:citoyen programme:p304 unite:pourcentage
+p028-t289	*:2			edition:2018 exercice:2015 statut:realisation
+p028-t289	*:5			edition:2018 exercice:2017 statut:prevision
+p028-t289	*:6			edition:2018 exercice:2018 statut:prevision
+p028-t289	*:7			edition:2018 exercice:2020 statut:objectif
+p028-t289	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p028-t289	1:*			indicateur:part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme
+p028-t289	2:*			indicateur:taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite
+p028-t289	0:2	7		
+p028-t289	0:3	8.5		edition:2018 exercice:2016 statut:realisation
+p028-t289	0:4	9		edition:2017 exercice:2017 statut:prevision
+p028-t289	0:5	9		
+p028-t289	0:6	9.5		
+p028-t289	0:7	10.5		
+p028-t289	1:2	31.6		
+p028-t289	1:5	30.5		
+p028-t289	1:6	31		
+p028-t289	1:7	32		
+p028-t289	2:5	79		
+p028-t289	2:6	79.5		
+p028-t289	2:7	80.5		
 p030-t397	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 unite:pourcentage
 p030-t397	0:3	3.8		edition:2018 exercice:2016 statut:realisation
 p030-t397	0:4	3		edition:2017 exercice:2017 statut:prevision
