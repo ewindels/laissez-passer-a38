@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 73
+    tableau: p073-t358
+    cellule: [Assurance-vie, "2023 (semi-définitif) › Md€"]
+    imprime: "2 013"
+    correct: "2 113"
+    motif: "la part imprimée (31,1 %) ne correspond qu'à 2 113, rapportée au même total que les dépôts (1 983 pour 29,1 %) ; le PAP 2027 imprime 2 113 pour 31,1 % ; le total de la colonne (6132) reprend l'erreur"
 ---
 
 <!-- p. 1 -->

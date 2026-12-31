@@ -2414,11 +2414,15 @@ Sources des données : sous-indicateurs 1 et 2 : simulations à partir des écha
 <!-- tableau id=p088-t416 pages=88 -->
 - **Titre** : Évolution de la répartition de l’épargne des ménages :
 
-| Liquidités › Épargne contractuelle › Obligations › Actions et participations | Unité › Md€ (%) | 2013 définitif › 966 (24,1 %) › 221 (5,5 %) › 81 (2,0 %) › 926 (23,1 %) | 2014 semi-définitf › 966 (23,5 %) › 239 (5,8 %) › 76 (1,6 %) › 962 (23,4 %) | 2015 provisoire › 989 (23,0 %) › 262 (6,1 %) › 66 (1,5 %) › 1 014 (23,6 %) |
-| --- | --- | --- | --- | --- |
-| OPCVM généraux | Md€ (%) | 284 (7,1 %) | 274 (6,7 %) | 313 (7,3 %) |
-| Assurance-vie | Md€ (%) | 1 530 (38,2 %) | 1 591 (38,7 %) | 1 659 (38,5 %) |
-| Total | Md€ | 4 008 | 4 108 | 4 302 |
+|  | Unité | 2013 définitif › Md€ | 2013 définitif › % | 2014 semi-définitf › Md€ | 2014 semi-définitf › % | 2015 provisoire › Md€ | 2015 provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ (%) | 966 | 24,1 % | 966 | 23,5 % | 989 | 23,0 % |
+| Épargne contractuelle | Md€ (%) | 221 | 5,5 % | 239 | 5,8 % | 262 | 6,1 % |
+| Obligations | Md€ (%) | 81 | 2,0 % | 76 | 1,6 % | 66 | 1,5 % |
+| Actions et participations | Md€ (%) | 926 | 23,1 % | 962 | 23,4 % | 1 014 | 23,6 % |
+| OPCVM généraux | Md€ (%) | 284 | 7,1 % | 274 | 6,7 % | 313 | 7,3 % |
+| Assurance-vie | Md€ (%) | 1 530 | 38,2 % | 1 591 | 38,7 % | 1 659 | 38,5 % |
+| Total | Md€ | 4 008 |  | 4 108 |  | 4 302 |  |
 <!-- /tableau -->
 
 Commentaires techniques Les liquidités comprennent les dépôts transférables, les placements à vue, les livrets A, les livrets de développement durable, les livrets jeunes, les comptes épargne-logement ainsi que les livrets d’épargne populaire, les placements à échéance et les OPCVM monétaires. L’épargne contractuelle est constituée principalement des plans d’épargne-logement et des plans d’épargne populaire. Les actions et participations regroupent les actions, cotées ou non, et les parts sociales détenues en direct par les ménages. L’encours d’assurance-vie correspond aux droits nets des ménages sur les réserves techniques d’assurances-vie et de fonds de pension dans les comptes des assureurs et des mutuelles.

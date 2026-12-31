@@ -2970,11 +2970,15 @@ Parmi les produits d’épargne, on compte notamment :
 - sous-indicateur 5 : enquête patrimoine de l’INSEE 2010 - sous-indicateurs 6 et 7 : AFG (association française de gestion financière) - sous-indicateur 8 : Banque de France - sous-indicateur 9 : Direction du fonds d’épargne de la Caisse des dépôts et consignations Évolution de la répartition de l'épargne des ménages
 
 <!-- tableau id=p090-t494 pages=90 -->
-| Liquidités › Épargne contractuelle › Obligations › Actions et participations | Unité › Md€ (%) | 2009 Définitif › 867 (26,2%) › 203 (6,1%) › 61 (1,9%) › 661 (20%) | 2010 Semi-définitif › 871 (25,1%) › 209 (6%) › 54 (1,6%) › 721 (20,7%) | 2011 Provisoire › 920 (26,6%) › 211 (6,1%) › 52 (1,5%) › 642 (18,6%) |
-| --- | --- | --- | --- | --- |
-| OPCVM généraux | Md€ (%) | 228 (20%) | 242 (6,9%) | 235 (6,8%) |
-| Assurance-vie | Md€ (%) | 1 286 (38,9%) | 1 380 (39,7%) | 1 400 (40,5%) |
-| Total | Md€ | 3 306 | 3 478 | 3 460 |
+|  | Unité | 2009 Définitif › Md€ | 2009 Définitif › % | 2010 Semi-définitif › Md€ | 2010 Semi-définitif › % | 2011 Provisoire › Md€ | 2011 Provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ (%) | 867 | 26,2 % | 871 | 25,1 % | 920 | 26,6 % |
+| Épargne contractuelle | Md€ (%) | 203 | 6,1 % | 209 | 6 % | 211 | 6,1 % |
+| Obligations | Md€ (%) | 61 | 1,9 % | 54 | 1,6 % | 52 | 1,5 % |
+| Actions et participations | Md€ (%) | 661 | 20 % | 721 | 20,7 % | 642 | 18,6 % |
+| OPCVM généraux | Md€ (%) | 228 | 20 % | 242 | 6,9 % | 235 | 6,8 % |
+| Assurance-vie | Md€ (%) | 1 286 | 38,9 % | 1 380 | 39,7 % | 1 400 | 40,5 % |
+| Total | Md€ | 3 306 |  | 3 478 |  | 3 460 |  |
 <!-- /tableau -->
 
 Précisions méthodologiques Les liquidités comprennent les dépôts transférables, les placements à vue, les livrets A et Bleus, les livrets jeunes, les livrets de développement durable, les comptes épargne logement ainsi que les livrets d’épargne populaire, les placements à échéance et les OPCVM monétaires. L'épargne contractuelle est constituée principalement des plans d’épargne logement et des plans d’épargne populaire. Les actions et participations regroupent les actions, cotées ou non, et les parts sociales détenues en direct par les ménages. L’encours d’assurance-vie correspond aux droits nets des ménages sur les réserves techniques d'assurances-vie et de fonds de pension dans les comptes des assureurs et des mutuelles. Sources des données : comptes financiers trimestriels de la Banque de France

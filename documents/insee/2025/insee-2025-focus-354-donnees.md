@@ -147,59 +147,18 @@ Figure 2 – Taux de détention de produits financiers début 2024
 
 Figure 3 – Taux de détention par grand type d’actifs et endettement début 2024 selon les caractéristiques des ménages
 
-en %
-
-Caractéristiques des ménages
-
-Patrimoine financier
-
-Patrimoine immobilier¹
-
-Patrimoine professionnel
-
-Endettement
-
-Livret défiscalisé
-
-Livret soumis à l'impôt
-
-Assurance-vie
-
-Épargne logement
-
-Épargne retraite
-
-Valeurs mobilières
-
-Épargne salariale
-
-Ensemble
-
-Résidence principale¹
-
-Autres logements
-
-Ensemble
-
-Immobilier
-
-Prêts à la consommation
-
-Endettement professionnel
-
-Ensemble
-
 <!-- tableau id=p005-t006 feuille="Figure 3" plage=A6:Q24 -->
-- **Titre** : Âge de la personne de référence du ménage
+- **Unité** : en %
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Caractéristiques des ménages | Patrimoine financier › Livret défiscalisé | Patrimoine financier › Livret soumis à l'impôt | Patrimoine financier › Assurance-vie | Patrimoine financier › Épargne logement | Patrimoine financier › Épargne retraite | Patrimoine financier › Valeurs mobilières | Patrimoine financier › Épargne salariale | Patrimoine financier › Ensemble | Patrimoine immobilier¹ › Résidence principale¹ | Patrimoine immobilier¹ › Autres logements | Patrimoine immobilier¹ › Ensemble | Patrimoine professionnel | Endettement › Immobilier | Endettement › Prêts à la consommation | Endettement › Endettement professionnel | Endettement › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Moins de 30 ans | 91,4 | 3,7 | 25,7 | 25,2 | 8,3 | 9,7 | 18,4 | 94,4 | 17,2 | 8,8 | 22,9 | 9,8 | 17,2 | 28,9 | 0,8 | 40,7 |
-| 30-39 ans | 88,5 | 6,5 | 34,2 | 25,6 | 16,7 | 16,3 | 22,4 | 91,4 | 47,7 | 16,4 | 52,7 | 14,7 | 49,6 | 30,8 | 1,5 | 66,2 |
-| 40-49 ans | 90,1 | 8,1 | 40,0 | 26,0 | 26,4 | 19,2 | 23,6 | 92,7 | 57,0 | 19,5 | 61,0 | 18,3 | 51,3 | 32,6 | 3,0 | 67,3 |
-| 50-59 ans | 85,3 | 8,2 | 42,7 | 31,1 | 29,5 | 18,8 | 22,7 | 89,9 | 61,6 | 25,1 | 66,1 | 20,4 | 40,9 | 30,7 | 2,6 | 58,4 |
-| 60-69 ans | 83,8 | 8,3 | 45,0 | 28,5 | 19,2 | 17,1 | 10,8 | 89,0 | 63,1 | 23,9 | 66,4 | 15,7 | 20,2 | 20,0 | 0,8 | 36,0 |
-| 70 ans ou plus | 83,7 | 7,9 | 50,8 | 24,9 | 11,1 | 19,1 | 2,4 | 88,3 | 71,3 | 22,1 | 73,9 | 11,5 | 6,1 | 11,4 | 0,1 | 15,9 |
+| Âge de la personne de référence du ménage |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Moins de 30 ans | 91,4 | 3,7 | 25,7 | 25,2 | 8,3 | 9,7 | 18,4 | 94,4 | 17,2 | 8,8 | 22,9 | 9,8 | 17,2 | 28,9 | 0,8 | 40,7 |
+| › 30-39 ans | 88,5 | 6,5 | 34,2 | 25,6 | 16,7 | 16,3 | 22,4 | 91,4 | 47,7 | 16,4 | 52,7 | 14,7 | 49,6 | 30,8 | 1,5 | 66,2 |
+| › 40-49 ans | 90,1 | 8,1 | 40,0 | 26,0 | 26,4 | 19,2 | 23,6 | 92,7 | 57,0 | 19,5 | 61,0 | 18,3 | 51,3 | 32,6 | 3,0 | 67,3 |
+| › 50-59 ans | 85,3 | 8,2 | 42,7 | 31,1 | 29,5 | 18,8 | 22,7 | 89,9 | 61,6 | 25,1 | 66,1 | 20,4 | 40,9 | 30,7 | 2,6 | 58,4 |
+| › 60-69 ans | 83,8 | 8,3 | 45,0 | 28,5 | 19,2 | 17,1 | 10,8 | 89,0 | 63,1 | 23,9 | 66,4 | 15,7 | 20,2 | 20,0 | 0,8 | 36,0 |
+| › 70 ans ou plus | 83,7 | 7,9 | 50,8 | 24,9 | 11,1 | 19,1 | 2,4 | 88,3 | 71,3 | 22,1 | 73,9 | 11,5 | 6,1 | 11,4 | 0,1 | 15,9 |
 | Catégorie socioprofessionelle de la personne de référence du ménage |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Agriculteur | 97,5 | 22,6 | 56,2 | 47,2 | 44,8 | 28,6 | 6,8 | 98,7 | 84,8 | 37,6 | 88,6 | 94,0 | 50,1 | 24,9 | 25,9 | 68,7 |
 | › Artisan, commerçant, chef d'entreprise | 84,5 | 7,9 | 41,8 | 28,0 | 31,2 | 26,3 | 15,5 | 91,1 | 71,7 | 32,3 | 74,8 | 76,8 | 53,1 | 26,5 | 10,4 | 66,4 |
@@ -212,7 +171,7 @@ Ensemble
 | › Retraité ancien cadre ou profession libérale | 91,1 | 16,2 | 67,6 | 34,0 | 28,2 | 36,9 | 10,0 | 96,5 | 89,2 | 40,8 | 90,6 | 13,4 | 15,1 | 16,8 | 0,3 | 27,8 |
 | › Retraité ancien autre salarié | 84,2 | 5,3 | 43,6 | 24,1 | 8,5 | 12,6 | 4,1 | 88,2 | 63,7 | 15,5 | 66,4 | 9,8 | 9,3 | 14,0 | 0,1 | 21,2 |
 | › Autre inactif n’ayant jamais travaillé | 68,1 | 2,4 | 21,8 | 7,0 | 2,9 | 2,9 | 2,2 | 75,6 | 16,9 | 5,5 | 18,0 | 5,6 | 6,4 | 18,2 | 1,1 | 22,7 |
-| › Ensemble | 86,5 | 7,5 | 41,7 | 27,0 | 19,1 | 17,4 | 15,6 | 90,5 | 57,2 | 20,5 | 61,2 | 15,3 | 30,0 | 24,5 | 1,4 | 45,6 |
+| Ensemble | 86,5 | 7,5 | 41,7 | 27,0 | 19,1 | 17,4 | 15,6 | 90,5 | 57,2 | 20,5 | 61,2 | 15,3 | 30,0 | 24,5 | 1,4 | 45,6 |
 <!-- /tableau -->
 
 Erratum : Le 10 décembre 2025, les chiffres relatifs à l’endettement ont été corrigés à la suite de la détection d’une erreur.
@@ -277,85 +236,18 @@ Source : Insee, enquêtes Patrimoine 2009-2010, 2014-2015 et enquêtes Histoire 
 
 Tableau complémentaire 2 – Taux de détention d’actifs patrimoniaux et endettement début 2024 selon les caractéristiques des ménages
 
-Caractéristiques des ménages
-
-Patrimoine financier
-
-Patrimoine immobilier²
-
-Patrimoine professionnel
-
-Endettement
-
-Livrets d’épargne
-
-Assurance-vie
-
-Épargne logement
-
-Épargne retraite
-
-Valeurs mobilières
-
-Épargne salariale
-
-Autres produits financiers¹
-
-Ensemble
-
-Résidence principale²
-
-Autres logements
-
-Ensemble
-
-Livrets défiscalisés
-
-Livret soumis à l'impôt
-
-Ensemble
-
-Plan épargne logement (PEL)
-
-Compte épargne logement (CEL)
-
-Ensemble
-
-Épargne retraite
-
-Plan d’épargne populaire (PEP)
-
-Ensemble
-
-Livret A ou Bleu
-
-LDDS
-
-LEP
-
-Livret jeune
-
-Ensemble
-
-Immobilier
-
-Prêts à la consommation
-
-Endettement professionnel
-
-Ensemble
-
 <!-- tableau id=p007-t008 feuille="Tableau complémentaire 2" plage=A8:AA32 -->
-- **Titre** : Âge de la personne de référence du ménage
+- **Unité** : en %
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Caractéristiques des ménages | Patrimoine financier › Livrets d’épargne › Livrets défiscalisés › Livret A ou Bleu | Patrimoine financier › Livrets d’épargne › Livrets défiscalisés › LDDS | Patrimoine financier › Livrets d’épargne › Livrets défiscalisés › LEP | Patrimoine financier › Livrets d’épargne › Livrets défiscalisés › Livret jeune | Patrimoine financier › Livrets d’épargne › Livrets défiscalisés › Ensemble | Patrimoine financier › Livrets d’épargne › Livret soumis à l'impôt | Patrimoine financier › Livrets d’épargne › Ensemble | Patrimoine financier › Assurance-vie | Patrimoine financier › Épargne logement › Plan épargne logement (PEL) | Patrimoine financier › Épargne logement › Compte épargne logement (CEL) | Patrimoine financier › Épargne logement › Ensemble | Patrimoine financier › Épargne retraite › Épargne retraite | Patrimoine financier › Épargne retraite › Plan d’épargne populaire (PEP) | Patrimoine financier › Épargne retraite › Ensemble | Patrimoine financier › Valeurs mobilières | Patrimoine financier › Épargne salariale | Patrimoine financier › Autres produits financiers¹ | Patrimoine financier › Ensemble | Patrimoine immobilier² › Résidence principale² | Patrimoine immobilier² › Autres logements | Patrimoine immobilier² › Ensemble | Patrimoine professionnel | Endettement › Immobilier | Endettement › Prêts à la consommation | Endettement › Endettement professionnel | Endettement › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Moins de 30 ans | 84,4 | 19,2 | 24,4 | 26,9 | 91,4 | 3,7 | 91,4 | 25,7 | 21,4 | 7,0 | 25,2 | 7,7 | 0,6 | 8,3 | 9,7 | 18,4 | 1,7 | 94,4 | 17,2 | 8,8 | 22,9 | 9,8 | 17,2 | 28,9 | 0,8 | 40,7 |
-| De 30 à 39 ans | 82,6 | 32,7 | 15,8 | 3,5 | 88,5 | 6,5 | 88,8 | 34,2 | 22,1 | 8,4 | 25,6 | 16,1 | 0,8 | 16,7 | 16,3 | 22,4 | 4,3 | 91,4 | 47,7 | 16,4 | 52,7 | 14,7 | 49,6 | 30,8 | 1,5 | 66,2 |
-| De 40 à 49 ans | 80,7 | 40,9 | 20,9 | 17,3 | 90,1 | 8,1 | 90,4 | 40,0 | 20,8 | 11,3 | 26,0 | 25,5 | 0,9 | 26,4 | 19,2 | 23,6 | 5,1 | 92,7 | 57,0 | 19,5 | 61,0 | 18,3 | 51,3 | 32,6 | 3,0 | 67,3 |
-| De 50 à 59 ans | 76,0 | 44,9 | 20,2 | 18,5 | 85,3 | 8,2 | 86,0 | 42,7 | 23,9 | 15,8 | 31,1 | 28,1 | 2,5 | 29,5 | 18,8 | 22,7 | 5,2 | 89,9 | 61,6 | 25,1 | 66,1 | 20,4 | 40,9 | 30,7 | 2,6 | 58,4 |
-| De 60 à 69 ans | 75,0 | 44,9 | 19,6 | 2,4 | 83,8 | 8,3 | 84,3 | 45,0 | 20,4 | 13,3 | 28,5 | 17,6 | 2,1 | 19,2 | 17,1 | 10,8 | 3,9 | 89,0 | 63,1 | 23,9 | 66,4 | 15,7 | 20,2 | 20,0 | 0,8 | 36,0 |
-| 70 ans ou plus | 74,9 | 43,3 | 26,9 | 0,2 | 83,7 | 7,9 | 83,9 | 50,8 | 19,9 | 9,3 | 24,9 | 9,6 | 2,2 | 11,1 | 19,1 | 2,4 | 1,5 | 88,3 | 71,3 | 22,1 | 73,9 | 11,5 | 6,1 | 11,4 | 0,1 | 15,9 |
+| Âge de la personne de référence du ménage |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Moins de 30 ans | 84,4 | 19,2 | 24,4 | 26,9 | 91,4 | 3,7 | 91,4 | 25,7 | 21,4 | 7,0 | 25,2 | 7,7 | 0,6 | 8,3 | 9,7 | 18,4 | 1,7 | 94,4 | 17,2 | 8,8 | 22,9 | 9,8 | 17,2 | 28,9 | 0,8 | 40,7 |
+| › De 30 à 39 ans | 82,6 | 32,7 | 15,8 | 3,5 | 88,5 | 6,5 | 88,8 | 34,2 | 22,1 | 8,4 | 25,6 | 16,1 | 0,8 | 16,7 | 16,3 | 22,4 | 4,3 | 91,4 | 47,7 | 16,4 | 52,7 | 14,7 | 49,6 | 30,8 | 1,5 | 66,2 |
+| › De 40 à 49 ans | 80,7 | 40,9 | 20,9 | 17,3 | 90,1 | 8,1 | 90,4 | 40,0 | 20,8 | 11,3 | 26,0 | 25,5 | 0,9 | 26,4 | 19,2 | 23,6 | 5,1 | 92,7 | 57,0 | 19,5 | 61,0 | 18,3 | 51,3 | 32,6 | 3,0 | 67,3 |
+| › De 50 à 59 ans | 76,0 | 44,9 | 20,2 | 18,5 | 85,3 | 8,2 | 86,0 | 42,7 | 23,9 | 15,8 | 31,1 | 28,1 | 2,5 | 29,5 | 18,8 | 22,7 | 5,2 | 89,9 | 61,6 | 25,1 | 66,1 | 20,4 | 40,9 | 30,7 | 2,6 | 58,4 |
+| › De 60 à 69 ans | 75,0 | 44,9 | 19,6 | 2,4 | 83,8 | 8,3 | 84,3 | 45,0 | 20,4 | 13,3 | 28,5 | 17,6 | 2,1 | 19,2 | 17,1 | 10,8 | 3,9 | 89,0 | 63,1 | 23,9 | 66,4 | 15,7 | 20,2 | 20,0 | 0,8 | 36,0 |
+| › 70 ans ou plus | 74,9 | 43,3 | 26,9 | 0,2 | 83,7 | 7,9 | 83,9 | 50,8 | 19,9 | 9,3 | 24,9 | 9,6 | 2,2 | 11,1 | 19,1 | 2,4 | 1,5 | 88,3 | 71,3 | 22,1 | 73,9 | 11,5 | 6,1 | 11,4 | 0,1 | 15,9 |
 | Catégorie socioprofessionnelle de la personne de référence du ménage |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Agriculteur | 89,2 | 60,7 | 33,2 | 17,1 | 97,5 | 22,6 | 97,5 | 56,2 | 40,4 | 26,1 | 47,2 | 40,8 | 4,1 | 44,8 | 28,6 | 6,8 | 40,2 | 98,7 | 84,8 | 37,6 | 88,6 | 94,0 | 50,1 | 24,9 | 25,9 | 68,7 |
 | › Artisan, commerçant, chef d'entreprise | 76,9 | 45,6 | 12,7 | 11,5 | 84,5 | 7,9 | 84,8 | 41,8 | 20,5 | 12,7 | 28,0 | 31,1 | 1,1 | 31,2 | 26,3 | 15,5 | 17,9 | 91,1 | 71,7 | 32,3 | 74,8 | 76,8 | 53,1 | 26,5 | 10,4 | 66,4 |
@@ -374,7 +266,7 @@ Ensemble
 | › Couple sans enfant | 81,7 | 50,3 | 20,4 | 3,2 | 89,8 | 9,9 | 90,4 | 51,7 | 26,4 | 14,8 | 34,0 | 22,3 | 2,6 | 24,2 | 24,3 | 16,1 | 4,5 | 93,7 | 75,6 | 29,1 | 79,3 | 19,1 | 29,4 | 22,6 | 1,0 | 43,8 |
 | › Couple avec enfants | 85,8 | 42,1 | 18,6 | 22,2 | 91,4 | 8,1 | 91,6 | 43,7 | 26,4 | 13,6 | 31,8 | 28,0 | 0,9 | 28,4 | 21,1 | 28,5 | 6,2 | 94,4 | 70,9 | 25,8 | 74,5 | 22,1 | 59,4 | 36,7 | 3,4 | 75,0 |
 | › Autre type de ménage | 81,6 | 28,0 | 22,6 | 18,9 | 88,3 | 4,0 | 88,3 | 41,5 | 18,6 | 4,7 | 21,1 | 11,7 | 4,1 | 15,6 | 8,5 | 7,8 | 2,4 | 89,6 | 52,4 | 19,5 | 56,8 | 13,3 | 22,3 | 43,3 | 1,1 | 57,7 |
-| › Ensemble | 78,1 | 39,7 | 21,5 | 9,8 | 86,5 | 7,5 | 86,9 | 41,7 | 21,3 | 11,2 | 27,0 | 17,9 | 1,7 | 19,1 | 17,4 | 15,6 | 3,6 | 90,5 | 57,2 | 20,5 | 61,2 | 15,3 | 30,0 | 24,5 | 1,4 | 45,6 |
+| Ensemble | 78,1 | 39,7 | 21,5 | 9,8 | 86,5 | 7,5 | 86,9 | 41,7 | 21,3 | 11,2 | 27,0 | 17,9 | 1,7 | 19,1 | 17,4 | 15,6 | 3,6 | 90,5 | 57,2 | 20,5 | 61,2 | 15,3 | 30,0 | 24,5 | 1,4 | 45,6 |
 <!-- /tableau -->
 
 Erratum : Le 10 décembre 2025, les chiffres relatifs à l’endettement ont été corrigés à la suite de la détection d’une erreur.

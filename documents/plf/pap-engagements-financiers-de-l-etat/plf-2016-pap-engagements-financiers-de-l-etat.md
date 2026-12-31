@@ -2471,11 +2471,15 @@ Sources des données : sous-indicateurs 1 et 2 : simulations à partir des écha
 <!-- tableau id=p088-t294 pages=88 -->
 - **Titre** : Évolution de la répartition de l'épargne des ménages
 
-| Liquidités › Épargne contractuelle › Obligations › Actions et participations | Unité › Md€ (%) | 2012 définitif › 953 (24,8%) › 213 (5,5%) › 85 (2,2%) › 852 (22,5%) | 2013 semi-définitif › 966 (24,1%) › 221 (5,5%) › 81 (2,0%) › 926 (23,1%) | 2014 provisoire › 966 (23,5%) › 239 (5,8%) › 76 (1,6%) › 962 (23,4%) |
-| --- | --- | --- | --- | --- |
-| OPCVM généraux | Md€ (%) | 265 (6,9%) | 284 (7,1%) | 274 (6,7%) |
-| Assurance-vie | Md€ (%) | 1474 (38,4%) | 1530 (38,2%) | 1591 (38,7%) |
-| Total | Md€ | 3843 | 4008 | 4108 |
+|  | Unité | 2012 définitif › Md€ | 2012 définitif › % | 2013 semi-définitif › Md€ | 2013 semi-définitif › % | 2014 provisoire › Md€ | 2014 provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ (%) | 953 | 24,8 % | 966 | 24,1 % | 966 | 23,5 % |
+| Épargne contractuelle | Md€ (%) | 213 | 5,5 % | 221 | 5,5 % | 239 | 5,8 % |
+| Obligations | Md€ (%) | 85 | 2,2 % | 81 | 2,0 % | 76 | 1,6 % |
+| Actions et participations | Md€ (%) | 852 | 22,5 % | 926 | 23,1 % | 962 | 23,4 % |
+| OPCVM généraux | Md€ (%) | 265 | 6,9 % | 284 | 7,1 % | 274 | 6,7 % |
+| Assurance-vie | Md€ (%) | 1474 | 38,4 % | 1530 | 38,2 % | 1591 | 38,7 % |
+| Total | Md€ | 3843 |  | 4008 |  | 4108 |  |
 <!-- /tableau -->
 
 Précisions méthodologiques : Les liquidités comprennent les dépôts transférables, les placements à vue, les livrets A, les livrets de développement durable, les livrets jeunes, les comptes épargne-logement ainsi que les livrets d’épargne populaire, les placements à échéance et les OPCVM monétaires. L'épargne contractuelle est constituée principalement des plans d’épargne-logement et des plans d’épargne populaire. Les actions et participations regroupent les actions, cotées ou non, et les parts sociales détenues en direct par les ménages. L’encours d’assurance-vie correspond aux droits nets des ménages sur les réserves techniques d'assurances-vie et de fonds de pension dans les comptes des assureurs et des mutuelles.

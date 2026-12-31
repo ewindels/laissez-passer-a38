@@ -2828,11 +2828,15 @@ Parmi les produits d’épargne, on compte notamment :
 - sous-indicateur 4 : FFSA (fédération française des sociétés d'assurances) - sous-indicateur 5 : enquête patrimoine de l’INSEE 2010 - sous-indicateurs 6 et 7 : AFG (association française de gestion financière) - sous-indicateur 8 : Banque de France - sous-indicateur 9 : Direction du fonds d’épargne de la Caisse des dépôts et consignations Évolution de la répartition de l'épargne des ménages
 
 <!-- tableau id=p090-t448 pages=90 -->
-| Liquidités › Épargne contractuelle › Obligations › Actions et participations | Unité › Md€ (%) | 2010-définitif › 871 (25,1%) › 209 (6,0%) › 54 (1,6%) › 691 (19,7%) | 2011 semi définitif › 920 (26,5%) › 211 (6,1%) › 52 (1,5%) › 631 (18,1%) | 2012 Provisoire › 955 (26,1%) › 213 (5,8%) › 58 (1,6%) › 702 (19,2%) |
-| --- | --- | --- | --- | --- |
-| OPCVM généraux | Md€ (%) | 242 (6,9%) | 235 (6,8%) | 265 (7,2%) |
-| Assurance-vie | Md€ (%) | 1 409 (40,6%) | 1 429 (41,1%) | 1 469 (40,1%) |
-| Total | Md€ | 3 476 | 3 478 | 3 662 |
+|  | Unité | 2010-définitif › Md€ | 2010-définitif › % | 2011 semi définitif › Md€ | 2011 semi définitif › % | 2012 Provisoire › Md€ | 2012 Provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ (%) | 871 | 25,1 % | 920 | 26,5 % | 955 | 26,1 % |
+| Épargne contractuelle | Md€ (%) | 209 | 6,0 % | 211 | 6,1 % | 213 | 5,8 % |
+| Obligations | Md€ (%) | 54 | 1,6 % | 52 | 1,5 % | 58 | 1,6 % |
+| Actions et participations | Md€ (%) | 691 | 19,7 % | 631 | 18,1 % | 702 | 19,2 % |
+| OPCVM généraux | Md€ (%) | 242 | 6,9 % | 235 | 6,8 % | 265 | 7,2 % |
+| Assurance-vie | Md€ (%) | 1 409 | 40,6 % | 1 429 | 41,1 % | 1 469 | 40,1 % |
+| Total | Md€ | 3 476 |  | 3 478 |  | 3 662 |  |
 <!-- /tableau -->
 
 #### Précisions méthodologiques :

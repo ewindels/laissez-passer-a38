@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 84
+    tableau: p084-t172
+    imprime: "2016 provisoire"
+    correct: "2017 provisoire"
+    motif: "deux colonnes portent l'année 2016 ; le tableau donne 2015 définitif, 2016 semi-définitif puis l'année provisoire, 2017, comme dans les autres éditions"
 ---
 
 <!-- p. 1 -->
@@ -2159,15 +2164,15 @@ Livret A : Direction du fonds d’épargne de la Caisse des dépôts et consigna
 <!-- tableau id=p084-t172 pages=84 -->
 - **Titre** : Évolution de la répartition de l'épargne des ménages :
 
-|  | Unité | 2015 définitif | 2016 Semi-définitif | 2016 provisoire |
-| --- | --- | --- | --- | --- |
-| Liquidités | Md€ (%) | 989 (22,8 %) | 1014 (21,8 %) | 1062 (21,9 %) |
-| › Épargne contractuelle | Md€ (%) | 261 (6,0 %) | 279 (6,0 %) | 289 (6,0 %) |
-| ›› Obligations | Md€ (%) | 66 (1,5 %) | 64 (1,4 %) | 56 (1,2 %) |
-| ›› Actions et participations | Md€ (%) | 1037 (23,9 %) | 1113 (24,0 %) | 1205 (24,9 %) |
-| ››› OPCVM généraux | Md€ (%) | 320 (7,4 %) | 270 (5,8 %) | 305 (6,3 %) |
-| ››› Assurance-vie | Md€ (%) | 1665 (38,4 %) | 1905 (41,0 %) | 1928 (39,8 %) |
-| › Total | Md€ (%) | 4340 (100 %) | 4646 (100 %) | 4845 (100 %) |
+|  | Unité | 2015 définitif › Md€ | 2015 définitif › % | 2016 Semi-définitif › Md€ | 2016 Semi-définitif › % | 2016 provisoire › Md€ | 2016 provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ (%) | 989 | 22,8 % | 1014 | 21,8 % | 1062 | 21,9 % |
+| Épargne contractuelle | Md€ (%) | 261 | 6,0 % | 279 | 6,0 % | 289 | 6,0 % |
+| Obligations | Md€ (%) | 66 | 1,5 % | 64 | 1,4 % | 56 | 1,2 % |
+| Actions et participations | Md€ (%) | 1037 | 23,9 % | 1113 | 24,0 % | 1205 | 24,9 % |
+| OPCVM généraux | Md€ (%) | 320 | 7,4 % | 270 | 5,8 % | 305 | 6,3 % |
+| Assurance-vie | Md€ (%) | 1665 | 38,4 % | 1905 | 41,0 % | 1928 | 39,8 % |
+| Total | Md€ (%) | 4340 | 100 % | 4646 | 100 % | 4845 | 100 % |
 <!-- /tableau -->
 
 #### Commentaires techniques :
