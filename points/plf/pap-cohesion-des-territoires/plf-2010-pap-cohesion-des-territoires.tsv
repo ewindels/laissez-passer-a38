@@ -261,6 +261,11 @@ p058-t236	1:2	8700000
 p058-t236	1:3	8700000		
 p058-t236	2:2	5369700000		
 p058-t236	2:3	5369700000		
+p062-t355	*			edition:2010 exercice:2008 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p062-t355	0:1	1350000	1000	prestation:allocation-de-logement-familiale
+p062-t355	1:1	2344000	1000	prestation:allocation-de-logement-sociale
+p062-t355	2:1	2620000	1000	prestation:aide-personnalisee-au-logement
+p062-t355	3:1	6314000	1000	prestation:aides-personnelles-au-logement
 p067-t221	*			budget:budget-general etape:plf exercice:2010 unite:euro
 p067-t221	*:3			grandeur:ae titre:hors-t2
 p067-t221	*:4			grandeur:ae

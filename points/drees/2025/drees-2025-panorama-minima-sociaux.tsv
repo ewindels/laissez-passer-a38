@@ -16,6 +16,7 @@ p013-t079	9:*			prestation:allocation-temporaire-d-attente
 p013-t079	10:*			prestation:aide-a-la-vie-familiale-et-sociale
 p013-t079	11:*			prestation:allocation-equivalent-retraite
 p013-t079	13:*			prestation:minima-sociaux
+p013-t079	15:*			prestation:aides-personnelles-au-logement
 p013-t079	17:*			prestation:prime-d-activite
 p013-t079	0:1	1849700	1000	
 p013-t079	0:2	1840200	1000	
@@ -64,6 +65,10 @@ p013-t079	12:6	31625000000	1000000	prestation:minima-sociaux
 p013-t079	13:1	4196600	1000	
 p013-t079	13:2	4252000	1000	
 p013-t079	13:8	629		
+p013-t079	15:1	5871200	1000	mois:decembre
+p013-t079	15:2	5809400	1000	mois:decembre
+p013-t079	15:6	15624000000	1000000	
+p013-t079	15:8	226		
 p013-t079	17:1	4683700	1000	
 p013-t079	17:2	4812900	1000	
 p013-t079	17:6	10545000000	1000000	

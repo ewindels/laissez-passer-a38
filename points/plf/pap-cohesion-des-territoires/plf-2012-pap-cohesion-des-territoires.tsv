@@ -322,6 +322,11 @@ p062-t236	2:2	37000000
 p062-t236	2:3	37000000		
 p062-t236	3:2	5603134727		
 p062-t236	3:3	5603134727		
+p066-t353	*			edition:2012 exercice:2010 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p066-t353	0:1	1335000	1000	prestation:allocation-de-logement-familiale
+p066-t353	1:1	2353000	1000	prestation:allocation-de-logement-sociale
+p066-t353	2:1	2622000	1000	prestation:aide-personnalisee-au-logement
+p066-t353	3:1	6310000	1000	prestation:aides-personnelles-au-logement
 p072-t221	*			budget:budget-general etape:plf exercice:2012 unite:euro
 p072-t221	*:3			grandeur:ae titre:hors-t2
 p072-t221	*:4			grandeur:ae

@@ -364,6 +364,11 @@ p057-t286	3:3	12476400000
 p057-t286	3:4	0		
 p057-t286	3:5	12476400000		
 p057-t286	3:6	12476400000		
+p060-t559	*			edition:2021 exercice:2019 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p060-t559	0:1	1170000	1000	prestation:allocation-de-logement-familiale
+p060-t559	1:1	2417000	1000	prestation:allocation-de-logement-sociale
+p060-t559	2:1	2956000	1000	prestation:aide-personnalisee-au-logement
+p060-t559	3:1	6543000	1000	prestation:aides-personnelles-au-logement
 p077-t718	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
 p077-t718	*:2			edition:2021 exercice:2018 statut:realisation
 p077-t718	*:3			edition:2021 exercice:2019 statut:realisation

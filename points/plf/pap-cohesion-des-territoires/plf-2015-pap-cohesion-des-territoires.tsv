@@ -238,6 +238,11 @@ p055-t221	3:3	10985154015
 p055-t221	3:4	10985154015		
 p055-t221	3:6	10985154015		
 p055-t221	3:7	10985154015		
+p059-t424	*			edition:2015 exercice:2013 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p059-t424	0:1	1317000	1000	prestation:allocation-de-logement-familiale
+p059-t424	1:1	2405000	1000	prestation:allocation-de-logement-sociale
+p059-t424	2:1	2773000	1000	prestation:aide-personnalisee-au-logement
+p059-t424	3:1	6495000	1000	prestation:aides-personnelles-au-logement
 p075-t596	*			edition:2015 point-de-vue:citoyen programme:p135 publication:plf
 p075-t596	*:2			exercice:2012 statut:realisation
 p075-t596	*:3			exercice:2013 statut:realisation

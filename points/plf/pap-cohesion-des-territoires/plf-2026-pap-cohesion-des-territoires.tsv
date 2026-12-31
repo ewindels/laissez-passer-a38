@@ -351,6 +351,11 @@ p060-t238	2:3	16126135643
 p060-t238	2:4	0		
 p060-t238	2:5	16126135643		
 p060-t238	2:6	16126135643		
+p063-t600	*			edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:allocataire
+p063-t600	0:1	847000	1000	prestation:allocation-de-logement-familiale
+p063-t600	1:1	2163000	1000	prestation:allocation-de-logement-sociale
+p063-t600	2:1	2675000	1000	prestation:aide-personnalisee-au-logement
+p063-t600	3:1	5685000	1000	prestation:aides-personnelles-au-logement
 p075-t592	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
 p075-t592	*:2			edition:2026 exercice:2023 statut:realisation
 p075-t592	*:3			edition:2026 exercice:2024 statut:realisation

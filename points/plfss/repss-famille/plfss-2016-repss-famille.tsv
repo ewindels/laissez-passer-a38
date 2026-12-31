@@ -1,0 +1,79 @@
+lieu	position	valeur	facteur	tags
+p047-t073	*			edition:2016 grandeur:beneficiaires mois:decembre publication:plfss statut:realisation unite:allocataire
+p047-t073	*:1			exercice:2004
+p047-t073	*:2			exercice:2007
+p047-t073	*:3			exercice:2012
+p047-t073	*:4			exercice:2013
+p047-t073	*:5			exercice:2014
+p047-t073	0:*			prestation:aide-personnalisee-au-logement
+p047-t073	1:*			prestation:aide-personnalisee-au-logement statut-d-occupation:locataire
+p047-t073	2:*			prestation:aide-personnalisee-au-logement statut-d-occupation:proprietaire-occupant
+p047-t073	3:*			prestation:allocation-de-logement-familiale
+p047-t073	4:*			prestation:allocation-de-logement-familiale statut-d-occupation:locataire
+p047-t073	5:*			prestation:allocation-de-logement-familiale statut-d-occupation:proprietaire-occupant
+p047-t073	6:*			prestation:allocation-de-logement-sociale
+p047-t073	7:*			prestation:allocation-de-logement-sociale statut-d-occupation:locataire
+p047-t073	8:*			prestation:allocation-de-logement-sociale statut-d-occupation:proprietaire-occupant
+p047-t073	9:*			prestation:aides-personnelles-au-logement
+p047-t073	10:*			prestation:aides-personnelles-au-logement statut-d-occupation:locataire
+p047-t073	11:*			prestation:aides-personnelles-au-logement statut-d-occupation:proprietaire-occupant
+p047-t073	0:1	2586000	1000	
+p047-t073	0:2	2493000	1000	
+p047-t073	0:3	2711000	1000	
+p047-t073	0:4	2773000	1000	
+p047-t073	0:5	2804000	1000	
+p047-t073	1:1	2304000	1000	
+p047-t073	1:2	2304000	1000	
+p047-t073	1:3	2568000	1000	
+p047-t073	1:4	2637000	1000	
+p047-t073	1:5	2674000	1000	
+p047-t073	2:1	282000	1000	
+p047-t073	2:2	189000	1000	
+p047-t073	2:3	143000	1000	
+p047-t073	2:4	137000	1000	
+p047-t073	2:5	130000	1000	
+p047-t073	3:1	1234000	1000	
+p047-t073	3:2	1261000	1000	
+p047-t073	3:3	1315000	1000	
+p047-t073	3:4	1319000	1000	
+p047-t073	3:5	1321000	1000	
+p047-t073	4:1	904000	1000	
+p047-t073	4:2	947000	1000	
+p047-t073	4:3	1019000	1000	
+p047-t073	4:4	1033000	1000	
+p047-t073	4:5	1045000	1000	
+p047-t073	5:1	330000	1000	
+p047-t073	5:2	314000	1000	
+p047-t073	5:3	296000	1000	
+p047-t073	5:4	285000	1000	
+p047-t073	5:5	275000	1000	
+p047-t073	6:1	2234000	1000	
+p047-t073	6:2	2207000	1000	
+p047-t073	6:3	2349000	1000	
+p047-t073	6:4	2405000	1000	
+p047-t073	6:5	2417000	1000	
+p047-t073	7:1	2166000	1000	
+p047-t073	7:2	2145000	1000	
+p047-t073	7:3	2284000	1000	
+p047-t073	7:4	2340000	1000	
+p047-t073	7:5	2353000	1000	
+p047-t073	8:1	68000	1000	
+p047-t073	8:2	66000	1000	
+p047-t073	8:3	65000	1000	
+p047-t073	8:4	66000	1000	
+p047-t073	8:5	64000	1000	
+p047-t073	9:1	6054000	1000	
+p047-t073	9:2	5962000	1000	
+p047-t073	9:3	6375000	1000	
+p047-t073	9:4	6497000	1000	
+p047-t073	9:5	6541000	1000	
+p047-t073	10:1	5374000	1000	
+p047-t073	10:2	5397000	1000	
+p047-t073	10:3	5871000	1000	
+p047-t073	10:4	6010000	1000	
+p047-t073	10:5	6072000	1000	
+p047-t073	11:1	680000	1000	
+p047-t073	11:2	569000	1000	
+p047-t073	11:3	504000	1000	
+p047-t073	11:4	487000	1000	
+p047-t073	11:5	469000	1000	

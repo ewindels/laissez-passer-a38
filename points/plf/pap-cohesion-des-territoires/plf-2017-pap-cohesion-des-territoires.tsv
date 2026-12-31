@@ -245,6 +245,11 @@ p058-t224	3:2	15439300000
 p058-t224	3:3	15439300000		
 p058-t224	3:5	15439300000		
 p058-t224	3:6	15439300000		
+p061-t463	*			edition:2017 exercice:2015 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p061-t463	0:1	1299000	1000	prestation:allocation-de-logement-familiale
+p061-t463	1:1	2402000	1000	prestation:allocation-de-logement-sociale
+p061-t463	2:1	2819000	1000	prestation:aide-personnalisee-au-logement
+p061-t463	3:1	6520000	1000	prestation:aides-personnelles-au-logement
 p078-t182	*			point-de-vue:citoyen programme:p135 publication:plf
 p078-t182	*:2			edition:2017 exercice:2014 statut:realisation
 p078-t182	*:3			edition:2017 exercice:2015 statut:realisation

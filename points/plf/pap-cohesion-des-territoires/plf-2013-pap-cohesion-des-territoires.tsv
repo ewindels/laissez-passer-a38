@@ -295,6 +295,11 @@ p057-t221	3:3	4892699897
 p057-t221	3:4	4892699897		
 p057-t221	3:6	4892699897		
 p057-t221	3:7	4892699897		
+p060-t465	*			edition:2013 exercice:2011 grandeur:beneficiaires mois:decembre publication:plf statut:realisation unite:allocataire
+p060-t465	0:1	1332000	1000	prestation:allocation-de-logement-familiale
+p060-t465	1:1	2388000	1000	prestation:allocation-de-logement-sociale
+p060-t465	2:1	2681000	1000	prestation:aide-personnalisee-au-logement
+p060-t465	3:1	6401000	1000	prestation:aides-personnelles-au-logement
 p078-t659	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 point-de-vue:contribuable programme:p135 publication:plf unite:pourcentage
 p078-t659	0:2	36		edition:2013 exercice:2010 statut:realisation
 p078-t659	0:3	30		edition:2013 exercice:2011 statut:realisation
