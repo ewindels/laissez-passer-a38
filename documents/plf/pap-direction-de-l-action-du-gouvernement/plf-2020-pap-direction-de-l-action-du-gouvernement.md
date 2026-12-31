@@ -100,13 +100,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Direction de l'action du Gouvernement
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| DIRECTION DE L'ACTION DU GOUVERNEMENT Présentation de la programmation pluriannuelle 8 |
-| --- |
-| Récapitulation des crédits 11 |
-<!-- /tableau -->
+## DIRECTION DE L'ACTION DU GOUVERNEMENT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Direction de l'action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

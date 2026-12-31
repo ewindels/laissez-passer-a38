@@ -113,14 +113,16 @@ Récapitulation des crédits 8
 
 # Provision relative aux rémunérations publiques
 
-<!-- tableau id=p011-t275 pages=11 -->
-| PROGRAMME 551 |  |
-| --- | --- |
-| PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES |  |
-| › MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS |  |
-| › Présentation des crédits et des dépenses fiscales | 12 |
-| › Justification au premier euro | 15 |
-<!-- /tableau -->
+## PROGRAMME 551
+
+## PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
+
+## MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 12
+- Justification au premier euro — p. 15
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
@@ -204,14 +206,16 @@ La dotation « Provision relative aux rémunérations publiques» vise à permet
 
 # Dépenses accidentelles et imprévisibles
 
-<!-- tableau id=p017-t275 pages=17 -->
-| PROGRAMME 552 |  |
-| --- | --- |
-| DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES |  |
-| › MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS |  |
-| › Présentation des crédits et des dépenses fiscales | 18 |
-| › Justification au premier euro | 21 |
-<!-- /tableau -->
+## PROGRAMME 552
+
+## DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
+
+## MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->

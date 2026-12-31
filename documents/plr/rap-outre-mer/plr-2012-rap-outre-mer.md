@@ -98,11 +98,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Outre-mer
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| OUTRE-MER Bilan de la deuxième année de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 10 |
-<!-- /tableau -->
+## MISSION
+
+## OUTRE-MER
+
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Outre-mer Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->

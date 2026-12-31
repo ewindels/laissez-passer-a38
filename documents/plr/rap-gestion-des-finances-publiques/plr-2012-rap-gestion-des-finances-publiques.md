@@ -124,14 +124,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Gestion des finances publiques et des ressources humaines
 
-<!-- tableau id=p007-t291 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES |  |
-| --- | --- |
-| Bilan de la deuxième année de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 15 |
-<!-- /tableau -->
+## GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
+
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->

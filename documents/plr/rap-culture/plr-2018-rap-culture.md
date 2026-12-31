@@ -107,11 +107,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Culture
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| CULTURE Bilan de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 14 |
-<!-- /tableau -->
+## MISSION
+
+## CULTURE
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->

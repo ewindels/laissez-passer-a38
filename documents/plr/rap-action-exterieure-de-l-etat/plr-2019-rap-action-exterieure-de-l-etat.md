@@ -115,11 +115,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Action extérieure de l'État
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| ACTION EXTÉRIEURE DE L'ÉTAT Bilan de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 13 |
-<!-- /tableau -->
+## MISSION
+
+## ACTION EXTÉRIEURE DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

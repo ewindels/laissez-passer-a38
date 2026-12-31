@@ -637,18 +637,19 @@ Après une année 2005 marquée par un nouveau retournement de conjoncture pour 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2007 Chaîne française d’information internationale Programme n° 116 39 -->
 
-<!-- tableau id=p039-t132 pages=39 -->
-- **Titre** : PROGRAMME 116
+## PROGRAMME 116
 
-| CHAÎNE FRANÇAISE D’INFORMATION INTERNATIONALE |  |
-| --- | --- |
-| MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE |  |
-| Présentation stratégique du projet annuel de performances | 40 |
-| Présentation des crédits du programme et des dépenses fiscales associées | 41 |
-| Présentation du programme et des actions | 44 |
-| Objectifs et indicateurs de performance | 47 |
-| Justification au premier euro | 49 |
-<!-- /tableau -->
+## CHAÎNE FRANÇAISE D’INFORMATION INTERNATIONALE
+
+## MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 40
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 41
+- Présentation du programme et des actions — p. 44
+- Objectifs et indicateurs de performance — p. 47
+- Justification au premier euro — p. 49
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Chaîne française d’information internationale Programme n° 116 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

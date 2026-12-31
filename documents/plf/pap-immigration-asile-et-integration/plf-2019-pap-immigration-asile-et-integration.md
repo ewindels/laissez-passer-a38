@@ -96,14 +96,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Immigration, asile et intégration
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| IMMIGRATION, ASILE ET INTÉGRATION |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-<!-- /tableau -->
+## IMMIGRATION, ASILE ET INTÉGRATION
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Immigration, asile et intégration Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->

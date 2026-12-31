@@ -6528,16 +6528,16 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- p. 287 -->
 <!-- entete-page: PLF 2007 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 287 -->
 
-<!-- tableau id=p287-t157 pages=287 -->
-- **Titre** : PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+## PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
-| MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT |  |
-| --- | --- |
-| Présentation des crédits du programme et des dépenses fiscales associées | 288 |
-| Présentation du programme et des actions | 291 |
-| Objectifs et indicateurs de performance | 298 |
-| Justification au premier euro | 299 |
-<!-- /tableau -->
+## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
+
+<!-- sommaire -->
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 288
+- Présentation du programme et des actions — p. 291
+- Objectifs et indicateurs de performance — p. 298
+- Justification au premier euro — p. 299
+<!-- /sommaire -->
 
 <!-- p. 288 -->
 <!-- entete-page: 288 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLF 2007 -->

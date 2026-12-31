@@ -147,9 +147,12 @@ C’est devenu une nouvelle priorité, c’est une «  nouvelle frontière » po
 Une immense fierté ! Depuis 2004, l’Agence n’a cessé d’évoluer, de progresser, de gagner en compétence et en maturité dans ses rapports avec les entreprises du portefeuille et dans ses interventions dans la gouvernance. Elle a eu à gérer des situations particulièrement complexes et a renforcé la rationalité de l’intervention étatique dans la vie des entreprises à participations publiques. Elle a formalisé puis simplifié récemment sa doctrine d’investissement et professionnalisé les mesures de performance du portefeuille et les opérations de cessions, d’acquisitions ou de fusion dans lesquelles l’État actionnaire est impliqué. Ces progrès sont le fruit du travail, de l’engagement et des talents exceptionnels de toutes les équipes de l’APE depuis 15 ans. Je tiens à les en remercier chaleureusement.
 
 <!-- p. 8 -->
-<!-- entete-page: PRINCIPALES Énergie Industrie -->
 
-###### PARTICIPATIONS DE L’ÉTAT
+###### PRINCIPALES PARTICIPATIONS DE L’ÉTAT
+
+Énergie
+
+Industrie
 
 Services & Finance
 

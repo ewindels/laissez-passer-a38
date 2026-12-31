@@ -85,11 +85,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Remboursements et dégrèvements
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| REMBOURSEMENTS ET DÉGRÈVEMENTS Bilan de la deuxième année de la programmation pluriannuelle Récapitulation des crédits | 8 9 |
-<!-- /tableau -->
+## MISSION
+
+## REMBOURSEMENTS ET DÉGRÈVEMENTS
+
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 9
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Remboursements et dégrèvements Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->

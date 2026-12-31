@@ -105,11 +105,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Régimes sociaux et de retraite
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| RÉGIMES SOCIAUX ET DE RETRAITE Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 11 |
-<!-- /tableau -->
+## MISSION
+
+## RÉGIMES SOCIAUX ET DE RETRAITE
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Régimes sociaux et de retraite Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

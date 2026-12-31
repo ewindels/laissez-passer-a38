@@ -1806,14 +1806,16 @@ Les crédits consommés correspondent aux frais de gestion engagés par la CDC a
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
-<!-- tableau id=p059-t275 pages=59 -->
-| PROGRAMME 743 |  |
-| --- | --- |
-| PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS |  |
-| › MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS |  |
-| › Présentation des crédits et des dépenses fiscales | 62 |
-| › Justification au premier euro | 67 |
-<!-- /tableau -->
+## PROGRAMME 743
+
+## PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+
+## MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 62
+- Justification au premier euro — p. 67
+<!-- /sommaire -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->

@@ -543,11 +543,10 @@ Vincent Feuillette
 BILAN
 
 <!-- p. 32 -->
-<!-- entete-page: oici l’été venu. On pourrait se croire déjà en vacances, LES ÉTAPES -->
 
-V
+Voici l’été venu. On pourrait se croire déjà en vacances, se laisser gagner par la torpeur des beaux jours et ralentir. Mais l’atmosphère n’est pas du tout à l’oisiveté et notre Agence tourne à plein régime.
 
-se laisser gagner par la torpeur des beaux jours et ralentir. Mais l’atmosphère n’est pas du tout à l’oisiveté et notre Agence tourne à plein régime.
+LES ÉTAPES
 
 Le nouveau pacte territorial France Rénov’
 

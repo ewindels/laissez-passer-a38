@@ -1981,16 +1981,16 @@ Le financement de la « GRL » (« Pass-GRL » et « GRL2 ») est partagé entre
 
 # Urbanisme, territoires et amélioration de l'habitat
 
-<!-- tableau id=p071-t289 pages=71 -->
-- **Titre** : PROGRAMME 135
+## PROGRAMME 135
 
-| URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT |  |
-| --- | --- |
-| Objectifs et indicateurs de performance | 77 |
-| Présentation des crédits et des dépenses fiscales | 88 |
-| Justification au premier euro | 102 |
-| Opérateurs | 126 |
-<!-- /tableau -->
+## URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
+
+<!-- sommaire -->
+- Objectifs et indicateurs de performance — p. 77
+- Présentation des crédits et des dépenses fiscales — p. 88
+- Justification au premier euro — p. 102
+- Opérateurs — p. 126
+<!-- /sommaire -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

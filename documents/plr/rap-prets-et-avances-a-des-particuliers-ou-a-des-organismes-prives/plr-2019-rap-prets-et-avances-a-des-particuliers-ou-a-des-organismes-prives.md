@@ -109,14 +109,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION |  |
-| --- | --- |
-| PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS |  |
-| › Présentation du compte | 8 |
-| › Équilibre du compte et recettes | 9 |
-| › Récapitulation des crédits et des emplois | 11 |
-<!-- /tableau -->
+## MISSION
+
+## PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Équilibre du compte et recettes — p. 9
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -310,15 +311,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 # Prêts et avances pour le logement des agents de l'État
 
-<!-- tableau id=p015-t350 pages=15 -->
-- **Titre** : PROGRAMME 861
+## PROGRAMME 861
 
-| PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L'ÉTAT |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 16 |
-| Présentation des crédits | 17 |
-| Justification au premier euro | 19 |
-<!-- /tableau -->
+## PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits — p. 17
+- Justification au premier euro — p. 19
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 BILAN STRATÉGIQUE PLR 2019 -->
@@ -830,14 +831,15 @@ L’écart à la prévision de la LFI s’explique par la nature difficilement p
 
 # Prêts et avances pour le développement du commerce avec l'Iran
 
-<!-- tableau id=p033-t327 pages=33 -->
-| PROGRAMME 868 |  |
-| --- | --- |
-| PRÊTS ET AVANCES POUR LE DÉVELOPPEMENT DU COMMERCE AVEC L'IRAN |  |
-| › Bilan stratégique du rapport annuel de performances | 34 |
-| › Présentation des crédits | 35 |
-| › Justification au premier euro | 38 |
-<!-- /tableau -->
+## PROGRAMME 868
+
+## PRÊTS ET AVANCES POUR LE DÉVELOPPEMENT DU COMMERCE AVEC L'IRAN
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 34
+- Présentation des crédits — p. 35
+- Justification au premier euro — p. 38
+<!-- /sommaire -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 BILAN STRATÉGIQUE PLR 2019 -->

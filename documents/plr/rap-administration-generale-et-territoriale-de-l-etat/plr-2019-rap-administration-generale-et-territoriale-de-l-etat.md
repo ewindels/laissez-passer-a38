@@ -114,11 +114,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Administration générale et territoriale de l'État
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT Bilan de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 11 |
-<!-- /tableau -->
+## MISSION
+
+## ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

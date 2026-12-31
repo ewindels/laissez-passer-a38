@@ -10039,7 +10039,7 @@ Concernant la part de TIPP transférée à compter de 2006 aux départements en 
 <!-- p. 371 -->
 <!-- entete-page: PLR 2006 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 371 -->
 
-PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIRES, ÉTABLISSEMENTS ET ÉTATS D’OUTRE-MER
+## PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIRES, ÉTABLISSEMENTS ET ÉTATS D’OUTRE-MER
 
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 372
@@ -10392,7 +10392,7 @@ Aucune avance n’a été accordée à ce titre depuis plusieurs années. En 200
 <!-- p. 385 -->
 <!-- entete-page: PLR 2006 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 385 -->
 
-PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
+## PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 386

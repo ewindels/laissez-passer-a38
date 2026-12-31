@@ -335,17 +335,19 @@ Sur la base des facturations constatées sur les six  premiers mois 2006 et de l
 <!-- p. 17 -->
 <!-- entete-page: PLF 2007 Accès au droit, publications officielles et annonces légales Programme n° 621 17 -->
 
-<!-- tableau id=p017-t118 pages=17 -->
-| PROGRAMME 621 |  |
-| --- | --- |
-| ACCÈS AU DROIT, PUBLICATIONS OFFICIELLES ET ANNONCES LÉGALES |  |
-| › MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE |  |
-| › Présentation stratégique du projet annuel de performances | 18 |
-| › Présentation des crédits du programme et des dépenses fiscales associées | 19 |
-| › Présentation du programme et des actions | 25 |
-| › Objectifs et indicateurs de performance | 29 |
-| › Justification au premier euro | 32 |
-<!-- /tableau -->
+## PROGRAMME 621
+
+## ACCÈS AU DROIT, PUBLICATIONS OFFICIELLES ET ANNONCES LÉGALES
+
+## MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 18
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 19
+- Présentation du programme et des actions — p. 25
+- Objectifs et indicateurs de performance — p. 29
+- Justification au premier euro — p. 32
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Accès au droit, publications officielles et annonces légales Programme n° 621 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
@@ -1130,17 +1132,19 @@ Les crédits d’investissement de cette action concernent :
 <!-- p. 41 -->
 <!-- entete-page: PLF 2007 Édition publique et information administrative Programme n° 622 41 -->
 
-<!-- tableau id=p041-t118 pages=41 -->
-| PROGRAMME 622 |  |
-| --- | --- |
-| ÉDITION PUBLIQUE ET INFORMATION ADMINISTRATIVE |  |
-| › MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE |  |
-| › Présentation stratégique du projet annuel de performances | 42 |
-| › Présentation des crédits du programme et des dépenses fiscales associées | 43 |
-| › Présentation du programme et des actions | 48 |
-| › Objectifs et indicateurs de performance | 52 |
-| › Justification au premier euro | 56 |
-<!-- /tableau -->
+## PROGRAMME 622
+
+## ÉDITION PUBLIQUE ET INFORMATION ADMINISTRATIVE
+
+## MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 42
+- Présentation des crédits du programme et des dépenses fiscales associées — p. 43
+- Présentation du programme et des actions — p. 48
+- Objectifs et indicateurs de performance — p. 52
+- Justification au premier euro — p. 56
+<!-- /sommaire -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Édition publique et information administrative Programme n° 622 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->

@@ -106,14 +106,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Médias livre et industries culturelles
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-<!-- /tableau -->
+## MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Médias livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

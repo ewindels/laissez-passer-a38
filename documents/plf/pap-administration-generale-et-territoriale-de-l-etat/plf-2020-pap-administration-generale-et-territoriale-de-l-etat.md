@@ -108,11 +108,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Administration générale et territoriale de l'État
 
-<!-- tableau id=p007-t327 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 12 |
-<!-- /tableau -->
+## MISSION
+
+## ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Administration générale et territoriale de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

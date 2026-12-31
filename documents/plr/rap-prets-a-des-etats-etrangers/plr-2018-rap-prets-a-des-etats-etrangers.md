@@ -1096,15 +1096,15 @@ Par ailleurs la souscription par l'État d’une obligation de l’AFD sans matu
 
 # Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
-<!-- tableau id=p045-t289 pages=45 -->
-- **Titre** : PROGRAMME 854
+## PROGRAMME 854
 
-| PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 46 |
-| Présentation des crédits et des dépenses fiscales | 47 |
-| Justification au premier euro | 50 |
-<!-- /tableau -->
+## PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 46
+- Présentation des crédits et des dépenses fiscales — p. 47
+- Justification au premier euro — p. 50
+<!-- /sommaire -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

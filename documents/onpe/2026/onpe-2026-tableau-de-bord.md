@@ -258,29 +258,48 @@ Un tableur de données est associé à ce document : il permet d’accéder à t
 2025
 
 <!-- p. 6 -->
-<!-- entete-page: Préface Le panorama de la précarité énergétique 2 3 Dispositifs financiers nationaux de lutte contre la précarité énergétique 28 -->
 
 # SOMMAIRE
 
 <!-- sommaire -->
-- Historique des principaux dispositifs nationaux Clés de lecture 4 de lutte contre la précarité énergétique — p. 29
-- Quantification et qualification Fonds de Solidarité Logement (FSL) pour l’aide de la précarité énergétique 7 au paiement des factures d’énergie — p. 30
-- Estimation du nombre de ménages Chèque énergie — p. 32
-- en précarité énergétique, selon le TEE_3D 9 Zoom sur les pratiques de lutte contre Proportion de ménages en précarité énergétique la précarité énergétique de 4 CCAS — p. 34
-- selon le ressenti du froid et l’excès de chaleur 11 Aides financières distribuées Préoccupations des Français vis-à-vis par le Secours Catholique — p. 35
-- de leurs dépenses énergétiques 12 Dispositifs de l’Anah Privation matérielle et sociale 13 pour la rénovation énergétique — p. 36
-- Impayés dans le logement Dispositif d’auto-réhabilitation selon le Secours Catholique 14 accompagnée par l’ANCB — p. 39
-- Interventions des fournisseurs d’énergie pour Certificats d’Économie d’Énergie impayés d’énergie 16 « Précarité énergétique » — p. 40
-- Proportion de ménages ressentant Programme CEE SLIME du réseau CLER — p. 42
-- un excès de chaleur dans leur logement 17 Programme CEE Bail Rénov’ Estimation du nombre de ménages de l’association Bail Rénov’ — p. 43
-- en précarité mobilité 19 Programme CEE Toits d’Abord 2 de la Fondation pour le Logement des Défavorisés — p. 44
-- Principaux facteurs de la précarité énergétique 20 Programme CEE Location sociale de voitures électriques de l’ADEME — p. 45
-- Repères sur les niveaux de vie, la pauvreté monétaire et les inégalités de revenus 21 Programme CEE Tims de Cler solutions — p. 46
-- Prix des énergies 23 Et ailleurs en Europe ? — p. 47
-- Degrés jours unifiés (DJU) de chauffe Quantification et qualification du phénomène — p. 48
-- et de rafraîchissement 24 Zoom sur les projets européens Performance énergétique du parc résidentiel 25 auxquels contribue l’ONPE — p. 50
-- Budget énergétique (logement et mobilité) des ménages 27 Glossaire — p. 51
-  - Remerciements — p. 52
+- Préface — p. 2
+- Le panorama de la précarité énergétique — p. 3
+- Clés de lecture — p. 4
+- Quantification et qualification de la précarité énergétique — p. 7
+  - Estimation du nombre de ménages en précarité énergétique, selon le TEE_3D — p. 9
+  - Proportion de ménages en précarité énergétique selon le ressenti du froid et l’excès de chaleur — p. 11
+  - Préoccupations des Français vis-à-vis de leurs dépenses énergétiques — p. 12
+  - Privation matérielle et sociale — p. 13
+  - Impayés dans le logement selon le Secours Catholique — p. 14
+  - Interventions des fournisseurs d’énergie pour impayés d’énergie — p. 16
+  - Proportion de ménages ressentant un excès de chaleur dans leur logement — p. 17
+  - Estimation du nombre de ménages en précarité mobilité — p. 19
+- Principaux facteurs de la précarité énergétique — p. 20
+  - Repères sur les niveaux de vie, la pauvreté monétaire et les inégalités de revenus — p. 21
+  - Prix des énergies — p. 23
+  - Degrés jours unifiés (DJU) de chauffe et de rafraîchissement — p. 24
+  - Performance énergétique du parc résidentiel — p. 25
+  - Budget énergétique (logement et mobilité) des ménages — p. 27
+- Dispositifs financiers nationaux de lutte contre la précarité énergétique — p. 28
+  - Historique des principaux dispositifs nationaux de lutte contre la précarité énergétique — p. 29
+  - Fonds de Solidarité Logement (FSL) pour l’aide au paiement des factures d’énergie — p. 30
+  - Chèque énergie — p. 32
+  - Zoom sur les pratiques de lutte contre la précarité énergétique de 4 CCAS — p. 34
+  - Aides financières distribuées par le Secours Catholique — p. 35
+  - Dispositifs de l’Anah pour la rénovation énergétique — p. 36
+  - Dispositif d’auto-réhabilitation accompagnée par l’ANCB — p. 39
+  - Certificats d’Économie d’Énergie « Précarité énergétique » — p. 40
+  - Programme CEE SLIME du réseau CLER — p. 42
+  - Programme CEE Bail Rénov’ de l’association Bail Rénov’ — p. 43
+  - Programme CEE Toits d’Abord 2 de la Fondation pour le Logement des Défavorisés — p. 44
+  - Programme CEE Location sociale de voitures électriques de l’ADEME — p. 45
+  - Programme CEE Tims de Cler solutions — p. 46
+- Et ailleurs en Europe ? — p. 47
+  - Quantification et qualification du phénomène — p. 48
+  - Zoom sur les projets européens auxquels contribue l’ONPE — p. 50
+- Glossaire — p. 51
+- Remerciements — p. 52
+- Partenaires de l’ONPE — p. 53
 <!-- /sommaire -->
 
 <!-- p. 7 -->

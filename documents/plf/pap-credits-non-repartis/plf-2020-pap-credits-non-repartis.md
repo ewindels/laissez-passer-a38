@@ -95,13 +95,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Crédits non répartis
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| CRÉDITS NON RÉPARTIS Présentation de la programmation pluriannuelle 8 |
-| --- |
-| Récapitulation des crédits 9 |
-<!-- /tableau -->
+## CRÉDITS NON RÉPARTIS
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 9
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Crédits non répartis Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

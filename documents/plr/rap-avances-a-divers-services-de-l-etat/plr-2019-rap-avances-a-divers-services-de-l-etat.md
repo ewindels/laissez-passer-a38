@@ -110,15 +110,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Avances à divers services de l'État ou organismes gérant des services publics
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Équilibre du compte et recettes | 11 |
-| Récapitulation des crédits et des emplois | 15 |
-<!-- /tableau -->
+## AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Équilibre du compte et recettes — p. 11
+- Récapitulation des crédits et des emplois — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PLR 2019 -->

@@ -105,14 +105,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Remboursements et dégrèvements
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| REMBOURSEMENTS ET DÉGRÈVEMENTS |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 10 |
-<!-- /tableau -->
+## REMBOURSEMENTS ET DÉGRÈVEMENTS
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Remboursements et dégrèvements Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

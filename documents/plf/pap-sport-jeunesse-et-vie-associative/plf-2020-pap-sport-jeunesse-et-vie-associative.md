@@ -107,14 +107,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Sport jeunesse et vie associative
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| SPORT, JEUNESSE ET VIE ASSOCIATIVE |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 9 |
-| Récapitulation des crédits | 17 |
-<!-- /tableau -->
+## SPORT, JEUNESSE ET VIE ASSOCIATIVE
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 9
+- Récapitulation des crédits — p. 17
+<!-- /sommaire -->
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 9 -->

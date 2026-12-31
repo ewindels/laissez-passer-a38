@@ -112,14 +112,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Gestion des finances publiques et des ressources humaines
 
-<!-- tableau id=p007-t291 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 14 |
-<!-- /tableau -->
+## GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 14
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
@@ -494,16 +494,16 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 # Gestion fiscale et financière de l'État et du secteur public local
 
-<!-- tableau id=p019-t289 pages=19 -->
-- **Titre** : PROGRAMME 156
+## PROGRAMME 156
 
-| GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 20 |
-| Objectifs et indicateurs de performance | 24 |
-| Présentation des crédits et des dépenses fiscales | 36 |
-| Justification au premier euro | 43 |
-<!-- /tableau -->
+## GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Présentation des crédits et des dépenses fiscales — p. 36
+- Justification au premier euro — p. 43
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

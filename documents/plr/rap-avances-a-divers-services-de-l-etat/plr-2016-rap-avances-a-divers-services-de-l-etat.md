@@ -864,15 +864,15 @@ Par ailleurs, une enveloppe de 6 M€ a été ouverte pour le financement de l�
 
 # Avances à des services de l'État
 
-<!-- tableau id=p039-t289 pages=39 -->
-- **Titre** : PROGRAMME 824
+## PROGRAMME 824
 
-| AVANCES À DES SERVICES DE L'ÉTAT |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 40 |
-| Présentation des crédits et des dépenses fiscales | 41 |
-| Justification au premier euro | 44 |
-<!-- /tableau -->
+## AVANCES À DES SERVICES DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 40
+- Présentation des crédits et des dépenses fiscales — p. 41
+- Justification au premier euro — p. 44
+<!-- /sommaire -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Avances à des services de l'État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->

@@ -92,11 +92,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Santé
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| SANTÉ Bilan de la programmation pluriannuelle Récapitulation des crédits | 8 10 |
-<!-- /tableau -->
+## MISSION
+
+## SANTÉ
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->

@@ -271,14 +271,15 @@ Enfin la non-consommation des crédits du programme 868 explique une part import
 
 # Prêts et avances pour le logement des agents de l'État
 
-<!-- tableau id=p015-t275 pages=15 -->
-| PROGRAMME 861 |  |
-| --- | --- |
-| PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L'ÉTAT |  |
-| › Bilan stratégique du rapport annuel de performances | 16 |
-| › Présentation des crédits et des dépenses fiscales | 17 |
-| › Justification au premier euro | 20 |
-<!-- /tableau -->
+## PROGRAMME 861
+
+## PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
@@ -785,15 +786,15 @@ L’écart à la prévision de la LFI s’explique par la nature difficilement p
 
 # Prêts à Bpifrance pour le développement du crédit-export vers l'Iran
 
-<!-- tableau id=p035-t289 pages=35 -->
-- **Titre** : PROGRAMME 868
+## PROGRAMME 868
 
-| PRÊTS À BPIFRANCE POUR LE DÉVELOPPEMENT DU CRÉDIT-EXPORT VERS L'IRAN |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 36 |
-| Présentation des crédits et des dépenses fiscales | 37 |
-| Justification au premier euro | 39 |
-<!-- /tableau -->
+## PRÊTS À BPIFRANCE POUR LE DÉVELOPPEMENT DU CRÉDIT-EXPORT VERS L'IRAN
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 36
+- Présentation des crédits et des dépenses fiscales — p. 37
+- Justification au premier euro — p. 39
+<!-- /sommaire -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Prêts à Bpifrance pour le développement du crédit-export vers l'Iran Programme n° 868 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

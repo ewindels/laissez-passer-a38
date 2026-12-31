@@ -114,16 +114,17 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- p. 11 -->
 <!-- entete-page: PLF 2008 Provision relative aux rémunérations publiques Programme n° 551 11 -->
 
-<!-- tableau id=p011-t118 pages=11 -->
-| PROGRAMME 551 |  |
-| --- | --- |
-| PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES |  |
-| › MINISTRE CONCERNÉ : |  |
-| › ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE |  |
-| › Présentation des crédits et des dépenses fiscales | 12 |
-| › Présentation du programme et des actions | 15 |
-| › Justification au premier euro | 17 |
-<!-- /tableau -->
+## PROGRAMME 551
+
+## PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
+
+## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 12
+- Présentation du programme et des actions — p. 15
+- Justification au premier euro — p. 17
+<!-- /sommaire -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLF 2008 -->
@@ -250,16 +251,17 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- p. 21 -->
 <!-- entete-page: PLF 2008 Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
-<!-- tableau id=p021-t118 pages=21 -->
-| PROGRAMME 552 |  |
-| --- | --- |
-| DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES |  |
-| › MINISTRE CONCERNÉ : |  |
-| › ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE |  |
-| › Présentation des crédits et des dépenses fiscales | 22 |
-| › Présentation du programme et des actions | 25 |
-| › Justification au premier euro | 27 |
-<!-- /tableau -->
+## PROGRAMME 552
+
+## DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
+
+## MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 22
+- Présentation du programme et des actions — p. 25
+- Justification au premier euro — p. 27
+<!-- /sommaire -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLF 2008 -->

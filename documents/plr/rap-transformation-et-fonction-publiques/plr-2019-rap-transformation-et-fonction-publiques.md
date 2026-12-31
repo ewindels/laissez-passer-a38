@@ -115,14 +115,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Action et transformation publiques
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ACTION ET TRANSFORMATION PUBLIQUES |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 11 |
-<!-- /tableau -->
+## ACTION ET TRANSFORMATION PUBLIQUES
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Action et transformation publiques Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

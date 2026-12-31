@@ -107,14 +107,14 @@ publique.budget.gouv.fr
 
 # Administration générale et territoriale de l'État
 
-<!-- tableau id=p007-t289 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 11 |
-<!-- /tableau -->
+## ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: Mission 8 Administration générale et territoriale de l'État PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->

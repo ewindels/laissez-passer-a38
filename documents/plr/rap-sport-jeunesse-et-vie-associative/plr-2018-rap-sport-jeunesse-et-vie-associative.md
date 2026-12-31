@@ -4445,15 +4445,15 @@ En dépenses, la quasi-intégralité du budget concerne directement le Service C
 
 # Jeux olympiques et paralympiques 2024
 
-<!-- tableau id=p133-t291 pages=133 -->
-- **Titre** : PROGRAMME 350
+## PROGRAMME 350
 
-| JEUX OLYMPIQUES ET PARALYMPIQUES 2024 |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 134 |
-| Présentation des crédits et des dépenses fiscales | 136 |
-| Justification au premier euro | 139 |
-<!-- /tableau -->
+## JEUX OLYMPIQUES ET PARALYMPIQUES 2024
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 134
+- Présentation des crédits et des dépenses fiscales — p. 136
+- Justification au premier euro — p. 139
+<!-- /sommaire -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Jeux olympiques et paralympiques 2024 Programme n° 350 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

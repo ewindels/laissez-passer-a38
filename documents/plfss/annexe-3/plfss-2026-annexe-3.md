@@ -377,7 +377,16 @@ Le solde de la branche autonomie continuerait d’être négatif (-1,7 Md€), l
 Ce schéma est à lire en lien avec le tableau de répartition des impositions affectées à la sécurité sociale entre 2018 et 2026 présenté en partie 6 de la présente annexe pour l’exercice 2025.
 
 <!-- p. 17 -->
-<!-- entete-page: Les prévisions pour l’exercice 2026 v ersement à (solde après l'ANSP) Prélèvements sur les jeux et paris en ligne 259 ANSP En millions d'euros -->
+
+Les prévisions pour l’exercice 2026
+
+En millions d'euros
+
+Prélèvements sur les jeux et paris en ligne 259
+
+versement à ANSP
+
+(solde après l'ANSP)
 
 5% dans la limite de 5 M€
 

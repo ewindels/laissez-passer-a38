@@ -111,11 +111,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Solidarité, insertion et égalité des chances
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES Présentation de la programmation pluriannuelle Récapitulation des crédits | 8 12 |
-<!-- /tableau -->
+## MISSION
+
+## SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2013 -->

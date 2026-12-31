@@ -1831,11 +1831,14 @@ Cette ligne présente les coûts de gestion du fonds RATOCEM par la Caisse des d
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
-<!-- tableau id=p065-t275 pages=65 -->
-| PROGRAMME 743 | PROGRAMME 743 |
-| --- | --- |
-| PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS Présentation des crédits et des dépenses fiscales Justification au premier euro | 68 73 |
-<!-- /tableau -->
+## PROGRAMME 743
+
+## PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 68
+- Justification au premier euro — p. 73
+<!-- /sommaire -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

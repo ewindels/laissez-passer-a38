@@ -844,14 +844,15 @@ Les crédits sont répartis en deux enveloppes.
 
 # Avances à des services de l'État
 
-<!-- tableau id=p037-t275 pages=37 -->
-| PROGRAMME 824 |  |
-| --- | --- |
-| AVANCES À DES SERVICES DE L'ÉTAT |  |
-| › Bilan stratégique du rapport annuel de performances | 38 |
-| › Présentation des crédits et des dépenses fiscales | 39 |
-| › Justification au premier euro | 42 |
-<!-- /tableau -->
+## PROGRAMME 824
+
+## AVANCES À DES SERVICES DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 38
+- Présentation des crédits et des dépenses fiscales — p. 39
+- Justification au premier euro — p. 42
+<!-- /sommaire -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Avances à des services de l'État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

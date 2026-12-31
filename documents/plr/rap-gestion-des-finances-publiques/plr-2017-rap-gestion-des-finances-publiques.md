@@ -113,15 +113,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Gestion des finances publiques et des ressources humaines
 
-<!-- tableau id=p007-t291 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 13 |
-| Analyse des coûts | 18 |
-<!-- /tableau -->
+## GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+- Analyse des coûts — p. 18
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
@@ -637,16 +637,16 @@ L’écart entre les coûts directs et les dépenses directes de 19 M€ s’exp
 
 # Gestion fiscale et financière de l'État et du secteur public local
 
-<!-- tableau id=p025-t289 pages=25 -->
-- **Titre** : PROGRAMME 156
+## PROGRAMME 156
 
-| GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL |  |
-| --- | --- |
-| Bilan stratégique du rapport annuel de performances | 26 |
-| Objectifs et indicateurs de performance | 31 |
-| Présentation des crédits et des dépenses fiscales | 42 |
-| Justification au premier euro | 51 |
-<!-- /tableau -->
+## GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 31
+- Présentation des crédits et des dépenses fiscales — p. 42
+- Justification au premier euro — p. 51
+<!-- /sommaire -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

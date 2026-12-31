@@ -100,14 +100,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Médias livre et industries culturelles
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 9 |
-| Récapitulation des crédits | 14 |
-<!-- /tableau -->
+## MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 9
+- Récapitulation des crédits — p. 14
+<!-- /sommaire -->
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 9 -->

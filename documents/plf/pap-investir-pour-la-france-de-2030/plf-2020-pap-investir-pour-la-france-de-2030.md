@@ -104,14 +104,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Investissements d'avenir
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| INVESTISSEMENTS D'AVENIR |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 12 |
-<!-- /tableau -->
+## INVESTISSEMENTS D'AVENIR
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Investissements d'avenir Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

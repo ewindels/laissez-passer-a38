@@ -103,16 +103,16 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Participation de la France au désendettement de la Grèce
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Bilan de la programmation pluriannuelle | 9 |
-| Équilibre du compte et recettes | 10 |
-| Récapitulation des crédits et des emplois | 12 |
-<!-- /tableau -->
+## PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Bilan de la programmation pluriannuelle — p. 9
+- Équilibre du compte et recettes — p. 10
+- Récapitulation des crédits et des emplois — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2019 -->

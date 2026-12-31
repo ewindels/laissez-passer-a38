@@ -99,14 +99,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Aide publique au développement
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| AIDE PUBLIQUE AU DÉVELOPPEMENT |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 10 |
-<!-- /tableau -->
+## AIDE PUBLIQUE AU DÉVELOPPEMENT
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 10
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Aide publique au développement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

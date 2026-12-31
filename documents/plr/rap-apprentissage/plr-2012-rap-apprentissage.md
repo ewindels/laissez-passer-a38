@@ -237,17 +237,17 @@ L’écart le plus important par rapport aux prévisions initiales pour 2012 con
 
 # Péréquation entre régions des ressources de la taxe d’apprentissage
 
-<!-- tableau id=p015-t275 pages=15 -->
-| PROGRAMME 787 |  |
-| --- | --- |
-| PÉRÉQUATION ENTRE RÉGIONS DES RESSOURCES DE LA TAXE D’APPRENTISSAGE |  |
-| › MINISTRE CONCERNÉ : |  |
-| › MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESIONNELLE |  |
-| › ET DU DIALOGUE SOCIAL |  |
-| › Bilan stratégique du rapport annuel de performances | 16 |
-| › Présentation des crédits et des dépenses fiscales | 17 |
-| › Justification au premier euro | 20 |
-<!-- /tableau -->
+## PROGRAMME 787
+
+## PÉRÉQUATION ENTRE RÉGIONS DES RESSOURCES DE LA TAXE D’APPRENTISSAGE
+
+## MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESIONNELLE ET DU DIALOGUE SOCIAL
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+<!-- /sommaire -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->

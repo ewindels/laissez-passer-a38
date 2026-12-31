@@ -212,17 +212,16 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 
 # Dépenses accidentelles et imprévisibles
 
-<!-- tableau id=p017-t275 pages=17 -->
-| PROGRAMME 552 |  |
-| --- | --- |
-| DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES |  |
-| › MINISTRES CONCERNÉS : |  |
-| › PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES |  |
-| › JÉRÔME CAHUZAC, MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ |  |
-| › DU BUDGET |  |
-| › Présentation des crédits et des dépenses fiscales | 18 |
-| › Justification au premier euro | 21 |
-<!-- /tableau -->
+## PROGRAMME 552
+
+## DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
+
+## MINISTRES CONCERNÉS : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES JÉRÔME CAHUZAC, MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 18
+- Justification au premier euro — p. 21
+<!-- /sommaire -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->

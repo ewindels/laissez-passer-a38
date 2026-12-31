@@ -3848,15 +3848,15 @@ Le capital appelé du MES sera apporté en 5 tranches égales, conformément aux
 
 # Augmentation de capital de la Banque européenne d’investissement
 
-<!-- tableau id=p121-t289 pages=121 -->
-- **Titre** : PROGRAMME 338
+## PROGRAMME 338
 
-| AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT |  |
-| --- | --- |
-| Présentation stratégique du projet annuel de performances | 122 |
-| Présentation des crédits et des dépenses fiscales | 123 |
-| Justification au premier euro | 125 |
-<!-- /tableau -->
+## AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT
+
+<!-- sommaire -->
+- Présentation stratégique du projet annuel de performances — p. 122
+- Présentation des crédits et des dépenses fiscales — p. 123
+- Justification au premier euro — p. 125
+<!-- /sommaire -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 Augmentation de capital de la Banque européenne d’investissement Programme n° 338 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->

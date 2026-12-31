@@ -2037,11 +2037,14 @@ Les crédits consommés correspondent aux frais de gestion engagés par la Caiss
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
-<!-- tableau id=p069-t275 pages=69 -->
-| PROGRAMME 743 | PROGRAMME 743 |
-| --- | --- |
-| PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS Présentation des crédits et des dépenses fiscales Justification au premier euro | 72 77 |
-<!-- /tableau -->
+## PROGRAMME 743
+
+## PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+
+<!-- sommaire -->
+- Présentation des crédits et des dépenses fiscales — p. 72
+- Justification au premier euro — p. 77
+<!-- /sommaire -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->

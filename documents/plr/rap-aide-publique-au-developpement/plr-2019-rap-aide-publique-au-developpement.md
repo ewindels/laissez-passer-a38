@@ -105,14 +105,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Aide publique au développement
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| AIDE PUBLIQUE AU DÉVELOPPEMENT |  |
-| --- | --- |
-| Bilan de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits et des emplois | 12 |
-<!-- /tableau -->
+## AIDE PUBLIQUE AU DÉVELOPPEMENT
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 12
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->

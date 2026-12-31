@@ -102,11 +102,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Conseil et contrôle de l’État
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| CONSEIL ET CONTRÔLE DE L’ÉTAT Bilan de la deuxième année de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 11 |
-<!-- /tableau -->
+## MISSION
+
+## CONSEIL ET CONTRÔLE DE L’ÉTAT
+
+<!-- sommaire -->
+- Bilan de la deuxième année de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 11
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Conseil et contrôle de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->

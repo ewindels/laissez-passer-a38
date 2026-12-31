@@ -102,16 +102,16 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Gestion du patrimoine immobilier de l'État
 
-<!-- tableau id=p007-t348 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT |  |
-| --- | --- |
-| Présentation du compte | 8 |
-| Bilan de la programmation pluriannuelle | 10 |
-| Équilibre du compte et recettes | 13 |
-| Récapitulation des crédits et des emplois | 16 |
-<!-- /tableau -->
+## GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
+
+<!-- sommaire -->
+- Présentation du compte — p. 8
+- Bilan de la programmation pluriannuelle — p. 10
+- Équilibre du compte et recettes — p. 13
+- Récapitulation des crédits et des emplois — p. 16
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2019 -->
@@ -446,14 +446,15 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 # Contribution des cessions immobilières au désendettement de l'État
 
-<!-- tableau id=p019-t327 pages=19 -->
-| PROGRAMME 721 |  |
-| --- | --- |
-| CONTRIBUTION DES CESSIONS IMMOBILIÈRES AU DÉSENDETTEMENT DE L'ÉTAT |  |
-| › Bilan stratégique du rapport annuel de performances | 20 |
-| › Présentation des crédits | 21 |
-| › Justification au premier euro | 23 |
-<!-- /tableau -->
+## PROGRAMME 721
+
+## CONTRIBUTION DES CESSIONS IMMOBILIÈRES AU DÉSENDETTEMENT DE L'ÉTAT
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 20
+- Présentation des crédits — p. 21
+- Justification au premier euro — p. 23
+<!-- /sommaire -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 BILAN STRATÉGIQUE PLR 2019 -->

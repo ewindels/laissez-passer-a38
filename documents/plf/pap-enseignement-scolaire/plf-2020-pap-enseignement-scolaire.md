@@ -120,14 +120,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Enseignement scolaire
 
-<!-- tableau id=p007-t349 pages=7 -->
-- **Titre** : MISSION
+## MISSION
 
-| ENSEIGNEMENT SCOLAIRE |  |
-| --- | --- |
-| Présentation de la programmation pluriannuelle | 8 |
-| Récapitulation des crédits | 25 |
-<!-- /tableau -->
+## ENSEIGNEMENT SCOLAIRE
+
+<!-- sommaire -->
+- Présentation de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits — p. 25
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->

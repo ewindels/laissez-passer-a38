@@ -107,11 +107,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Agriculture, alimentation, forêt et affaires rurales
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION | MISSION |
-| --- | --- |
-| AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES Bilan de la programmation pluriannuelle Récapitulation des crédits et des emplois | 8 13 |
-<!-- /tableau -->
+## MISSION
+
+## AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 13
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->

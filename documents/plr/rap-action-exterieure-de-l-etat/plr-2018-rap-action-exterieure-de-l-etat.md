@@ -7342,14 +7342,15 @@ Les crédits hors titre 2 (dépenses de titre 3 principalement), disponibles au 
 
 # Présidence française du G7
 
-<!-- tableau id=p205-t275 pages=205 -->
-| PROGRAMME 347 |  |
-| --- | --- |
-| PRÉSIDENCE FRANÇAISE DU G7 |  |
-| › Bilan stratégique du rapport annuel de performances | 206 |
-| › Présentation des crédits et des dépenses fiscales | 207 |
-| › Justification au premier euro | 209 |
-<!-- /tableau -->
+## PROGRAMME 347
+
+## PRÉSIDENCE FRANÇAISE DU G7
+
+<!-- sommaire -->
+- Bilan stratégique du rapport annuel de performances — p. 206
+- Présentation des crédits et des dépenses fiscales — p. 207
+- Justification au premier euro — p. 209
+<!-- /sommaire -->
 
 <!-- p. 206 -->
 <!-- entete-page: 206 Présidence française du G7 Programme n° 347 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->

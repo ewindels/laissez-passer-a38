@@ -113,14 +113,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Défense
 
-<!-- tableau id=p007-t275 pages=7 -->
-| MISSION |  |
-| --- | --- |
-| DÉFENSE |  |
-| › Bilan de la programmation pluriannuelle | 8 |
-| › Récapitulation des crédits et des emplois | 10 |
-| › Analyse des coûts | 15 |
-<!-- /tableau -->
+## MISSION
+
+## DÉFENSE
+
+<!-- sommaire -->
+- Bilan de la programmation pluriannuelle — p. 8
+- Récapitulation des crédits et des emplois — p. 10
+- Analyse des coûts — p. 15
+<!-- /sommaire -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Défense Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
