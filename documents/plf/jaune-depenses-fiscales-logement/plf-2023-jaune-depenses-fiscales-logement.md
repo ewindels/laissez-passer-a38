@@ -613,9 +613,7 @@ MESURE n° 210313 - Crédit d'impôt au titre d'une avance remboursable ne porta
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 Prévision | 2023 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépense |  |  |  |  |  |  |  |  |  | 1 063 |  |  |
-| fiscale | 1267 | 1250 | 1162 | 1069 | 878 | 750 | 899 | 1 062 | 1 122 |  | 878 | 779 |
-| (M€) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dépense fiscale (M€) | 1267 | 1250 | 1162 | 1069 | 878 | 750 | 899 | 1 062 | 1 122 | 1 063 | 878 | 779 |
 | Nombre de prêts émis | 80 565 | 44 161 | 48 096 | 59 899 | 116 745 | 123 411 | 87 434 | 92 890 | 66 732 | 74 545 | 82 395 | 90 186 |
 
 - **Source** : SGFGAS (PTZ) – Prévisions DHUIP pour 2022 et 2023.
@@ -680,10 +678,10 @@ Concernant le zonage, 57 % des PTZ 2020 ont été émis en zones B2 et C (contre
 <!-- tableau id=p027-t251 pages=27 -->
 - **Titre** : Estimation de l'efficience (résultats sur moyens engagés)
 
-|  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 Prévision | 2023 Prévisi on |
+|  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 Prévision | 2023 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Plafond de dépense génération nelle | 0,82 | 0,82 | 0,82 | 1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
-| Dépense génération nelle effective | 0,58 | 0,54 | 0,59 | 0,42 | 1,52 | 1,72 | 1,14 | 0,76 | 0,29 | 0,35 | 1,05 | 1,33 |
+| Plafond de dépense générationnelle | 0,82 | 0,82 | 0,82 | 1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
+| Dépense générationnelle effective | 0,58 | 0,54 | 0,59 | 0,42 | 1,52 | 1,72 | 1,14 | 0,76 | 0,29 | 0,35 | 1,05 | 1,33 |
 | Nombre de PTZ émis | 80 565 | 44 161 | 48 096 | 59 899 | 116 745 | 123 477 | 87 434 | 92 786 | 66 732 | 74 545 | 82 395 | 90 186 |
 
 - **Source** : DGALN-DHUP, Chiffrage générationnel du crédit d’impôt 2012-2023
@@ -936,7 +934,7 @@ logement locatif social pour les logements financés par un prêt locatif aidé 
 <!-- tableau id=p037-t315 pages=37 -->
 - **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
-|  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 Prévisi on | 2023 Prévisi on |
+|  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 Prévisi on | 2023 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 110 | 90 | 70 | 70 | 80 | 100 | 120 | 150 | 1460 | 1160 | 1035 | 1135 | nc | nc |
 

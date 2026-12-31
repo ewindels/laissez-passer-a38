@@ -46,6 +46,10 @@ errata:
   imprime: "Ε"
   correct: "ε"
   motif: epsilon imprimé en capitale grecque (Ε)
+- page: 100
+  tableau: p100-c03
+  imprime: "72 906 Entreprises"
+  motif: "unité fausse : 72 906 est le nombre de prêts émis en 2025 (rapport sur les dépenses fiscales en faveur du logement, PLF 2027, p. 42), donc de ménages"
 - page: 104
   tableau: p104-t524
   imprime: "Ε"

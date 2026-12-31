@@ -1,0 +1,74 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2027 publication:plf
+p040-t283	*			depense-fiscale:210313 grandeur:cout unite:euro
+p040-t283	0:1	1162000000	1000000	exercice:2014 statut:realisation
+p040-t283	0:2	1069000000	1000000	exercice:2015 statut:realisation
+p040-t283	0:3	878000000	1000000	exercice:2016 statut:realisation
+p040-t283	0:4	750000000	1000000	exercice:2017 statut:realisation
+p040-t283	0:5	899000000	1000000	exercice:2018 statut:realisation
+p040-t283	0:6	1062000000	1000000	exercice:2019 statut:realisation
+p040-t283	0:7	1119000000	1000000	exercice:2020 statut:realisation
+p040-t283	0:8	1063000000	1000000	exercice:2021 statut:realisation
+p040-t283	0:9	877000000	1000000	exercice:2022 statut:realisation
+p040-t283	0:10	703000000	1000000	exercice:2023 statut:realisation
+p040-t283	0:11	652000000	1000000	exercice:2024 statut:realisation
+p040-t283	0:12	697000000	1000000	exercice:2025 statut:realisation
+p040-t283	0:13	903000000	1000000	exercice:2026 statut:prevision
+p040-t283	0:14	1209000000	1000000	exercice:2027 statut:prevision
+p041-t646	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 unite:pourcentage
+p041-t646	0:1	45		exercice:2014 statut:realisation
+p041-t646	0:2	37		exercice:2015 statut:realisation
+p041-t646	0:3	45		exercice:2016 statut:realisation
+p041-t646	0:4	43		exercice:2017 statut:realisation
+p041-t646	0:5	43		exercice:2018 statut:realisation
+p041-t646	0:6	39		exercice:2019 statut:realisation
+p041-t646	0:7	35		exercice:2020 statut:realisation
+p041-t646	0:8	32		exercice:2021 statut:realisation
+p041-t646	0:9	30		exercice:2022 statut:realisation
+p041-t646	0:10	31		exercice:2023 statut:realisation
+p041-t646	0:11	45		exercice:2024 statut:realisation
+p041-t646	0:12	38		exercice:2025 statut:realisation
+p041-t646	0:13	39		exercice:2026 statut:prevision
+p041-t646	0:14	39		exercice:2027 statut:prevision
+p042-t565	*			depense-fiscale:210313
+p042-t565	*:1			exercice:2015 statut:realisation
+p042-t565	*:2			exercice:2016 statut:realisation
+p042-t565	*:3			exercice:2017 statut:realisation
+p042-t565	*:4			exercice:2018 statut:realisation
+p042-t565	*:5			exercice:2019 statut:realisation
+p042-t565	*:6			exercice:2020 statut:realisation
+p042-t565	*:7			exercice:2021 statut:realisation
+p042-t565	*:8			exercice:2022 statut:realisation
+p042-t565	*:9			exercice:2023 statut:realisation
+p042-t565	*:10			exercice:2024 statut:realisation
+p042-t565	*:11			exercice:2025 statut:realisation
+p042-t565	*:12			exercice:2026 statut:prevision
+p042-t565	*:13			exercice:2027 statut:prevision
+p042-t565	0:*			grandeur:depense-generationnelle unite:euro
+p042-t565	1:*			grandeur:prets-emis unite:nombre
+p042-t565	0:1	530000000	1000000000	
+p042-t565	0:2	1220000000	1000000000	
+p042-t565	0:3	1600000000	1000000000	
+p042-t565	0:4	1410000000	1000000000	
+p042-t565	0:5	950000000	1000000000	
+p042-t565	0:6	340000000	1000000000	
+p042-t565	0:7	360000000	1000000000	
+p042-t565	0:8	680000000	1000000000	
+p042-t565	0:9	1070000000	1000000000	
+p042-t565	0:10	1170000000	1000000000	
+p042-t565	0:11	1420000000	1000000000	
+p042-t565	0:12	2080000000	1000000000	
+p042-t565	0:13	2080000000	1000000000	
+p042-t565	1:1	59899		
+p042-t565	1:2	116745		
+p042-t565	1:3	123477		
+p042-t565	1:4	87434		
+p042-t565	1:5	92786		
+p042-t565	1:6	66732		
+p042-t565	1:7	74545		
+p042-t565	1:8	63647		
+p042-t565	1:9	48311		
+p042-t565	1:10	44466		
+p042-t565	1:11	72906		
+p042-t565	1:12	82900		
+p042-t565	1:13	82900		

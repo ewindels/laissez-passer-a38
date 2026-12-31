@@ -548,6 +548,17 @@ valeurs:
   montant-des-cheques-emis:
     nom: Montant des chèques émis
     # la valeur des chèques envoyés, utilisés ou non ; les crédits payés sont `cp`
+  prets-emis:
+    nom: Prêts émis
+    # les prêts accordés dans l'année (offres acceptées), pas ceux encore en cours. Pour le prêt à taux zéro, les
+    # `beneficiaires` du tome II des Voies et moyens comptent tantôt ces prêts, tantôt tous ceux encore aidés
+  montant-des-prets-emis:
+    nom: Montant des prêts émis
+  depense-generationnelle:
+    nom: Dépense générationnelle
+    # le coût total, sur toutes les années, des prêts émis dans l'année `exercice` ; le coût de l'année est `cout`
+  plafond-de-depense-generationnelle:
+    nom: Plafond de dépense générationnelle
   cheques-emis:
     nom: Chèques émis
   cheques-utilises:

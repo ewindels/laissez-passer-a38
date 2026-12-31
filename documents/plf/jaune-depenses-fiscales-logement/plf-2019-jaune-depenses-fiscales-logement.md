@@ -550,9 +550,7 @@ L’indicateur défini dans les projets et rapports annuels de performance (PAP 
 <!-- tableau id=p025-t485 pages=25 -->
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation | 2012 Réalisation | 2013 Réalisation | 2014 Réalisation | 2015 Réalisation | 2016 Prévisions | 2017 Réalisation | 2018 Prévisions | 2019 Prévisions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pourcentage des |  |  |  |  |  |  |  |  |  |  |  |  |
-| bénéficiaires du | % | 38 | 36 | 28 | 33 | 44 | 45 | 37 | 45 | 43 |  |  |
-| PTZ ou PTZ+ à revenus modestes |  |  |  |  |  |  |  |  |  |  | 45 | 45 |
+| Pourcentage des bénéficiaires du PTZ ou PTZ+ à revenus modestes | % | 38 | 36 | 28 | 33 | 44 | 45 | 37 | 45 | 43 | 45 | 45 |
 <!-- /tableau -->
 
 * Source : MLET/DGALN d’après SGFGAS.

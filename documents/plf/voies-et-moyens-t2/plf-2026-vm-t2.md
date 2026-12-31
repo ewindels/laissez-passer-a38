@@ -18,7 +18,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 110
+    tableau: p110-c03
+    imprime: "44 466 Entreprises"
+    motif: "unité fausse : 44 466 est le nombre de prêts émis en 2024 (rapport sur les dépenses fiscales en faveur du logement, PLF 2026, p. 42), donc de ménages"
 ---
 
 <!-- p. 1 -->
