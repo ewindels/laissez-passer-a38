@@ -328,7 +328,7 @@ les colonnes du tableau 30-G4 de parts d'adhérents par sexe étaient interverti
 | PERE | 1 | 64 | 85 | 117 | 154 | 197 | 163 | 141 | 110 | 118 | 119 | 159 | 162 | 170 | 180 | 156 | 156 | 157 | 157 | 158 | 0,3 | 0,7 | 56 | 3 | 42 | 0 | 0 |
 | Contrats à prestations définies | nd | nd | nd | nd | nd | nd | nd | nd | nd | nd | nd | nd | nd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Contrats relevant de l'article 39 du CGI | nd | nd | nd | nd | nd | nd | nd | nd | nd | nd | nd | nd | nd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Ensemble des dispositifs4 | 6 787 | 7 486 | 7 931 | 9 324 | 8 960 | 9 644 | 9 712 | 10 206 | 10 548 | 11 294 | 12 191 | 12 736 | 13 143 | 13 258 | 13 501 | 14 260 | 15 249 | 16 037 | 17 317 | 18 490 | 6,6 | 6,8 | 27 | 48 | 1 | 1 | 23 |
+| Ensemble des dispositifs4 | 6 787 | 7 486 | 7 931 | 9 324 | 8 960 | 9 644 | 9 712 | 10 206 | 10 548 | 11 294 | 12 191 | 12 736 | 13 143 | 13 258 | 13 501 | 14 260 | 15 249 | 16 037 | 17 317 | 18 490 | 6,6 | 6,8 | 27 | 48 | 1 | 1 | 23 |
 <!-- /tableau -->
 
 # 31-G1complément
@@ -357,7 +357,7 @@ les colonnes du tableau 30-G4 de parts d'adhérents par sexe étaient interverti
 | PERE | 126 | 106 | 133 | 110 | 91 | 94 | 59 | 39 | 85 | 84 | 37 | 33 | 32 | 32 | 29 | 26 | -5,1 | -8,3 |
 | Contrats à prestations définies | nd | nd | nd | nd | nd | nd | nd | nd | nd |  |  |  |  |  |  |  |  |  |
 | Contrats relevant de l'article 39 du CGI | nd | nd | nd | nd | nd | nd | nd | nd | nd |  |  |  |  |  |  |  |  |  |
-| › Ensemble des dispositifs4 | 5 491 | 5 106 | 5 545 | 5 657 | 5 733 | 5 926 | 5 969 | 6 045 | 6 306 | 6 112 | 6 052 | 6 308 | 6 812 | 7 050 | 7 661 | 8 119 | 6,1 | 6,0 |
+| Ensemble des dispositifs4 | 5 491 | 5 106 | 5 545 | 5 657 | 5 733 | 5 926 | 5 969 | 6 045 | 6 306 | 6 112 | 6 052 | 6 308 | 6 812 | 7 050 | 7 661 | 8 119 | 6,1 | 6,0 |
 <!-- /tableau -->
 
 # 31-G2
@@ -381,23 +381,23 @@ Graphique 2. Répartition par âge parmi les adhérents (nouveaux adhérents inc
 |  | PER entreprise collectif | 11 | 22 | 24 | 26 | 17 |
 |  | PER entreprise obligatoire | 14 | 24 | 28 | 23 | 11 |
 |  | PERCO | 10 | 22 | 24 | 26 | 18 |
-| + | « Article 82 » du CGI | 2 | 8 | 18 | 36 | 36 |
-| + | « Article 83 » du CGI | 6 | 18 | 24 | 30 | 22 |
+|  | « Article 82 » du CGI | 2 | 8 | 18 | 36 | 36 |
+|  | « Article 83 » du CGI | 6 | 18 | 24 | 30 | 22 |
 |  | PERE | 3 | 21 | 33 | 27 | 18 |
 | › Nouveaux Adhérents | Ensemble nouveaux adhérents | 18 | 21 | 23 | 28 | 10 |
 |  | PER individuel | 12 | 19 | 23 | 34 | 12 |
 |  | PERP | Produit n'étant plus commercialisé |  |  |  |  |
-| › | Fonctionnaires, élus locaux | 1 | 4 | 15 | 32 | 48 |
-| › | RMC | 15 | 36 | 27 | 15 | 7 |
+|  | Fonctionnaires, élus locaux | 1 | 4 | 15 | 32 | 48 |
+|  | RMC | 15 | 36 | 27 | 15 | 7 |
 |  | Autres contrats individuels | Produit n'étant plus commercialisé |  |  |  |  |
 |  | Contrat Madelin | Produit n'étant plus commercialisé |  |  |  |  |
 |  | Contrat « exploitants agricoles » | Produit n'étant plus commercialisé |  |  |  |  |
-| › | PER entreprise collectif | 16 | 20 | 23 | 28 | 13 |
-| › | PER entreprise obligatoire | 30 | 24 | 22 | 18 | 6 |
-| › | PERCO | 15 | 23 | 23 | 28 | 12 |
-| + | « Article 82 » du CGI | 20 | 22 | 25 | 28 | 6 |
-| + | « Article 83 » du CGI | 34 | 24 | 20 | 17 | 5 |
-| › | PERE | 23 | 25 | 20 | 26 | 6 |
+|  | PER entreprise collectif | 16 | 20 | 23 | 28 | 13 |
+|  | PER entreprise obligatoire | 30 | 24 | 22 | 18 | 6 |
+|  | PERCO | 15 | 23 | 23 | 28 | 12 |
+|  | « Article 82 » du CGI | 20 | 22 | 25 | 28 | 6 |
+|  | « Article 83 » du CGI | 34 | 24 | 20 | 17 | 5 |
+|  | PERE | 23 | 25 | 20 | 26 | 6 |
 <!-- /tableau -->
 
 # 31-G3
